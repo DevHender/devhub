@@ -1,26 +1,14 @@
 local Players = game:GetService("Players")
-local Workspace = game:GetService("Workspace")
 local UserInputService = game:GetService("UserInputService")
 local CoreGui = game:GetService("CoreGui")
 local TweenService = game:GetService("TweenService")
 local VirtualUser = game:GetService("VirtualUser")
 
 local player = Players.LocalPlayer
-local LocalPlayer = player
 local guiName = "EsteiraFarmExecutorGUI"
 
-local Config = {
-    HouseESP = false,
-    TouchDelay = 0.18,
-    DoorCooldown = 12,
-    SafeSkyHeight = 250
-}
-
-local ESPCriados = {}
-local PortasVisitadas = {}
-
 local function GetRootPart()
-    local char = LocalPlayer.Character
+    local char = player.Character
     return char and char:FindFirstChild("HumanoidRootPart")
 end
 
@@ -38,107 +26,11 @@ if not pcall(function() screenGui.Parent = CoreGui end) then
     screenGui.Parent = player:WaitForChild("PlayerGui")
 end
 
-local function LimparESPCasas()
-    for _, inst in ipairs(ESPCriados) do
-        if inst and inst.Parent then
-            inst:Destroy()
-        end
-    end
-    table.clear(ESPCriados)
-end
-
-local function CriarESP(alvo, texto)
-    if not Config.HouseESP or not alvo then return end
-    if alvo:FindFirstChild("HouseESP_Highlight") then return end
-
-    local highlight = Instance.new("Highlight")
-    table.insert(ESPCriados, highlight)
-    highlight.Name = "HouseESP_Highlight"
-    highlight.FillColor = Color3.fromRGB(255, 140, 20)
-    highlight.OutlineColor = Color3.fromRGB(255, 215, 0)
-    highlight.FillTransparency = 0.45
-    highlight.OutlineTransparency = 0
-    highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
-    highlight.Adornee = alvo
-    highlight.Parent = alvo
-
-    local basePart = alvo:IsA("BasePart") and alvo or alvo:FindFirstChildWhichIsA("BasePart", true)
-    if basePart then
-        local billboard = Instance.new("BillboardGui")
-        table.insert(ESPCriados, billboard)
-        billboard.Name = "HouseESP_Label"
-        billboard.Adornee = basePart
-        billboard.Size = UDim2.new(0, 160, 0, 40)
-        billboard.StudsOffset = Vector3.new(0, 6, 0)
-        billboard.AlwaysOnTop = true
-
-        local label = Instance.new("TextLabel")
-        label.Size = UDim2.new(1, 0, 1, 0)
-        label.BackgroundTransparency = 1
-        label.Text = texto
-        label.TextColor3 = Color3.fromRGB(255, 170, 0)
-        label.TextStrokeTransparency = 0.1
-        label.TextScaled = true
-        label.Font = Enum.Font.GothamBold
-        label.Parent = billboard
-
-        billboard.Parent = alvo
-    end
-end
-
-local function EhPortaDeCasa(part)
-    if not part:IsA("BasePart") then return false end
-    if not part:FindFirstChildOfClass("TouchTransmitter") then return false end
-
-    local nomePart = string.lower(part.Name)
-    local modeloPai = part:FindFirstAncestorOfClass("Model")
-    local nomePai = modeloPai and string.lower(modeloPai.Name) or ""
-    local pastaHouses = Workspace:FindFirstChild("Houses") or Workspace:FindFirstChild("HalloweenHouses")
-
-    if pastaHouses and part:IsDescendantOf(pastaHouses) then
-        return true
-    end
-
-    if (string.find(nomePart, "door") or string.find(nomePart, "touch") or string.find(nomePart, "pad")) and
-       (string.find(nomePai, "house") or string.find(nomePai, "halloween") or string.find(nomePai, "door")) then
-        return true
-    end
-
-    return false
-end
-
-local function BuscarPortasDisponiveis()
-    local portas = {}
-    local agora = os.clock()
-
-    for porta, tempo in pairs(PortasVisitadas) do
-        if not porta.Parent or (agora - tempo) > Config.DoorCooldown then
-            PortasVisitadas[porta] = nil
-        end
-    end
-
-    local container = Workspace:FindFirstChild("Houses") or Workspace
-    for _, desc in ipairs(container:GetDescendants()) do
-        if EhPortaDeCasa(desc) then
-            local modeloCasa = desc:FindFirstAncestorOfClass("Model") or desc
-            CriarESP(modeloCasa, "CASA DE DOCE [PORTA]")
-
-            if not PortasVisitadas[desc] then
-                table.insert(portas, desc)
-            end
-        end
-    end
-
-    return portas
-end
-
 local CorGoldAndBlock = Color3.fromRGB(75, 225, 255)
-local CorYellowCandy  = Color3.fromRGB(255, 225, 50)
-local CorPurpleCandy  = Color3.fromRGB(230, 105, 255)
 local CorTimer        = Color3.fromRGB(190, 160, 230)
 
 local frame = Instance.new("Frame", screenGui)
-frame.Size = UDim2.new(0, 260, 0, 275)
+frame.Size = UDim2.new(0, 260, 0, 235)
 frame.Position = UDim2.new(0.5, -130, 0.2, 0)
 frame.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
 frame.BackgroundTransparency = 0.2
@@ -166,7 +58,7 @@ local posFinalCurta = Vector3.new(-51, 73, 3000)
 local posPausa = Vector3.new(-55, 0, 9497)
 
 local currentSpeed, transpFixa, currentCorredor = 370, 0.8, nil
-local goldBlockAtivo, modoGoldAtivo, candyModeAtivo = true, false, false
+local goldBlockAtivo, modoGoldAtivo = true, false
 
 local switchContainer = Instance.new("Frame", frame)
 switchContainer.Size, switchContainer.Position, switchContainer.BackgroundTransparency = UDim2.new(1, -30, 0, 32), UDim2.new(0, 15, 0, 32), 1
@@ -198,30 +90,15 @@ local switchKnobGold = Instance.new("Frame", switchBtnGold)
 switchKnobGold.Size, switchKnobGold.Position, switchKnobGold.AnchorPoint, switchKnobGold.BackgroundColor3 = UDim2.new(0, 20, 0, 20), UDim2.new(0, 2, 0.5, 0), Vector2.new(0, 0.5), Color3.fromRGB(255, 255, 255)
 Instance.new("UICorner", switchKnobGold).CornerRadius = UDim.new(1, 0)
 
-local switchContainerCandy = Instance.new("Frame", frame)
-switchContainerCandy.Size, switchContainerCandy.Position, switchContainerCandy.BackgroundTransparency = UDim2.new(1, -30, 0, 32), UDim2.new(0, 15, 0, 100), 1
-
-local switchLabelCandy = Instance.new("TextLabel", switchContainerCandy)
-switchLabelCandy.Size, switchLabelCandy.BackgroundTransparency, switchLabelCandy.Text = UDim2.new(0.65, 0, 1, 0), 1, "Candy Farm (Halloween)"
-switchLabelCandy.TextColor3, switchLabelCandy.Font, switchLabelCandy.TextSize, switchLabelCandy.TextXAlignment = Color3.fromRGB(255, 175, 80), Enum.Font.GothamBold, 13, Enum.TextXAlignment.Left
-
-local switchBtnCandy = Instance.new("TextButton", switchContainerCandy)
-switchBtnCandy.Size, switchBtnCandy.Position, switchBtnCandy.BackgroundColor3, switchBtnCandy.Text = UDim2.new(0, 50, 0, 24), UDim2.new(1, -50, 0.5, -12), Color3.fromRGB(35, 20, 50), ""
-Instance.new("UICorner", switchBtnCandy).CornerRadius = UDim.new(1, 0)
-
-local switchKnobCandy = Instance.new("Frame", switchBtnCandy)
-switchKnobCandy.Size, switchKnobCandy.Position, switchKnobCandy.AnchorPoint, switchKnobCandy.BackgroundColor3 = UDim2.new(0, 20, 0, 20), UDim2.new(0, 2, 0.5, 0), Vector2.new(0, 0.5), Color3.fromRGB(255, 255, 255)
-Instance.new("UICorner", switchKnobCandy).CornerRadius = UDim.new(1, 0)
-
 local startBtn = Instance.new("TextButton", frame)
-startBtn.Size, startBtn.Position, startBtn.BackgroundColor3, startBtn.TextColor3, startBtn.Text, startBtn.Font, startBtn.TextSize = UDim2.new(0, 230, 0, 35), UDim2.new(0.5, -115, 0, 140), Color3.fromRGB(35, 20, 50), Color3.fromRGB(255, 255, 255), "AUTO FARM: OFF", Enum.Font.GothamBold, 14
+startBtn.Size, startBtn.Position, startBtn.BackgroundColor3, startBtn.TextColor3, startBtn.Text, startBtn.Font, startBtn.TextSize = UDim2.new(0, 230, 0, 35), UDim2.new(0.5, -115, 0, 100), Color3.fromRGB(35, 20, 50), Color3.fromRGB(255, 255, 255), "AUTO FARM: OFF", Enum.Font.GothamBold, 14
 Instance.new("UICorner", startBtn).CornerRadius = UDim.new(0, 8)
 
 local btnStroke = Instance.new("UIStroke", startBtn)
 btnStroke.Color, btnStroke.Thickness, btnStroke.ApplyStrokeMode = Color3.fromRGB(100, 40, 180), 1, Enum.ApplyStrokeMode.Border
 
 local statsFrame = Instance.new("Frame", frame)
-statsFrame.Size, statsFrame.Position, statsFrame.BackgroundColor3, statsFrame.BackgroundTransparency = UDim2.new(1, -20, 0, 75), UDim2.new(0, 10, 0, 185), Color3.fromRGB(35, 20, 50), 0.5
+statsFrame.Size, statsFrame.Position, statsFrame.BackgroundColor3, statsFrame.BackgroundTransparency = UDim2.new(1, -20, 0, 72), UDim2.new(0, 10, 0, 145), Color3.fromRGB(35, 20, 50), 0.5
 Instance.new("UICorner", statsFrame).CornerRadius = UDim.new(0, 8)
 
 local statsStroke = Instance.new("UIStroke", statsFrame)
@@ -244,28 +121,7 @@ end
 
 local earnedLabel = createLabel(statsFrame, "+0 Gold (0/h)", CorGoldAndBlock, UDim2.new(0, 5, 0, 4), 13, Enum.Font.GothamBold)
 local blocksLabel = createLabel(statsFrame, "+0 Gold Block (0/h)", CorGoldAndBlock, UDim2.new(0, 5, 0, 24), 13, Enum.Font.GothamBold)
-local ycLabel     = createLabel(statsFrame, "+0 Yellow Candy (0/h)", CorYellowCandy, UDim2.new(0, 5, 0, 44), 13, Enum.Font.GothamBold)
-local pcLabel     = createLabel(statsFrame, "+0 Purple Candy (0/h)", CorPurpleCandy, UDim2.new(0, 5, 0, 64), 13, Enum.Font.GothamBold)
 local timeLabel   = createLabel(statsFrame, "00:00:00", CorTimer, UDim2.new(0, 5, 0, 48), 12, Enum.Font.Gotham)
-
-ycLabel.Visible = false
-pcLabel.Visible = false
-
-local function updateStatsLayout()
-    if candyModeAtivo then
-        ycLabel.Visible = true
-        pcLabel.Visible = true
-        timeLabel.Position = UDim2.new(0, 5, 0, 88)
-        TweenService:Create(statsFrame, TweenInfo.new(0.2), {Size = UDim2.new(1, -20, 0, 112)}):Play()
-        TweenService:Create(frame, TweenInfo.new(0.2), {Size = UDim2.new(0, 260, 0, 310)}):Play()
-    else
-        ycLabel.Visible = false
-        pcLabel.Visible = false
-        timeLabel.Position = UDim2.new(0, 5, 0, 48)
-        TweenService:Create(statsFrame, TweenInfo.new(0.2), {Size = UDim2.new(1, -20, 0, 72)}):Play()
-        TweenService:Create(frame, TweenInfo.new(0.2), {Size = UDim2.new(0, 260, 0, 270)}):Play()
-    end
-end
 
 local function updateGoldSwitchVisuals()
     if not goldBlockAtivo then
@@ -280,7 +136,6 @@ local function updateGoldSwitchVisuals()
 end
 
 updateGoldSwitchVisuals()
-updateStatsLayout()
 
 switchBtn.MouseButton1Click:Connect(function()
     goldBlockAtivo = not goldBlockAtivo
@@ -296,17 +151,6 @@ switchBtnGold.MouseButton1Click:Connect(function()
     updateGoldSwitchVisuals()
 end)
 
-switchBtnCandy.MouseButton1Click:Connect(function()
-    candyModeAtivo = not candyModeAtivo
-    Config.HouseESP = candyModeAtivo
-    if not candyModeAtivo then
-        LimparESPCasas()
-    end
-    TweenService:Create(switchBtnCandy, TweenInfo.new(0.2), {BackgroundColor3 = candyModeAtivo and Color3.fromRGB(230, 105, 20) or Color3.fromRGB(35, 20, 50)}):Play()
-    TweenService:Create(switchKnobCandy, TweenInfo.new(0.2), {Position = candyModeAtivo and UDim2.new(1, -22, 0.5, 0) or UDim2.new(0, 2, 0.5, 0)}):Play()
-    updateStatsLayout()
-end)
-
 local function getGoldSeguro()
     local dataFolder = player:FindFirstChild("Data")
     if dataFolder and dataFolder:FindFirstChild("Gold") then return tonumber(dataFolder.Gold.Value) or 0 end
@@ -317,46 +161,6 @@ local function getGoldSeguro()
         end
     end
     return 0
-end
-
-local function getCandiesSeguro()
-    local roxa, amarela = 0, 0
-    local dataFolder = player:FindFirstChild("Data")
-    if dataFolder then
-        for _, item in ipairs(dataFolder:GetChildren()) do
-            local nome = string.lower(item.Name)
-            local val = tonumber(item.Value) or 0
-            if string.find(nome, "candy") then
-                if string.find(nome, "purple") or string.find(nome, "pink") or string.find(nome, "roxa") or string.find(nome, "rosa") then
-                    roxa = roxa + val
-                elseif string.find(nome, "yellow") or string.find(nome, "orange") or string.find(nome, "amarela") or string.find(nome, "gold") then
-                    amarela = amarela + val
-                end
-            end
-        end
-    end
-
-    local function checarContainer(container)
-        if not container then return end
-        for _, tool in ipairs(container:GetChildren()) do
-            local nome = string.lower(tool.Name)
-            if string.find(nome, "candy") or string.find(nome, "doce") or string.find(nome, "bala") then
-                local qtd = (tool:FindFirstChild("Amount") and tonumber(tool.Amount.Value)) or 1
-                if string.find(nome, "purple") or string.find(nome, "pink") or string.find(nome, "roxa") or string.find(nome, "rosa") then
-                    roxa = roxa + qtd
-                elseif string.find(nome, "yellow") or string.find(nome, "orange") or string.find(nome, "amarela") then
-                    amarela = amarela + qtd
-                end
-            end
-        end
-    end
-
-    if roxa == 0 and amarela == 0 then
-        checarContainer(player:FindFirstChild("Backpack"))
-        checarContainer(player.Character)
-    end
-
-    return roxa, amarela
 end
 
 local function criarCorredorEsteira(p1, p2)
@@ -394,50 +198,23 @@ local function criarCorredorEsteira(p1, p2)
 end
 
 local autoFarmAtivo, isTraveling = false, false
-local goldEarned, blocksEarned, ycEarned, pcEarned = 0, 0, 0, 0
-local gPerHour, gbPerHour, ycPerHour, pcPerHour = 0, 0, 0, 0
+local goldEarned, blocksEarned = 0, 0
+local gPerHour, gbPerHour = 0, 0
 
 local function atualizarTextosStats()
     earnedLabel.Text = "+" .. formatNum(goldEarned) .. " Gold (" .. formatNum(gPerHour) .. "/h)"
     blocksLabel.Text = "+" .. formatNum(blocksEarned) .. " Gold Block (" .. formatNum(gbPerHour) .. "/h)"
-    ycLabel.Text     = "+" .. formatNum(ycEarned) .. " Yellow Candy (" .. formatNum(ycPerHour) .. "/h)"
-    pcLabel.Text     = "+" .. formatNum(pcEarned) .. " Purple Candy (" .. formatNum(pcPerHour) .. "/h)"
-end
-
-local function VisitarCasasDisponiveis(portas)
-    for _, porta in ipairs(portas) do
-        if not autoFarmAtivo or not candyModeAtivo then break end
-        local root = GetRootPart()
-        if not root or not porta.Parent then break end
-
-        PortasVisitadas[porta] = os.clock()
-        startBtn.Text = "PEGANDO DOCES..."
-
-        root.Anchored = false
-        root.AssemblyLinearVelocity = Vector3.zero
-        root.CFrame = porta.CFrame * CFrame.new(0, 1.5, 0)
-
-        if typeof(firetouchinterest) == "function" then
-            pcall(function()
-                firetouchinterest(root, porta, 0)
-                firetouchinterest(root, porta, 1)
-            end)
-        end
-
-        task.wait(Config.TouchDelay)
-    end
 end
 
 local function desligarAutoFarm()
     autoFarmAtivo, isTraveling = false, false
-    goldEarned, blocksEarned, ycEarned, pcEarned = 0, 0, 0, 0
-    gPerHour, gbPerHour, ycPerHour, pcPerHour = 0, 0, 0, 0
+    goldEarned, blocksEarned = 0, 0
+    gPerHour, gbPerHour = 0, 0
 
     if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
     startBtn.Text, startBtn.BackgroundColor3 = "AUTO FARM: OFF", Color3.fromRGB(35, 20, 50)
     atualizarTextosStats()
     timeLabel.Text = "00:00:00"
-    LimparESPCasas()
 
     local character = player.Character
     if character and character:FindFirstChild("HumanoidRootPart") then
@@ -451,38 +228,26 @@ startBtn.MouseButton1Click:Connect(function()
     if not autoFarmAtivo then return desligarAutoFarm() end
 
     startBtn.Text, startBtn.BackgroundColor3 = "AUTO FARM: ON", Color3.fromRGB(150, 50, 255)
-    goldEarned, blocksEarned, ycEarned, pcEarned = 0, 0, 0, 0
-    gPerHour, gbPerHour, ycPerHour, pcPerHour = 0, 0, 0, 0
+    goldEarned, blocksEarned = 0, 0
+    gPerHour, gbPerHour = 0, 0
     atualizarTextosStats()
 
     task.spawn(function()
         local tempoInicial = os.time()
         local lastGold = getGoldSeguro()
-        local lastRoxa, lastAmarela = getCandiesSeguro()
 
         while autoFarmAtivo do
             local tempoDecorrido = os.time() - tempoInicial
             local currentGold = getGoldSeguro()
-            local curRoxa, curAmarela = getCandiesSeguro()
 
             if currentGold > lastGold then
                 goldEarned = goldEarned + (currentGold - lastGold)
             end
             lastGold = currentGold
 
-            if curAmarela > lastAmarela then
-                ycEarned = ycEarned + (curAmarela - lastAmarela)
-            end
-            if curRoxa > lastRoxa then
-                pcEarned = pcEarned + (curRoxa - lastRoxa)
-            end
-            lastRoxa, lastAmarela = curRoxa, curAmarela
-
             if tempoDecorrido > 0 and (tempoDecorrido % 120 == 0) then
                 gPerHour  = math.floor((goldEarned / tempoDecorrido) * 3600)
                 gbPerHour = math.floor((blocksEarned / tempoDecorrido) * 3600)
-                ycPerHour = math.floor((ycEarned / tempoDecorrido) * 3600)
-                pcPerHour = math.floor((pcEarned / tempoDecorrido) * 3600)
             end
 
             atualizarTextosStats()
@@ -505,19 +270,9 @@ startBtn.MouseButton1Click:Connect(function()
                 continue
             end
 
-            local visitouCasasNesteCiclo = false
-
-            if candyModeAtivo then
-                local portasIniciais = BuscarPortasDisponiveis()
-                if #portasIniciais > 0 then
-                    VisitarCasasDisponiveis(portasIniciais)
-                    visitouCasasNesteCiclo = true
-                end
-            end
-
             local tempoExcedido = false
 
-            if not visitouCasasNesteCiclo and autoFarmAtivo then
+            if autoFarmAtivo then
                 isTraveling = true
                 if currentCorredor then currentCorredor:Destroy() end
 
@@ -526,20 +281,8 @@ startBtn.MouseButton1Click:Connect(function()
                 hrp.Anchored, hrp.CFrame, startBtn.Text = false, CFrame.new(posInicial + Vector3.new(0, 3, 0)), "NA ESTEIRA..."
 
                 local tempoInicioEsteira = os.clock()
-                local ultimoCheckCasas = 0
 
                 while isTraveling and autoFarmAtivo and character and hrp.Parent and humanoid.Health > 0 do
-                    if candyModeAtivo and (os.clock() - ultimoCheckCasas >= 0.4) then
-                        ultimoCheckCasas = os.clock()
-                        local portasMeio = BuscarPortasDisponiveis()
-                        if #portasMeio > 0 then
-                            if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
-                            VisitarCasasDisponiveis(portasMeio)
-                            visitouCasasNesteCiclo = true
-                            break
-                        end
-                    end
-
                     if hrp.Position.Z >= (alvoDaEsteira.Z - 30) then break end
                     if goldBlockAtivo and (os.clock() - tempoInicioEsteira) >= 24 then tempoExcedido = true; break end
                     task.wait(0.1)
@@ -547,15 +290,6 @@ startBtn.MouseButton1Click:Connect(function()
 
                 isTraveling = false
                 if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
-            end
-
-            if not autoFarmAtivo then break end
-
-            if candyModeAtivo then
-                local portasFinais = BuscarPortasDisponiveis()
-                if #portasFinais > 0 then
-                    VisitarCasasDisponiveis(portasFinais)
-                end
             end
 
             if not autoFarmAtivo then break end
