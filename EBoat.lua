@@ -1,1 +1,623 @@
-return(function(...)local C={"IWiVGWBCE","IVStRkLkakiMEkdHACex0v4VEv4+aW/JAKBJw","IVO+cVOv=","IW4ritev=","iJZ%TG;(1","IXSJcC4Jw","IXSrcWBJsC9==";"IKBp8KX==","i+$(:e=HZA-J`H*<+@H*G=%","IKSpctzZ=";"i","IMSJ0uSJwCBEstX==";"iHd$t";"ig%>Q\\A=<U9jPJ@";"IMSr0q4pAXBr8t9==","i[&aTb[\"[>\"+%(uF","IFD9aMSr8td9l5drlFX==";"i%%EfZ+@d";"ijEG#(+@HI","i[\"[V\";f","iA27`I","IOiJ0W4EctuxRW4rw","i,XdN6H,";"IJ4G1KSActexD";"iqL";"ijY.TT[s@B[BC7@Rj!e!Pj=a$kY(","igN#u@.s&H5=3M#q+h&tG","i[W=+?J[]C_Hd(72*A7qO*.sCe*e!";"i:`]\'X";"iJ[Y-3","i[\"#bP=l5","igN#b4gN#>b=*F1KlIO";"IJBJsC4rw5g==","i+%5eI","IKShRKS8=","i[W=RPj\'$JV","i;n";"i%%078lIu4R=%","IJuEOCzVRqSu=";"i%a&Xk+s";"i:onB@;5hn&";"IXJJuOwH4XJVxYLH3Oa==","IJ4JIC+VoCzMRWa==","i.9Z8>","IWi5=";"Ieor/Kg==";"iALB9D=H<k2*.[\\3*L";"Iu+JzXuf+OwH+O0xpuwIc7a==";"IOurmuZJYM+Qc7LI=";"i[Mk$9JpM@";"i=HZ_J;5@;)";"IXSrwWBJwuBpZqeJD","i[?C>@+@*";"i[\"[V\";6V","i[^]OMHqgWs:`!JK*.slulE.Lc=;>";"i9*?-B";"I6a==";"IJ4JIC+xRW4rw5g==","IMBEct+t1k/x0X6fstex0WiV3tZx8KexD","ign4-h","IW4JGt4JwkiMGCz5=","i;B[0,lI-";"i:oRu`JZ$kq+P";"i.PH1Z%@UkE=+ZbD9]D9c","iW3f<C=3M`c+P","i+%(ls","i;([QB";"IX6fsq4rwt6X=";"Im4rokSJpuo9=","i;<e-O";"IM6fZ","i.5\"NI*NL@";"igf-FV","IOStBkSJ0";"i%:!(XH!e[tAk^!Rj\'$JV","iAVo:SA2CMS+h9Vo=%","igN#b4gN#>b=*F1KlIBK6JD)\'!=^@";"Iu4pwC9==";"i:Z=#6<*\',V+s";"ig..#7JZuf\\*.B-a96)JB=HZ/E.l>","i:Z9YR+`d3V+hZTn=%";"i.<KAnA27`I";"i+m3l);f","Iu4hGbX==";"IkiHGCSI=";"IJzVGW/xgKeVEWBxf","Im4rokSJpuoHnO4pLt6g=";"i[Ql\\1Hk9";"i=HZU?HqgGe","IbBJwWg==","IMSJ0XSG1W4Mwt6I=";"IkiMwq6f/","i.5_(1HLa@";"iJ#U^g+P";"IJzCEt6fVWBtR";"IXBE8W4VRKeVZMiJ1";"IXBrwt4JwuSE2tJH1b4J8";"iA=\\Y`%\\PG%jqqZ/YIa";"i=HZA-J;","iPtlLqH\'3";"iqDE3k+h(/^9:JgrHd2Q%B$>ALqF";"i.<KAnW*^5AJ_N#cHk9";"ij\'$JKHk9";"IXSpgCzJwtuxRW/MwWSh8tev=";"IO6p/t6f0KX==";"Im6fgCeMyq4pctSJZ","IJexEkZEckzJ0uiMGC4u=","ilEW[B[^O","IkBrIKX==";"I5y925y925y9=";"Im6fgCeMdt6CGWa==","IKSJ1W9==";"IVStRkLkaW4EAqeXaWeJDCdHLtmHGv4foW6VEka==","IJSp1C+tRkZxlq6hZ";"i9+I8A=3M`c+P";"IvpHok/H8tmHyK6fZbm9l","i=lJ[<";"iW:","IuSxGW4u=";"i+CUT^=H_\"0";"i;<..>lr","Ivg==","IJ4JICpxsK6hEt9==","igf8Ch+P";"IXBpsqiHGKS8=","IeLaA3wJZFwZlV6XEtdJZFX==","Imex+texst6fZK6f0OSK=";"ItBrwW6p0";"i[,[V8ld.QNHL`","Ik4pZ";"IM4JDCzVRbX==";"IOZ+aMJxuMuEmXmIc7a==";"IM4p0KX==";"i<Ji%ZlEW8,[XbDl9CtS";"iH,";"ItSpAtX==","i[QS/9HLh\">JZ%t";"IO4Jwk9==";"i:#<;SlLtRNPtHT";"IJuM1WOv=";"IMSr0q4pA";"IW6p0q9==";"IJ4roKSG+t6hGbX==","Im4p8W4rit6Jcm4rokSJD";"IO6rZWwHzWShZv+V8WSxP";"IX6x0qetE";"i*A@=$+h5(","IJuM1WX==","iBM*jAB#>s*JZ$Ucli>$FlEeA-HF:m+<l6$3*-JP/HqgGe";"igN#b4gN#>b=*F1KlIBWa[MC/`;n";"i.B8$5H9c<29]D9c","i[\"gTNgeY8","i[QjbaPQZ(T.s\"7","i.<KAn","IC4pLW4u=";"i[\"gT(+am1t[^g:LgK7Wh";"Im4E/q4h1tSG0M4JgC4GxWSME";"i:Z=#alr","IuZJyO0opgICHOZM3YL9=","Ieor1WBMEb9==";"i%g(p9=H)","i.bLL2+P","iJ_1@e";"iA2GE\"+hct6Ji","IXeHgWzEOCzVRqSJxWSME";"IM4JgC4GxWSME";"IX0twK6oE";"Im6fDC4pcKSu=";"IVO9wtylE5yVZYLug5BX=","i+m1\'sA=b]","i[^]OMHqgWs[QSWXl\'I,5+h(:CJZ$N","i[t=$hHd>+";"i<*\',V+F.:";"IMSJ0M4JDKSJct4pcCz5=","ij475RJZgkr;bios;<O(&HduR";"IXJJuOwH4XJVxYLH3MZK=","IOBpAtX==","I6X==";"IMex0t6EwKX==";"i.5\"hn=7r3V=)k*","IXSGGkBpsC4Jw";"ICzEgt6rB";"Iv+CRW4XaXBhRKS8aF9==","ImzJAK6fRq6X=","IXBpsqSCwWiJct+xRW4rw5g==","iAk^IIli>6?;(?E<","IXSpcXSr8W4EZtX==";"IC6fgK6xP";"Im4rokSJpuoHnm4E/q4h1tSG0","i=H_@G","IKShEKev=";"ijElHI=H_\"0";"IJ4JIC+hGKBJ8","i.<KAnAL>]&lSCd(*A7qO*.sCe*e!";"iJZdkC;(N","IXeJ0WwH4KeVAvd0aX/J1W4XaKmHdWSp0","IO6rokSJdCeM0WSIhXSh1KS8=","iqDE3J=i89A+kX,kHd2Q%B$>ALqF";"i+$(B$";"i[MCdPld-Y(=HZ]`","ijEG#(+@ljiJi";"ImexH";"I7Sa1","IJ4roKSGukBpckSo1CzMEka==";"i[KWXj<*!X*[nBFW<JR\".APsRL","IM6foWX==";"iqDE3:H2nns[?Ka8l;`Q\"F_3V","iJ\\`7$H\'s()H,";"i.PH1Z%@UkE=JT\\3+P";"IMBE8W+xRW4rw";"Ik4p1k/5=";"i:Z9YR+\\j4r=HZ]\\","IuiMotzx3tBtDteX=","i[XbDl9CQa5;5&Cd%g,W4H\'s()Hl9";"i.lm`n;(sPY"}for b,s in ipairs({{1;215};{1,26};{27,215}})do while s[1]<s[2]do C[s[1]],C[s[2]],s[1],s[2]=C[s[2]],C[s[1]],s[1]+1,s[2]-1 end end local function b(b)return C[b+18794]end do local b=table.insert local s={o=53,E=37,N=59,U=63,["2"]=58;Q=60,r=61;c=46;["1"]=41,k=28;e=23,h=49;["0"]=52;["3"]=15,["9"]=0,K=24,b=30;p=5,I=56;W=27,X=16;V=9,g=48,s=35;m=18,j=42;v=8,F=10,L=34,S=54;G=33,D=51,M=17,O=19;t=25;C=29,R=47,["5"]=12,T=62;J=21,["6"]=22,z=7;Y=14,l=40,H=1;a=32,y=3;f=57;q=26,["+"]=4,["4"]=6;["7"]=11,Z=36,P=43,x=13,u=20;B=38;w=50;["8"]=44;n=31;i=55,d=2;["/"]=39,A=45}local X=type local y=table.concat local R=string.sub local f=math.floor local v=string.len local F=C local i=string.char local z={["8"]=44;["2"]=68;d=40;r=60;S=43,N=53,["#"]=48,G=6;["\\"]=46;e=82,M=56;T=0;U=5;_=20,E=72,["+"]=32;["6"]=59;["`"]=47,["="]=37,["1"]=62,F=15,s=11,o=73;H=35;["9"]=38;["4"]=45;I=71;A=26,h=50,["<"]=10,V=67;Y=14,C=79;J=33,l=34;a=49,["/"]=16,["["]=21,Q=2,O=9,j=25,W=28;t=1;B=12;["!"]=41,[">"]=76;R=80;["\""]=57,["^"]=3,["("]=66;["&"]=84;D=74,g=22,c=83,["0"]=17,["3"]=8,X=55;["*"]=31;["$"]=77;["@"]=51,Z=75;["5"]=65;["?"]=29,u=58;[";"]=36;L=69,["]"]=4,m=78,i=63,n=81,q=13,[":"]=24;f=54,b=64,["7"]=61;p=19;[")"]=7,[","]=30,["\'"]=70;k=42,K=52,["."]=27,["-"]=18,["%"]=23;P=39}for C=1,#F,1 do local g=F[C]if X(g)=="string"then local X=R(g,1,1)if X=="I"then g=R(g,2)local X=v(g)local z={}local k=1 local L=0 local H=0 while k<=X do local C=R(g,k,k)local y=s[C]if y then L=L+y*(64^((3-H)))H=H+1 if H==4 then H=0 local C=f(L/65536)local s=f((L%65536)/256)local X=L%256 b(z,i(C,s,X))L=0 end elseif C=="="then b(z,i(f(L/65536)))if k>=X or R(g,k+1,k+1)~="="then b(z,i(f((L%65536)/256)))end break end k=k+1 end F[C]=y(z)elseif X=="i"then g=R(g,2)local s=v(g)local X={}local k=1 while k<=s do local C=(s-k)+1 local y=C>=5 and 5 or C local v=0 local F=y>1 for C=0,4,1 do local b if C<y then local s=R(g,k+C,k+C)b=z[s]if not b then F=false break end else b=84 end v=v*85+b end if F then local C=f(v/16777216)%256 local s=f(v/65536)%256 local R=f(v/256)%256 local F=v%256 if y==5 then b(X,i(C,s,R,F))elseif y==4 then b(X,i(C,s,R))elseif y==3 then b(X,i(C,s))elseif y==2 then b(X,i(C))end end k=k+y end F[C]=y(X)end end end end local s={b(-18716);b(-18782),b(-18591);b(-18646),b(-18679);b(-18766),b(-18791),b(-18647),b(-18696);b(-18639),b(-18786),b(-18635),b(-18708);b(-18700);b(-18614),b(-18740),b(-18723);b(-18587),b(-18666);b(-18701),b(-18758);b(-18784),b(-18615),b(-18644),b(-18732),b(-18695),b(-18739);b(-18676);b(-18761);b(-18752),b(-18780);b(-18709),b(-18632);b(-18628),b(-18649);b(-18659);b(-18774);b(-18607),b(-18637);b(-18673),b(-18764);b(-18600),b(-18759),b(-18601),b(-18743);b(-18654);b(-18781);b(-18712);b(-18682),b(-18767),b(-18613);b(-18596);b(-18675),b(-18633),b(-18661),b(-18735);b(-18651),b(-18678);b(-18694),b(-18755);b(-18702),b(-18693),b(-18665),b(-18750);b(-18748);b(-18583);b(-18608),b(-18684),b(-18631);b(-18592),b(-18605);b(-18584),b(-18733);b(-18725);b(-18603),b(-18745),b(-18706);b(-18699);b(-18658),b(-18598);b(-18736),b(-18606),b(-18685);b(-18790);b(-18727),b(-18722);b(-18655),b(-18768),b(-18579);b(-18662);b(-18744),b(-18668);b(-18713);b(-18756),b(-18788);b(-18626);b(-18590);b(-18763),b(-18757);b(-18793);b(-18753);b(-18683),b(-18620);b(-18650),b(-18711),b(-18710),b(-18729);b(-18597);b(-18777),b(-18698),b(-18737),b(-18625),b(-18610),b(-18680);b(-18714);b(-18686);b(-18660);b(-18619),b(-18621),b(-18677),b(-18731);b(-18747)}return(function(C,X,y,R,f,v,F,i,z,g,k,L,H,q,n,T,N,j,u,t,a,A,p,r,U,B,c,V,P,K,D,w)u,H,T,q,p,N,V,L,K,A,a,D,w,r,j,U,B,n,P,c,t=function(C,b,X)local y=n(b)local R=function(R,v)return r(C,{R,v;[s[54]]=2},b,y,f and f(1)or X)end if k then k(R,X)end return R end,function(...)return{[s[54]]=z(s[4],...),...}end,function(C,b,X)local y=n(b)local R=function(R,v,F,i)return r(C,{R;v;F,i,[s[54]]=4},b,y,f and f(1)or X)end if k then k(R,X)end return R end,function(C)V[C]=V[C]-1 if 0==V[C]then V[C],w[C]=nil,nil end end,function(C,b,X)local y=n(b)local R=function(R,v,F,i,z,g,k)return r(C,{R,v,F;i;z,g;k,[s[54]]=7},b,y,f and f(1)or X)end if k then k(R,X)end return R end,function(C,b,s)local X=n(b)local y=function(...)return r(C,H(...),b,X,f and f(1)or s)end if k then k(y,s)end return y end,{},function(C,b,X)local y=n(b)local R=function(R,v,F,i,z,g)return r(C,{R;v;F;i,z;g;[s[54]]=6},b,y,f and f(1)or X)end if k then k(R,X)end return R end,function(C)local b,s=1,C[1]while s do V[s],b=V[s]-1,1+b if 0==V[s]then V[s],w[s]=nil,nil end s=C[b]end end,0,function(C,b,X)local y=n(b)local R=function(R,v,F)return r(C,{R,v;F;[s[54]]=3},b,y,f and f(1)or X)end if k then k(R,X)end return R end,function(C,b,X)local y=n(b)local R=function(R,v,F,i,z)return r(C,{R;v,F;i;z;[s[54]]=5},b,y,f and f(1)or X)end if k then k(R,X)end return R end,{},function(y,R,f,v,F)local i,z,g,k,n,N,A,r,V,K,h,W,m,I,d,E,Z,G,Y,Q,J,M,e,o,l,S,x,O,C2,b2,s2,X2,y2,R2,f2,v2,F2,i2,z2,g2,k2,L2,H2,q2,n2,T2,N2,j2,u2,t2,a2,A2,p2,r2,U2,B2,c2,V2,P2,K2,D2,w2,h2,W2,m2,I2,d2,E2,Z2,G2,Y2,Q2,J2,M2,e2,o2,l2,S2,x2,O2,Ci while y do if y>8143455 then if 12418049>y then if 10645764.5>y then if y>9396785.5 then if y>9876799 then if 10325360.5>y then if y<10179791 then if 9963308.5>y then k2,Z2,x2,s2,S2,I2,T2=d2,s[56],s[108],s[14],d2,s[93],d2 N=F[Z2]Z2=nil Z2=s[58]b2=N[Z2]N,Z2=nil,nil R2=s[56]Z2=F[R2]R2=nil R2=s[58]N=Z2[R2]Z2,R2=nil,nil Z2=6465379>15708237 T2[s2]=Z2 T2,s2,Z2=nil,nil,nil k2[x2]=N k2,x2,N=nil,nil,nil S2[I2]=b2 S2,I2,b2=nil,nil,nil S2=17 I2=S2 S2=nil S2=1 k2=S2 S2=nil S2=-1 x2=S2 S2=nil S2=0 I2=X(I2)or C(s[118])k2=X(k2)or C(s[87])x2=X(x2)or C(s[6])T2=x2<S2 S2=nil S2=I2-x2 I2=nil y=16422644 elseif 10055570.5>y then m2=nil m=B()Z=nil w[m]=R[1]Y,d2=nil,nil S2=B()w[S2]=d2 d2=nil d2=B()w[d2]=m2 m2=nil m2=B()w[m2]=Y Y=nil Y=B()w[Y]=Z Z=nil I2=w[m]k2=b(-18657)Z=I2[k2]I2,k2=nil,nil k2=a(12492309,{m,Y;m2;S2},F)I2=s[29]I2=Z[I2]I2=c(I2,F,Z,k2)I2,Z,k2=nil,nil,nil I2=w[m]k2=s[90]Z=I2[k2]I2,k2=nil,nil k2=a(1984689,{d2},F)I2=s[29]I2=Z[I2]I2=c(I2,F,Z,k2)I2,Z,k2=nil,nil,nil I2=w[f[1]]k2=s[90]Z=I2[k2]I2,k2=nil,nil I2=s[29]I2=Z[I2]k2=u(13880536,{d2,S2;m2,m;Y},F)I2=c(I2,F,Z,k2)I2,Z,k2=nil,nil,nil m=q(m)m=nil S2=q(S2)S2=nil d2=q(d2)d2=nil m2=q(m2)m2=nil Y=q(Y)Y=nil B2=H()y=nil else d2=9244684<138176 B2=H(d2)d2=nil y=nil end else if 10264342>y then c2,a2=y,s[28]S=F[a2]a2=nil a2=s[22]W=S[a2]S,a2=nil,nil a2=s[36]S=c(W,F,T2,a2)W,a2=nil,nil y,R2=S and 13727485 or 1258685,S S=nil elseif 10281546>y then x2,s2=y,s[5]T2=F[s2]s2=nil N=s[82]b2=I2[N]N=nil s2=c(T2,F,b2)T2,b2=nil,nil T2=0 k2=s2 or T2 x2,s2,T2=nil,nil,nil B2=H(k2)k2=nil y=nil else S2=s[28]Z=F[S2]S2=nil S2=b(-18738)Y=Z[S2]Z,S2=nil,nil k2,I2=b(-18765),b(-18642)x2={c(Y,F,m2,I2,k2)}S2,Z=x2[2],x2[1]x2,Y,I2,k2=nil,nil,nil,nil d2=S2 S2=nil m2=Z Z=nil Z=0 Y=d2==Z Z=nil y=Y and 7831670 or 4048009 Y=nil end end else if 10542782>y then if 10379193>y then T2=w[f[6]]x2,y=T2,T2 and 380576 or 13909176 T2=nil elseif y<10452180 then m,d2,S2,Z,x2=R[1],R[2],R[6],R[5],s[42]k2=F[x2]m2,Y=R[3],R[4]x2=nil x2=s[60]I2=k2[x2]k2,x2=nil,nil x2=s[84]k2=c(I2,F,x2,m)I2,x2=nil,nil x2=s[122]s2,S,b2,l,N,W,a2,T2,J2,o,u2,R2,I2,Z2,c2=s[7],k2,k2,k2,s[16],s[106],s[26],k2,s[116],s[34],s[19],s[15],k2,k2,k2 n=F[o]X2=k2 o=nil o=s[60]D2=n[o]n,o=nil,nil o2,z,o,q2=0,-10,1,20 n=c(D2,F,o,z,o2,q2)D2,o,z,o2,q2=nil,nil,nil,nil,nil o,E2,z,D2,o2,g=1,Z,d2,Y,m2,s[109]Q=F[g]q2=S2 g=nil g=s[19]d=Q[g]Q,g=nil,nil Q=b(-18762)P2=d[Q]d,Q=nil,nil l[u2]=P2 l,u2,P2=nil,nil,nil X2[J2]=E2 X2,J2,E2=nil,nil,nil S[a2]=q2 S,a2,q2=nil,nil,nil c2[W]=o2 c2,W,o2=nil,nil,nil Z2[R2]=z Z2,R2,z=nil,nil,nil b2[N]=o b2,N,o=nil,nil,nil T2[s2]=D2 T2,s2,D2=nil,nil,nil I2[x2]=n I2,x2,n=nil,nil,nil y=nil B2=H(k2)else d2=nil d2=nil m2=nil m2=nil Y=nil Y=nil Z=nil Z=nil B2=H()y=nil end else if y<10598696 then m2,Y,Z=nil,nil,nil m=nil m=nil B2=H()y=nil else m=w[f[1]]d2,Y=s[15],s[45]S2=w[f[2]]k2=w[f[3]]I2=c(S2,F,k2)S2,k2=nil,nil k2=b(-18595)T2=w[f[2]]b2=w[f[4]]s2=c(T2,F,b2)T2,b2=nil,nil T2=s[31]x2=s2 ..T2 T2,s2=nil,nil S2=k2 ..x2 x2,k2=nil,nil Z=I2 ..S2 S2,I2=nil,nil m2=Y..Z Z,Y=nil,nil m[d2]=m2 m,d2,m2=nil,nil,nil Y,d2=s[45],s[15]m=w[f[5]]S2=w[f[2]]k2=w[f[6]]I2=c(S2,F,k2)S2,k2=nil,nil T2=w[f[2]]b2=w[f[7]]s2=c(T2,F,b2)k2=b(-18585)T2,b2=nil,nil T2=s[31]x2=s2 ..T2 T2,s2=nil,nil S2=k2 ..x2 x2,k2=nil,nil Z=I2 ..S2 S2,I2=nil,nil m2=Y..Z Z,Y=nil,nil m[d2]=m2 m,d2,m2=nil,nil,nil d2,Y=s[15],s[45]m=w[f[8]]S2=w[f[2]]k2=w[f[9]]I2=c(S2,F,k2)S2,k2=nil,nil T2=w[f[2]]b2=w[f[10]]s2=c(T2,F,b2)k2=b(-18634)T2,b2=nil,nil T2=s[31]x2=s2 ..T2 T2,s2=nil,nil S2=k2 ..x2 x2,k2=nil,nil Z=I2 ..S2 S2,I2=nil,nil m2=Y..Z Z,Y=nil,nil m[d2]=m2 m,d2,m2=nil,nil,nil Y,d2=s[45],s[15]m=w[f[11]]S2=w[f[2]]k2=w[f[12]]I2=c(S2,F,k2)S2,k2=nil,nil k2=b(-18652)T2=w[f[2]]b2=w[f[13]]s2=c(T2,F,b2)T2,b2=nil,nil T2=s[31]x2=s2 ..T2 T2,s2=nil,nil S2=k2 ..x2 x2,k2=nil,nil Z=I2 ..S2 S2,I2=nil,nil m2=Y..Z Z,Y=nil,nil m[d2]=m2 m,d2,m2=nil,nil,nil y=nil B2=H()end end end else if 9596999.5>y then if 9556429>y then if y<9483414 then m=nil m=nil I2=nil I2=nil y=9835555 elseif 9552194>y then k2,s2,R2,T2,I2=d2,s[38],s[44],m2,s[15]S2=w[f[14]]Z2=F[R2]x2,b2=s[44],b(-18719)R2=nil R2=s[60]N=Z2[R2]Z2,R2=nil,nil c2=w[f[10]]W=s[104]R2=c2[W]c2,W=nil,nil S=w[f[10]]c2,a2=-5000,s[105]W=S[a2]S,a2=nil,nil Z2=c(N,F,R2,c2,W)N,R2,c2,W=nil,nil,nil,nil N=0 T2[s2]=N T2,s2,N=nil,nil,nil k2[x2]=Z2 k2,x2,Z2=nil,nil,nil S2[I2]=b2 S2,I2,b2=nil,nil,nil S2=5 I2=S2 S2=nil S2=1 k2=S2 S2=nil S2=-1 x2=S2 S2=nil I2=X(I2)or C(s[118])S2=0 k2=X(k2)or C(s[87])x2=X(x2)or C(s[6])T2=x2<S2 S2=nil S2=I2-x2 I2=nil y=12089147 else N=w[f[10]]s2=N N=nil y=14504810 end else if y<9562680 then S2=w[f[5]]k2=c(S2,F,I2)S2,k2=nil,nil S2=9423011<=14447621 Y=S2 S2=nil y=3166577 elseif y<9570888 then Z2,y=Z,7634185 else Z,y=m,1753050 end end else if y<9793207 then if y<9693529 then S2=1751255<=9094711 B2=H(S2)S2=nil y=nil elseif 9771913.5>y then Z2=s[28]N=F[Z2]s2=y Z2=nil Z2=s[22]b2=N[Z2]N,Z2=nil,nil Z2=b(-18775)N=c(b2,F,Y,Z2)b2,Z2=nil,nil T2,y=N,N and 16138756 or 16350134 N=nil else N=s[28]b2=F[N]N=nil N=s[22]s2=b2[N]b2,N=nil,nil N=b(-18760)b2=c(s2,F,k2,N)s2,N=nil,nil x2=b2 b2=nil y=163422 end else if 9822032>y then T2=s[34]x2=F[T2]T2=nil T2=s[60]k2=x2[T2]x2,T2=nil,nil s2,T2,b2,N=2,0,.5,0 x2=c(k2,F,T2,s2,b2,N)k2,T2,s2,b2,N=nil,nil,nil,nil,nil I2=x2 x2=nil y=7909404 else S2,I2=Y(Z,S2)y=S2 and 6353702 or 4836427 end end end end else if y>8969447 then if y>9172987.5 then if y>9264704.5 then if y<9334468.5 then m,y,d2,Y,Z,m2=nil,14315169,nil,nil,nil,nil else k2=b(-18641)k2=m[k2]k2=c(k2,F,m,Z)S2=k2 k2=nil y=13841605 end else if 9203241>y then x2=w[f[7]]s2=s[39]s2=x2[s2]s2=c(s2,F,x2)s2,x2=nil,nil x2=nil w[f[7]]=x2 x2=nil y=1699390 elseif y<9228926.5 then Z,S2=m2(Y,Z)y=Z and 6763697 or 13151815 else m2,y,Y,Z,d2,m=nil,15109964,nil,nil,nil,nil end end else if 9137876>y then if 9067317.5>y then x2,k2=s[81],b(-18643)S2=w[f[1]]x2=S2[x2]I2=H(c(x2,F,S2,k2))x2,S2,k2=nil,nil,nil Z=c(d2,F,U(I2))Z,I2=nil,nil k2=s[18]I2=w[f[1]]S2=I2[k2]I2,k2=nil,nil Z=c(d2,F,S2)Z,S2=nil,nil y=3059959 elseif y<9105517.5 then x2,N,b2,s2=nil,nil,nil,nil s2=s[44]T2=F[s2]s2=nil s2=s[117]x2=T2[s2]T2,s2=nil,nil b2,s2=.5,b(-18630)s2=m[s2]s2=c(s2,F,m,d2,b2)b2=nil T2=c(x2,F,s2,d2)x2,s2=nil,nil N=s[56]b2=F[N]N=nil N=s[60]s2=b2[N]b2,N=nil,nil N,R2,Z2=15,2,15 b2=c(s2,F,N,Z2,R2)s2,N,Z2,R2=nil,nil,nil,nil Z2=s[56]N=F[Z2]Z2=nil Z2=s[60]s2=N[Z2]N,Z2=nil,nil S=2 W=Y/S R2,Z2=0,0 S=nil S=2 c2=W+S S,W=nil,nil N=c(s2,F,Z2,R2,c2)s2,Z2,R2,c2=nil,nil,nil,nil s2=11423575<8174203 x2=c(I2,F,T2,b2,N,s2)x2,b2,N,s2=nil,nil,nil,nil N=s[56]b2=F[N]N=nil N=s[60]s2=b2[N]b2,N=nil,nil N,R2,Z2=15,2,15 b2=c(s2,F,N,Z2,R2)s2,N,Z2,R2=nil,nil,nil,nil Z2=s[56]N=F[Z2]Z2=nil Z2=s[60]s2=N[Z2]N,Z2=nil,nil Z2=0 S=-Y R2,a2=0,2 W=S/a2 a2,S=nil,nil S=2 c2=W-S S,W=nil,nil N=c(s2,F,Z2,R2,c2)s2,Z2,R2,c2=nil,nil,nil,nil s2=8249316<6302534 x2=c(I2,F,T2,b2,N,s2)x2,b2,N,s2=nil,nil,nil,nil x2=w[m2]B2=H(x2)x2=nil y=nil else y=x2 x2=nil S2=k2 k2=nil y=6247567 end else if 9150021.5>y then Z2=b(-18754)s2=w[f[14]]b2,c2=s[15],s[121]R2=I2 ..c2 c2=nil N=Z2 ..R2 R2,Z2=nil,nil s2[b2]=N s2,b2,N=nil,nil,nil N=s[57]b2=F[N]N=nil N=s[48]s2=b2[N]b2,N=nil,nil N=1 b2=c(s2,F,N)s2,b2,N=nil,nil,nil I2=nil I2=nil y=16422644 elseif 9156260>y then b2,R2=y,s[28]Z2=F[R2]R2=nil R2=s[22]N=Z2[R2]Z2,R2=nil,nil R2=s[77]Z2=c(N,F,T2,R2)N,R2=nil,nil y,s2=Z2 and 11793615 or 2051429,Z2 Z2=nil else d2,m2,Y=nil,nil,nil m2=s[51]d2=F[m2]m2=nil m2=b(-18792)m=d2[m2]d2,m2=nil,nil m2=w[f[1]]d2=c(m,F,m2)m,d2,m2=nil,nil,nil B2=H()y=nil end end end else if y<8475524.5 then if 8318359.5>y then if y<8213304.5 then m,m2=R[1],b(-18717)d2=F[m2]m2=nil S2=s[96]Z=F[S2]S2=nil S2=s[83]Y=Z[S2]Z,S2=nil,nil Z=H(c(Y,F,m))Y=nil m2=c(d2,F,U(Z))d2,Z=nil,nil d2,y=nil,15463300 elseif y<8264431.5 then y=S2 and 15872499 or 4234774 S2=nil else a2,c2=s[28],y S=F[a2]a2=nil a2=s[22]W=S[a2]S,a2=nil,nil a2=s[119]S=c(W,F,T2,a2)W,a2=nil,nil y,R2=S and 10750092 or 15014977,S S=nil end else if 8337464>y then b2=w[m2]s2=b2+x2 b2=nil w[m2]=s2 s2=nil y=1424139 elseif 8365441.5>y then Z,S2=m2(Y,Z)y=Z and 13227282 or 10580292 else b2,x2,s2,I2,R2,Z,k2,T2=b(-18589),s[10],s[93],s[3],s[10],S2,S2,S2 Z2=F[R2]R2=nil R2=s[60]N=Z2[R2]Z2,R2=nil,nil R2=b(-18582)Z2=c(N,F,R2)N,R2=nil,nil R2=w[f[3]]c2=w[f[4]]N=R2*c2 c2,R2=nil,nil T2[s2]=N T2,s2,N=nil,nil,nil k2[x2]=Z2 k2,x2,Z2=nil,nil,nil Z[I2]=b2 Z,I2,b2=nil,nil,nil y=16771930 end end else if y>8698871 then if y<8795477 then y=s2 s2=nil x2=T2 T2=nil y=13909176 else y=x2 x2=nil I2,y=k2,k2 and 1462844 or 7392042 k2=nil end else if 8569376>y then y=x2 x2=nil y,S2=k2 and 2642145 or 6247567,k2 k2=nil elseif 8634903>y then Z2=s[17]N=F[Z2]Z2=nil Z2=s[73]b2=N[Z2]N,Z2=nil,nil N=c(b2,F)b2=nil s2=N-I2 N=nil b2=.4 T2=s2>=b2 b2,s2=nil,nil x2=T2 T2=nil y=11906987 else y=nil B2=H(m2)end end end end end else if 11525315.5>y then if y<11131238.5 then if y<10848328.5 then if y>10741114.5 then if y<10750256 then y=c2 c2=nil N=R2 R2=nil y=5841280 elseif y<10767224 then I2=nil I2=nil y=2518176 else y=x2 x2=nil I2,y=k2,k2 and 11080688 or 16618978 k2=nil end else if y<10693834.5 then k2=w[f[1]]x2,T2=d2,nil k2[x2]=T2 k2,x2,T2=nil,nil,nil y=4484542 elseif 10722688.5>y then m2=s[81]m2=m[m2]Y=s[89]m2=c(m2,F,m,Y)Y=nil y=m2 and 15633868 or 5211289 m2=nil else b2=w[m]s2=b2+x2 b2=nil w[m]=s2 s2=nil y=1424139 end end else if 11088595.5>y then if 10995293.5>y then T2,S2=x2,k2 Z=T2 T2=nil Y=S2 S2=nil s2=0 T2=m>s2 s2=nil S2,y=T2,T2 and 877709 or 16112520 T2=nil elseif y<11079323 then T2=nil T2=nil y=4141914 else Y={[S2]=I2}I2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil m=w[f[2]]S2=s[40]m2=w[f[4]]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil x2=y T2=w[f[6]]y,k2,S2=T2 and 2363819 or 15487880,T2,s[7]T2=nil end else if 11104160.5>y then m=w[f[1]]m2=w[f[2]]d2=s[63]m[d2]=m2 m,d2,m2=nil,nil,nil y=nil B2=H()else S2=w[f[4]]I2=c(S2,F)S2=nil x2=0 k2=#I2 S2=k2>x2 x2,k2=nil,nil y=S2 and 11726308 or 10750420 S2=nil end end end else if 11371093>y then if y<11269162 then if y<11169222.5 then y=S2 and 16325650 or 9547977 S2=nil elseif 11228077.5>y then I2=not Z S2=I2 I2=nil y=11150659 else y=b2 b2=nil x2=s2 s2=nil y=13833328 end else if y<11274755 then T2=w[f[3]]x2,y=T2,T2 and 8573799 or 11906987 T2=nil elseif 11321137.5>y then k2=s[63]I2=Z[k2]k2=nil S2=I2 I2=nil y=2760753 else y=R2 R2=nil b2=Z2 Z2=nil y=3625436 end end else if 11406806>y then if y<11379669.5 then m=w[f[11]]d2=s[39]d2=m[d2]d2=c(d2,F,m)d2,m=nil,nil m=nil w[f[11]]=m m=nil y=13080544 elseif 11392309.5>y then Y={[S2]=I2}I2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil m=w[f[7]]d2=c(m,F)m,d2=nil,nil y=nil B2=H()else m,Z,d2=R[1],s[42],R[2]Y=F[Z]Z=nil Z=s[60]m2=Y[Z]Y,Z=nil,nil Z,I2=s[113],b(-18653)S2=F[I2]I2=nil Y=c(m2,F,Z,S2)m2,Z,S2=nil,nil,nil m2=B()w[m2]=Y Y=nil Y=w[m2]S2,Z=b(-18612),s[3]Y[Z]=S2 Y,Z,S2=nil,nil,nil Z=d2-m S2=b(-18705)Y=Z[S2]Z,S2=nil,nil S2=d2-m I2=b(-18724)Z=S2[I2]S2,I2=nil,nil S2=B()w[S2]=Z Z=nil Z,x2=2000,s[96]k2=F[x2]x2=nil x2=b(-18656)I2=k2[x2]k2,x2=nil,nil x2=Y/Z k2=c(I2,F,x2)I2,x2=nil,nil x2=1 I2=t(5499741,{m2,f[1],S2,f[2]},F)T2=x2 x2=nil s2=1 b2,x2=s2,k2 s2=nil T2=X(T2)or C(s[118])x2=X(x2)or C(s[87])b2=X(b2)or C(s[6])s2=0 N=b2<s2 s2=nil s2=T2-b2 T2=nil y=2031799 end else if y<11458148 then I2=nil I2=nil y=2795308 else x2,y=k2,7258976 end end end end else if y>12051344.5 then if y>12262937.5 then if y<12329944 then if y<12276421 then Z2=s[17]N=F[Z2]Z2=nil Z2=s[73]b2=N[Z2]N,Z2=nil,nil N=c(b2,F)b2=nil s2=N-k2 N=nil b2=24 T2=s2>=b2 b2,s2=nil,nil x2=T2 T2=nil y=906768 elseif y<12294647.5 then y=m2 and 12494413 or 15637740 else I2=s[62]S2=m[I2]I2=nil k2=s[72]I2=m[k2]k2=nil d2=S2 S2=nil m2=I2 I2=nil k2=s[38]I2=m2[k2]k2=nil k2=0 S2=I2<=k2 k2,I2=nil,nil y=S2 and 8079465 or 2433321 S2=nil end else if 12381361.5>y then N,T2=s[28],y b2=F[N]N=nil N=s[22]s2=b2[N]b2,N=nil,nil N=b(-18734)b2=c(s2,F,k2,N)s2,N=nil,nil x2,y=b2,b2 and 163422 or 9777905 b2=nil else S2,y,m=Z,Z and 11279555 or 2760753,Y end end else if y>12204762 then if 12246367.5>y then x2=s[8]k2=F[x2]x2=nil T2=j(12013542,{I2;S2},F)x2=c(k2,F,T2)k2,x2,T2=nil,nil,nil y=7410007 else y=m2 and 3759 or 10713240 m2=nil end else if 12117518.5>y then S2=S2+x2 I2,s2=k2>=S2,not T2 I2=s2 and I2 s2=S2>=k2 s2=T2 and s2 I2=s2 or I2 s2=nil s2=15831435 y=I2 and s2 s2,I2=nil,nil I2=1981084 y=y or I2 I2=nil elseif y<12160552 then Z,S2,I2=nil,nil,nil B2=H(m)y=nil else I2=w[f[10]]S2=I2 I2=nil y=14883080 end end end else if 11831457>y then if 11704359>y then if 11605751.5>y then y=x2 x2=nil y,I2=k2 and 2467076 or 11834481,k2 k2=nil elseif y<11675356 then B2=H()y=nil else b2=w[f[1]]I2,s2=S2,not b2 b2=nil y=s2 and 2853955 or 9149677 s2=nil end else if y<11759961.5 then S2=w[f[5]]k2=c(S2,F,I2)S2,k2=nil,nil y=10750420 elseif y<11811024 then y=b2 b2=nil y=s2 and 8330141 or 532265 s2=nil else s2,T2=s[81],y s2=S2[s2]b2=s[114]s2=c(s2,F,S2,b2)b2=nil y,x2=s2 and 1725589 or 2650108,s2 s2=nil end end else if y>11922901 then if y<11976178.5 then b2=s[115]s2=F[b2]b2=nil b2=s[80]T2=s2[b2]s2,b2=nil,nil b2,Z2,N=230,20,105 s2=c(T2,F,b2,N,Z2)T2,b2,N,Z2=nil,nil,nil,nil k2=s2 s2=nil y=1106649 else d2=s[43]m=F[d2]d2=nil m2=w[f[1]]Z=0 Y=w[f[2]]d2=c(m,F,m2,Y,Z)m,d2,m2,Y,Z=nil,nil,nil,nil,nil d2=s[43]m=F[d2]d2=nil m2=w[f[1]]Y=w[f[2]]Z=1 d2=c(m,F,m2,Y,Z)m,d2,m2,Y,Z=nil,nil,nil,nil,nil B2=H()y=nil end else if 11852488.5>y then T2=s[115]x2=F[T2]T2=nil T2=s[80]k2=x2[T2]x2,T2=nil,nil s2,T2,b2=20,35,50 x2=c(k2,F,T2,s2,b2)k2,T2,s2,b2=nil,nil,nil,nil I2=x2 x2=nil y=2467076 elseif 11888741.5>y then m2,m,Y=s[47],R[1],s[25]m2=m[m2]m2=c(m2,F,m,Y)Y=nil d2=not m2 m2=nil y=d2 and 10102567 or 6483930 d2=nil else y=x2 and 6301393 or 4141914 x2=nil end end end end end end else if y<14564910 then if y<13623953 then if y<13054073 then if 12627323>y then if y>12493361 then if 12536249.5>y then I2=s[42]S2=F[I2]I2=nil I2=s[60]Z=S2[I2]S2,I2=nil,nil I2=b(-18672)S2=c(Z,F,I2)Z,I2=nil,nil k2=s[51]I2=F[k2]k2=nil k2=s[98]Z=I2[k2]I2,k2=nil,nil k2=w[f[2]]I2=c(Z,F,k2,S2)Z,I2,k2=nil,nil,nil I2,Z,k2=s[3],S2,b(-18681)Z[I2]=k2 Z,I2,k2=nil,nil,nil I2,k2,Z=s[52],m2,S2 Z[I2]=k2 Z,I2,k2=nil,nil,nil T2=s[34]x2=F[T2]I2,Z=s[122],S2 T2=nil T2=s[60]k2=x2[T2]x2,T2=nil,nil N,b2,T2,s2=40,0,0,160 x2=c(k2,F,T2,s2,b2,N)k2,T2,s2,b2,N=nil,nil,nil,nil,nil Z[I2]=x2 Z,I2,x2=nil,nil,nil I2,Z,T2=b(-18770),S2,s[56]x2=F[T2]T2=nil T2=s[60]k2=x2[T2]x2,T2=nil,nil s2,T2,b2=6,0,0 x2=c(k2,F,T2,s2,b2)k2,T2,s2,b2=nil,nil,nil,nil Z[I2]=x2 Z,I2,x2=nil,nil,nil k2,Z,I2=9638727~=6813700,S2,s[23]Z[I2]=k2 Z,I2,k2=nil,nil,nil k2=s[42]I2=F[k2]k2=nil k2=s[60]Z=I2[k2]I2,k2=nil,nil k2=s[84]I2=c(Z,F,k2)Z,k2=nil,nil Z,k2,s2=I2,s[122],s[34]T2=F[s2]s2=nil s2=s[60]x2=T2[s2]T2,s2=nil,nil N,Z2,b2,s2=1,0,0,1 T2=c(x2,F,s2,b2,N,Z2)x2,s2,b2,N,Z2=nil,nil,nil,nil,nil Z[k2]=T2 Z,k2,T2=nil,nil,nil k2,x2,Z=s[16],1,I2 Z[k2]=x2 Z,k2,x2=nil,nil,nil k2,Z,x2=s[15],I2,d2 Z[k2]=x2 Z,k2,x2=nil,nil,nil k2,s2=s[106],s[115]T2=F[s2]Z=I2 s2=nil s2=s[80]x2=T2[s2]T2,s2=nil,nil b2,s2,N=170,255,0 T2=c(x2,F,s2,b2,N)x2,s2,b2,N=nil,nil,nil,nil Z[k2]=T2 Z,k2,T2=nil,nil,nil k2,x2,Z=b(-18789),.1,I2 Z[k2]=x2 Z,k2,x2=nil,nil,nil x2,k2,Z=9109003<=10854408,b(-18645),I2 Z[k2]=x2 Z,k2,x2=nil,nil,nil Z,b2,k2=I2,s[109],s[26]s2=F[b2]b2=nil b2=s[26]T2=s2[b2]s2,b2=nil,nil s2=s[101]x2=T2[s2]T2,s2=nil,nil Z[k2]=x2 Z,k2,x2=nil,nil,nil x2,k2,Z=S2,s[63],I2 Z[k2]=x2 Z,k2,x2=nil,nil,nil k2,Z,x2=s[63],S2,m Z[k2]=x2 Z,k2,x2=nil,nil,nil S2=nil S2=nil I2=nil I2=nil y=15637740 elseif y<12591593.5 then S2=s[81]S2=m[S2]I2=s[72]S2=c(S2,F,m,I2)I2=nil Z=not S2 S2=nil m2=Z Z=nil y=14442768 else y=13151815 I2=q(I2)d2=nil S2=q(S2)end else if y<12451594.5 then m=nil m=nil y=nil B2=H()elseif y<12483069 then y=d2 and 7445468 or 193923 d2=nil else Z=s[37]m=B()w[m]=R[1]Y=w[m]m2=Y[Z]Y,Z=nil,nil I2=s[109]S2=F[I2]I2=nil I2=s[37]Z=S2[I2]S2,I2=nil,nil S2=b(-18771)Y=Z[S2]Z,S2=nil,nil d2=m2==Y Y,m2=nil,nil y=d2 and 3514916 or 3724682 d2=nil end end else if y<12960564.5 then if y<12696374.5 then I2,Z,T2=s[10],S2,s[10]x2=F[T2]T2=nil T2=s[60]k2=x2[T2]x2,T2=nil,nil T2=b(-18663)x2=c(k2,F,T2)k2,T2=nil,nil Z[I2]=x2 Z,I2,x2=nil,nil,nil y=16771930 elseif y<12851786.5 then m2,m=s[33],R d2=F[m2]m2=nil m2,Y=s[94],b(-18749)m2=d2[m2]m2=c(m2,F,d2,Y)d2,Y=nil,nil Y=s[33]d2=F[Y]Y=nil Z,Y=b(-18703),s[94]Y=d2[Y]Y=c(Y,F,d2,Z)d2,Z=nil,nil d2=B()w[d2]=Y Y=nil Z=s[33]Y=F[Z]Z=nil Z,S2=s[94],b(-18704)Z=Y[Z]Z=c(Z,F,Y,S2)Y,S2=nil,nil Y=B()w[Y]=Z Z=nil S2=s[33]Z=F[S2]S2=nil I2,S2=b(-18616),s[94]S2=Z[S2]S2=c(S2,F,Z,I2)Z,I2=nil,nil Z=B()w[Z]=S2 S2=nil I2=s[33]S2=F[I2]I2=nil k2,I2=b(-18617),s[94]I2=S2[I2]I2=c(I2,F,S2,k2)S2,k2=nil,nil S2=B()w[S2]=I2 I2=nil k2=s[33]I2=F[k2]k2=nil k2=s[94]k2=I2[k2]x2=b(-18588)k2=c(k2,F,I2,x2)I2,x2=nil,nil I2=B()w[I2]=k2 k2=nil x2=b(-18629)k2=m2[x2]x2=nil x2=B()w[x2]=k2 k2=nil T2=B()k2=w[x2]w[T2]=k2 k2=nil s2=B()k2=b(-18688)w[s2]=k2 k2=nil a2,N,b2,S,R2,W,c2,Z2=250,4920628>=9569104,s[78],b(-18692),.18,12,s[30],s[112]k2={[b2]=N;[Z2]=R2,[c2]=W,[S]=a2}N,b2,R2,Z2,W,c2,a2,S=nil,nil,nil,nil,nil,nil,nil,nil b2=B()w[b2]=k2 k2=nil k2={}N=B()w[N]=k2 k2=nil k2={}Z2=B()w[Z2]=k2 k2=nil R2=T(13318977,{T2},F)k2=B()w[k2]=R2 R2=nil c2=w[x2]W=b(-18728)R2=c2[W]c2,W=nil,nil c2=s[29]c2=R2[c2]W=j(7641675,{I2},F)c2=c(c2,F,R2,W)c2,R2,W=nil,nil,nil c2=s[8]R2=F[c2]c2=nil W=a(1477080,{Z;s2},F)c2=c(R2,F,W)R2,c2,W=nil,nil,nil c2=s[8]R2=F[c2]c2=nil W=a(16004374,{x2;s2},F)c2=c(R2,F,W)R2,c2,W=nil,nil,nil W=s[42]c2=F[W]W=nil W=s[60]R2=c2[W]c2,W=nil,nil W=b(-18604)c2=c(R2,F,W)R2,W=nil,nil R2=B()w[R2]=c2 c2=nil c2=w[R2]S=w[s2]W=s[3]c2[W]=S c2,W,S=nil,nil,nil S=s[8]W=F[S]S=nil a2=T(11096503,{R2;Z},F)S=c(W,F,a2)W,a2=nil,nil c2=not S S=nil y=c2 and 4040708 or 16247492 c2=nil else m,m2,d2,Y,Z,y=nil,nil,nil,nil,nil,14315169 end else if y<12994181 then S2=w[f[1]]I2=s[78]Z=S2[I2]m,d2=R[1],R[2]S2,I2=nil,nil Y=not Z Z=nil y,m2=Y and 12258425 or 7448760,Y Y=nil else Z,I2=b(-18691),3892061~=246417 Z=m[Z]S2=s[25]Z=c(Z,F,m,S2,I2)S2,I2=nil,nil m2=Z Z=nil y=12285392 end end end else if y<13208130 then if y<13155206 then if 13115219.5>y then k2,Z=s[115],s[70]m=w[f[12]]d2,Y=s[15],s[66]m2=w[f[12]]I2=F[k2]k2=nil k2=s[80]S2=I2[k2]I2,k2=nil,nil T2,x2,k2=50,20,35 I2=c(S2,F,k2,x2,T2)S2,k2,x2,T2=nil,nil,nil,nil m2[Y]=I2 m2,Y,I2=nil,nil,nil m[d2]=Z m,d2,Z=nil,nil,nil m=w[f[13]]d2=c(m,F)m,d2=nil,nil m2=s[79]m=w[f[14]]d2=s[15]m[d2]=m2 m,d2,m2=nil,nil,nil m=w[f[15]]d2=c(m,F)m,d2=nil,nil m2=s[18]d2=w[f[16]]m=d2[m2]d2,m2=nil,nil d2,y=m,m and 532452 or 14245338 elseif 13150855>y then x2=w[f[2]]k2=not x2 x2=nil I2=k2 k2=nil y=15013013 else m2,Y,Z=nil,nil,nil m=nil m=nil B2=H()y=nil end else if 13169935>y then m2,Y=s[81],b(-18707)m=w[f[1]]m2=m[m2]m2=c(m2,F,m,Y)m,Y=nil,nil y=m2 and 5270599 or 4890857 elseif y<13185125.5 then d2=w[f[1]]m=not d2 d2=nil y=m and 3511750 or 4246923 m=nil else y=k2 and 10674429 or 4484542 k2=nil end end else if y<13465059 then if 13271928>y then x2,d2=s[28],Z k2=F[x2]x2=nil x2=s[41]I2=k2[x2]k2,x2=nil,nil T2=s[3]x2=S2[T2]T2=nil k2=c(I2,F,x2)I2,x2=nil,nil s2=s[28]T2=F[s2]s2=nil s2=s[22]x2=T2[s2]T2,s2=nil,nil s2=s[21]T2=c(x2,F,k2,s2)x2,s2=nil,nil y,I2=T2 and 16551649 or 12355985,T2 T2=nil elseif y<13317775.5 then I2,k2=Z(S2,I2)y=I2 and 7966483 or 12145890 else d2=w[f[1]]m2=s[18]m=d2[m2]d2,m2=nil,nil d2,y=m,m and 14170951 or 2712528 end else if 13614759>y then d2=w[f[1]]m=not d2 d2=nil w[f[1]]=m m=nil m=w[f[2]]d2=s[78]m2=w[f[1]]m[d2]=m2 m,d2,m2=nil,nil,nil d2=w[f[1]]m=not d2 d2=nil y=m and 489262 or 7099838 m=nil else Y=s[28]m2=F[Y]Y=nil Y=s[41]d2=m2[Y]m2,Y=nil,nil Z=s[3]Y=m[Z]Z=nil m2=c(d2,F,Y)d2,Y=nil,nil d2=s[32]d2=m[d2]Y=s[113]d2=c(d2,F,m,Y)Y=nil S2=y y,Z=d2 and 5891611 or 13866544,d2 end end end end else if y<14112542.5 then if y>13873540 then if y>13963621.5 then if 14044991>y then d2=4293681>=14705112 B2=H(d2)d2=nil y=nil else m=w[f[2]]d2=H(c(m,F))m=nil B2=H(U(d2))d2=nil y=nil end else if y<13894856 then Y=w[f[1]]m=R[1]m2=m==Y Y=nil d2,y=m2,m2 and 4163058 or 12473829 m2=nil elseif y<13911903.5 then y=x2 and 11269955 or 14147715 x2=nil else y=nil B2=H()end end else if y>13829374.5 then if y<13837466.5 then y=T2 T2=nil y=x2 and 2897391 or 11408866 x2=nil elseif y<13854074.5 then y=I2 I2=nil y=S2 and 9621136 or 6034058 S2=nil else y=S2 S2=nil S2=s[99]Y=Z or S2 Z,S2=nil,nil I2=w[f[1]]S2,x2,k2=y,s[64],s[81]k2=I2[k2]k2=c(k2,F,I2,x2)I2,x2=nil,nil y,Z=k2 and 2141997 or 16458162,k2 k2=nil end else if y<13678507 then y=S2 S2=nil y=Z and 9049675 or 3059959 Z=nil elseif 13776453>y then y=c2 c2=nil N=R2 R2=nil y=2382452 else d2,Z,m,y,m2,Y=nil,nil,nil,14315169,nil,nil end end end else if y<14378968.5 then if 14239418>y then if y<14159333 then x2=14464760<=5424678 w[f[6]]=x2 x2=nil x2=w[f[7]]y=x2 and 5217031 or 16411814 x2=nil elseif y<14202224.5 then m2=s[81]m2=m[m2]Y=s[62]m2=c(m2,F,m,Y)Y=nil d2=m2 m2=nil y=2712528 else m2=s[62]d2=m[m2]m2=nil m2,Y=s[14],4767770>=12552779 d2[m2]=Y d2,m2,Y=nil,nil,nil m2=s[62]d2=m[m2]m2=nil m2,Z=s[93],s[62]Y=m[Z]Z=nil Z,k2=s[108],s[56]I2=F[k2]k2=nil k2=s[58]S2=I2[k2]I2,k2=nil,nil x2=s[56]k2=F[x2]x2=nil x2=s[58]I2=k2[x2]k2,x2=nil,nil Y[Z]=I2 Y,Z,I2=nil,nil,nil d2[m2]=S2 d2,m2,S2=nil,nil,nil y=12429360 end else if 14280253.5>y then y=d2 and 14233498 or 12429360 d2=nil else m=w[f[19]]d2=c(m,F)m,d2=nil,nil y=nil B2=H()end end else if 14481704>y then if y<14443245.5 then y=Y Y=nil d2=m2 m2=nil y=14847621 elseif 14451160.5>y then W=s[28]c2=F[W]Z2=y W=nil W=s[22]R2=c2[W]c2,W=nil,nil W=s[36]c2=c(R2,F,k2,W)R2,W=nil,nil N,y=c2,c2 and 15702409 or 6159471 c2=nil else y=b2 b2=nil x2=s2 s2=nil y=3777018 end else if 14505137.5>y then y=b2 b2=nil y,x2=s2 and 2202204 or 15948188,s2 s2=nil else b2,N=m,y y=m and 4972886 or 3625436 end end end end end else if 15989602>y then if 15475590>y then if y<15013995 then if y>14791419 then if y<14865350.5 then y=d2 and 5050884 or 12303903 d2=nil elseif y<14948046.5 then I2=w[f[12]]x2=w[f[13]]k2=c(I2,F,x2,S2)I2,x2=nil,nil w[f[7]]=k2 k2=nil T2,x2,k2=s[44],d2,s[14]s2=w[f[14]]I2,b2,N,c2=d2,s[15],9912940>11264016,s[44]R2=F[c2]c2=nil c2=s[60]Z2=R2[c2]R2,c2=nil,nil W=w[f[13]]X2=s[56]a2=F[X2]X2=nil X2=s[60]S=a2[X2]a2,X2=nil,nil J2,l,X2=3,0,0 a2=c(S,F,X2,J2,l)S,X2,J2,l=nil,nil,nil,nil c2=W+a2 a2,W=nil,nil R2=c(Z2,F,c2)Z2,c2=nil,nil Z2=b(-18636)s2[b2]=Z2 s2,b2,Z2=nil,nil,nil x2[T2]=R2 x2,T2,R2=nil,nil,nil I2[k2]=N I2,k2,N=nil,nil,nil x2=s[17]k2=F[x2]x2=nil x2=s[73]I2=k2[x2]k2,x2=nil,nil k2=c(I2,F)I2=nil y,I2=10359298,0 else y=I2 and 12605101 or 2677132 I2=nil end else if 14648499>y then k2=y x2=w[f[8]]I2,y=x2,x2 and 4948363 or 5358113 x2=nil elseif y<14703930 then y=s2 s2=nil k2=T2 T2=nil y=8564953 else k2=w[f[4]]x2=w[S2]b2=s[17]s2=F[b2]b2=nil b2=s[73]T2=s2[b2]s2,b2=nil,nil s2=c(T2,F)T2=nil k2[x2]=s2 k2,x2,s2=nil,nil,nil T2=b(-18720)k2=w[f[5]]x2=s[15]k2[x2]=T2 k2,x2,T2=nil,nil,nil k2=w[I2]x2,T2=s[14],12950103<3139522 k2[x2]=T2 k2,x2,T2=nil,nil,nil k2=w[I2]b2,x2=s[56],s[93]s2=F[b2]b2=nil b2=s[58]T2=s2[b2]s2,b2=nil,nil k2[x2]=T2 k2,x2,T2=nil,nil,nil k2=w[I2]N=s[44]b2=w[S2]s2=b2[N]x2=s[44]b2,N=nil,nil Z2=s[44]N=F[Z2]Z2=nil Z2=s[60]b2=N[Z2]N,Z2=nil,nil R2,c2,Z2=1.5,0,0 N=c(b2,F,Z2,R2,c2)b2,Z2,R2,c2=nil,nil,nil,nil T2=s2*N N,s2=nil,nil k2[x2]=T2 k2,x2,T2=nil,nil,nil T2=b(-18586)x2=F[T2]T2=nil b2=s[43]s2=F[b2]b2=nil T2=c(x2,F,s2)x2,s2=nil,nil x2=b(-18648)k2=T2==x2 x2,T2=nil,nil y=k2 and 12234310 or 7410007 k2=nil end end else if y>15172572.5 then if 15349240.5>y then S2,b2,x2,k2=d2,s[56],s[108],d2 s2=F[b2]I2=s[93]b2=nil b2=s[58]T2=s2[b2]s2,b2=nil,nil N=s[56]b2=F[N]N=nil N=s[58]s2=b2[N]b2,N=nil,nil k2[x2]=s2 k2,x2,s2=nil,nil,nil S2[I2]=T2 S2,I2,T2=nil,nil,nil I2=w[f[8]]S2,y=I2,I2 and 11187786 or 11150659 I2=nil else Y=16406137>4773999 y=Y and 10291423 or 8696007 Y=nil end else if 15059933.5>y then a2=s[28]S=F[a2]a2=nil a2=s[22]W=S[a2]S,a2=nil,nil a2=s[71]S=c(W,F,T2,a2)W,a2=nil,nil R2=S S=nil y=10750092 elseif y<15107427 then b2=s[115]s2=F[b2]b2=nil b2=s[80]T2=s2[b2]s2,b2=nil,nil N,Z2,b2=50,255,150 s2=c(T2,F,b2,N,Z2)T2,b2,N,Z2=nil,nil,nil,nil k2=s2 s2=nil y=10784028 else m=w[f[1]]y=m and 7411158 or 14315169 m=nil end end end else if y<15823647.5 then if 15667929.5>y then if 15560874>y then y=x2 x2=nil I2,y=k2,k2 and 7909404 or 9808509 k2=nil elseif 15635804>y then y=nil B2=H()else m=nil m=nil d2=nil d2=nil Y=nil Y=nil m2=nil m2=nil y=nil B2=H()end else if 15700264>y then Y,Z,S2=nil,nil,nil Z=s[81]Y=w[f[3]]S2=s[64]Z=Y[Z]Z=c(Z,F,Y,S2)Y,S2=nil,nil d2,y=Z,Z and 2379968 or 1718916 Z=nil elseif y<15760656.5 then y=Z2 Z2=nil s2=N N=nil y=14458598 else y=x2 x2=nil I2,y=k2,k2 and 11379873 or 16050796 k2=nil end end else if y>15910343.5 then if y<15961509 then s2=w[f[11]]x2=s2 s2=nil y=2202204 else x2=0 d2=L(3508359,{m2,m},F)k2=w[m2]S2=y I2=k2==x2 x2,k2=nil,nil y,Z=I2 and 5241244 or 13629529,I2 I2=nil end else if y<15829913 then S2=6208878<6164371 Z=S2 S2=nil I2=not Y S2,y=I2,I2 and 3294413 or 8222285 I2=nil elseif y<15851967 then I2=S2 b2=w[f[1]]s2=not b2 b2=nil y=s2 and 1743175 or 535721 s2=nil else S2=7840927>=5897188 w[f[6]]=S2 S2=nil S2=w[f[7]]y=S2 and 6389834 or 14624355 S2=nil end end end end else if y>16390296.5 then if 16519979.5>y then if y>16465944 then if 16481018>y then d2=w[f[2]]m=not d2 d2=nil w[f[2]]=m m=nil m=w[f[3]]d2=c(m,F)m,d2=nil,nil y=nil B2=H()else S2=8322761>3067772 B2=H(S2)S2=nil y=nil end else if 16417229>y then S2=nil S2=nil k2=nil k2=nil I2=nil I2=nil y=4234774 elseif 16440403>y then S2,s2=S2+x2,not T2 I2=S2<=k2 I2=s2 and I2 s2=k2<=S2 s2=T2 and s2 I2=s2 or I2 s2=nil s2=11682410 y=I2 and s2 s2,I2=nil,nil I2=1517908 y=y or I2 I2=nil else I2=w[f[1]]x2,k2=b(-18624),s[81]k2=I2[k2]k2=c(k2,F,I2,x2)I2,x2=nil,nil Z=k2 k2=nil y=2141997 end end else if 16692835.5>y then if 16585313.5>y then y=I2 and 11828433 or 2795308 I2=nil elseif 16625497.5>y then T2=s[115]x2=F[T2]T2=nil T2=s[80]k2=x2[T2]x2,T2=nil,nil T2,s2,b2=35,20,50 x2=c(k2,F,T2,s2,b2)k2,T2,s2,b2=nil,nil,nil,nil I2=x2 x2=nil y=11080688 else d2=nil d2=nil k2=nil k2=nil T2=nil T2=nil x2=nil x2=nil y=3020876 end else if 16762792>y then Y,m2=s[13],s[81]m2=d2[m2]m2=c(m2,F,d2,Y)Y=nil m=m2 m2=nil y=16368779 else m=nil m=nil d2=nil d2=nil m2=nil m2=nil Y=nil Y=nil S2=nil S2=nil y=nil B2=H()end end end else if 16286571>y then if y>16125638 then if y<16186715 then y=s2 s2=nil k2=T2 T2=nil y=9126075 elseif y<16241083 then T2=w[f[1]]x2=T2+I2 T2=nil w[f[1]]=x2 x2=nil y=11408866 else c2=B()W=j(4727968,{N},F)w[c2]=W W=nil W=B()S=u(12960760,{b2;N},F)w[W]=S S=nil S=B()a2=D(11870496,{d2},F)w[S]=a2 a2=nil a2=B()X2=u(2995990,{Z2,b2;d2,S,W},F)w[a2]=X2 X2=nil l=s[115]J2=F[l]l=nil l=s[80]X2=J2[l]J2,l=nil,nil l,u2,D2=75,225,255 J2=c(X2,F,l,u2,D2)X2,l,u2,D2=nil,nil,nil,nil u2=s[115]l=F[u2]u2=nil u2=s[80]X2=l[u2]l,u2=nil,nil n,D2,u2=50,225,255 l=c(X2,F,u2,D2,n)X2,u2,D2,n=nil,nil,nil,nil D2=s[115]u2=F[D2]D2=nil D2=s[80]X2=u2[D2]u2,D2=nil,nil D2,o,n=230,255,105 u2=c(X2,F,D2,n,o)X2,D2,n,o=nil,nil,nil,nil n=s[115]D2=F[n]n=nil n=s[80]X2=D2[n]D2,n=nil,nil n,o,z=190,160,230 D2=c(X2,F,n,o,z)X2,n,o,z=nil,nil,nil,nil o=s[42]n=F[o]o=nil o=s[60]X2=n[o]n,o=nil,nil o=s[24]z=w[R2]n=c(X2,F,o,z)X2,o,z=nil,nil,nil X2=B()w[X2]=n n=nil n=w[X2]q2=s[34]o2=F[q2]o=s[122]q2=nil q2=s[60]z=o2[q2]o2,q2=nil,nil P2,d,E2,q2=0,275,260,0 o2=c(z,F,q2,E2,P2,d)z,q2,E2,P2,d=nil,nil,nil,nil,nil n[o]=o2 n,o,o2=nil,nil,nil q2=s[34]n=w[X2]o=s[7]o2=F[q2]q2=nil q2=s[60]z=o2[q2]o2,q2=nil,nil q2,P2,E2,d=.5,.2,-130,0 o2=c(z,F,q2,E2,P2,d)z,q2,E2,P2,d=nil,nil,nil,nil,nil n[o]=o2 n,o,o2=nil,nil,nil n=w[X2]o,q2=s[66],s[115]o2=F[q2]q2=nil q2=s[80]z=o2[q2]o2,q2=nil,nil q2,E2,P2=15,5,25 o2=c(z,F,q2,E2,P2)z,q2,E2,P2=nil,nil,nil,nil n[o]=o2 n,o,o2=nil,nil,nil n=w[X2]z,o=.2,s[16]n[o]=z n,o,z=nil,nil,nil o,z=b(-18671),0 n=w[X2]n[o]=z n,o,z=nil,nil,nil n=w[X2]o,z=b(-18622),14864678~=9815716 n[o]=z n,o,z=nil,nil,nil z=s[42]o=F[z]z=nil z=s[60]n=o[z]o,z=nil,nil z=s[88]o2=w[X2]o=c(n,F,z,o2)n,z,o2=nil,nil,nil n,q2=s[1],s[103]o2=F[q2]q2=nil q2=s[60]z=o2[q2]o2,q2=nil,nil E2,q2=12,0 o2=c(z,F,q2,E2)z,q2,E2=nil,nil,nil o[n]=o2 o,n,o2=nil,nil,nil z=s[42]o=F[z]z=nil z=s[60]n=o[z]o,z=nil,nil o2=w[X2]z=s[107]o=c(n,F,z,o2)n,z,o2=nil,nil,nil n,z,E2=o,s[65],s[115]q2=F[E2]E2=nil E2=s[80]o2=q2[E2]q2,E2=nil,nil E2,d,P2=100,180,40 q2=c(o2,F,E2,P2,d)o2,E2,P2,d=nil,nil,nil,nil n[z]=q2 n,z,q2=nil,nil,nil n,o2,z=o,1,s[91]n[z]=o2 n,z,o2=nil,nil,nil o2,n,z=.3,o,s[49]n[z]=o2 n,z,o2=nil,nil,nil o2=s[42]z=F[o2]o2=nil o2=s[60]n=z[o2]z,o2=nil,nil o2=s[84]q2=w[X2]z=c(n,F,o2,q2)n,o2,q2=nil,nil,nil P2,o2=s[34],s[122]E2=F[P2]n=z P2=nil P2=s[60]q2=E2[P2]E2,P2=nil,nil Q,g,P2,d=0,30,1,0 E2=c(q2,F,P2,d,Q,g)q2,P2,d,Q,g=nil,nil,nil,nil,nil n[o2]=E2 n,o2,E2=nil,nil,nil q2,n,o2=1,z,s[16]n[o2]=q2 n,o2,q2=nil,nil,nil o2,q2,n=s[15],b(-18787),z n[o2]=q2 n,o2,q2=nil,nil,nil o2,n,P2=s[106],z,s[115]E2=F[P2]P2=nil P2=s[80]q2=E2[P2]E2,P2=nil,nil P2,Q,d=200,255,150 E2=c(q2,F,P2,d,Q)q2,P2,d,Q=nil,nil,nil,nil n[o2]=E2 n,o2,E2=nil,nil,nil d,o2,n=s[109],s[26],z P2=F[d]d=nil d=s[26]E2=P2[d]P2,d=nil,nil P2=s[101]q2=E2[P2]E2,P2=nil,nil n[o2]=q2 n,o2,q2=nil,nil,nil o2,n,q2=s[116],z,14 n[o2]=q2 n,o2,q2=nil,nil,nil q2=s[56]o2=F[q2]q2=nil q2=s[60]n=o2[q2]o2,q2=nil,nil E2,P2,q2=73,1000,-51 o2=c(n,F,q2,E2,P2)n,q2,E2,P2=nil,nil,nil,nil n=B()w[n]=o2 o2=nil E2=s[56]q2=F[E2]E2=nil E2=s[60]o2=q2[E2]q2,E2=nil,nil E2,d,P2=-51,8710,73 q2=c(o2,F,E2,P2,d)o2,E2,P2,d=nil,nil,nil,nil o2=B()w[o2]=q2 q2=nil P2=s[56]E2=F[P2]P2=nil P2=s[60]q2=E2[P2]E2,P2=nil,nil d,Q,P2=73,3000,-51 E2=c(q2,F,P2,d,Q)q2,P2,d,Q=nil,nil,nil,nil q2=B()w[q2]=E2 E2=nil d=s[56]P2=F[d]d=nil d=s[60]E2=P2[d]P2,d=nil,nil Q,g,d=0,9497,-55 P2=c(E2,F,d,Q,g)E2,d,Q,g=nil,nil,nil,nil E2=B()w[E2]=P2 P2=nil g=B()Q,d,P2=nil,.8,370 w[g]=P2 P2=nil P2=B()w[P2]=d d=nil d=B()w[d]=Q Q=nil K=11562755<1819904 r=B()A2,Q=2752023>13965794,13432078>=11732609 w[r]=Q Q=nil Q=B()w[Q]=K K=nil K=B()w[K]=A2 A2=nil Q2=s[42]e2=F[Q2]Q2=nil Q2=s[60]A2=e2[Q2]e2,Q2=nil,nil i=w[X2]Q2=s[24]e2=c(A2,F,Q2,i)A2,Q2,i=nil,nil,nil k,i,A2,A,I,L2=s[16],e2,e2,s[7],e2,s[34]W2=F[L2]Q2=s[122]L2=nil L2=s[60]v2=W2[L2]W2,L2=nil,nil G,O,M,L2=0,-30,32,1 W2=c(v2,F,L2,O,G,M)v2,L2,O,G,M=nil,nil,nil,nil,nil O=s[34]L2=F[O]O=nil O=s[60]v2=L2[O]L2,O=nil,nil f2,M,G,O=32,0,15,0 L2=c(v2,F,O,G,M,f2)v2,O,G,M,f2=nil,nil,nil,nil,nil v2=1 I[k]=v2 I,k,v2=nil,nil,nil i[A]=L2 i,A,L2=nil,nil,nil A2[Q2]=W2 A2,Q2,W2=nil,nil,nil i=s[42]Q2=F[i]i=nil i=s[60]A2=Q2[i]Q2,i=nil,nil i=s[84]Q2=c(A2,F,i,e2)A2,i=nil,nil I,O,i=s[16],s[34],s[122]L2=F[O]k,A,A2,v2=Q2,Q2,Q2,s[15]O=nil O=s[60]W2=L2[O]L2,O=nil,nil G,M,f2,O=0,1,0,.65 L2=c(W2,F,O,G,M,f2)W2,O,G,M,f2=nil,nil,nil,nil,nil W2,O=1,b(-18623)k[v2]=O k,v2,O=nil,nil,nil A[I]=W2 A,I,W2=nil,nil,nil A2[i]=L2 A2,i,L2=nil,nil,nil I,v2,A2,A,L2,i,M,k=s[26],s[116],Q2,Q2,s[19],s[106],s[115],Q2 G=F[M]W2=Q2 M=nil M=s[80]O=G[M]G,M=nil,nil x,M,f2=255,220,180 G=c(O,F,M,f2,x)O,M,f2,x=nil,nil,nil,nil x=s[109]f2=F[x]x=nil x=s[26]M=f2[x]f2,x=nil,nil f2=s[101]O=M[f2]M,f2=nil,nil g2,M=s[109],13 F2=F[g2]g2=nil g2=s[19]x=F2[g2]F2,g2=nil,nil F2=s[27]f2=x[F2]x,F2=nil,nil W2[L2]=f2 W2,L2,f2=nil,nil,nil k[v2]=M k,v2,M=nil,nil,nil A[I]=O A,I,O=nil,nil,nil A2[i]=G A2,i,G=nil,nil,nil A=s[42]i=F[A]A=nil A=s[60]A2=i[A]i,A=nil,nil A=s[74]i=c(A2,F,A,e2)A2,A=nil,nil A2=B()w[A2]=i i=nil A=s[122]i=w[A2]O,k=s[15],s[7]I=w[A2]f2,W2=s[34],s[66]v2=w[A2]L2=w[A2]M=F[f2]f2=nil f2=s[60]G=M[f2]M,f2=nil,nil g2,f2,F2,x=24,0,0,50 M=c(G,F,f2,x,F2,g2)G,f2,x,F2,g2=nil,nil,nil,nil,nil x=s[34]f2=F[x]x=nil x=s[60]G=f2[x]f2,x=nil,nil F2,g2,x,t2=-50,.5,1,-12 f2=c(G,F,x,F2,g2,t2)G,x,F2,g2,t2=nil,nil,nil,nil,nil F2=s[115]x=F[F2]F2=nil F2=s[80]G=x[F2]x,F2=nil,nil t2,F2,g2=255,150,50 x=c(G,F,F2,g2,t2)G,F2,g2,t2=nil,nil,nil,nil G=s[99]L2[O]=G L2,O,G=nil,nil,nil v2[W2]=x v2,W2,x=nil,nil,nil I[k]=f2 I,k,f2=nil,nil,nil i[A]=M i,A,M=nil,nil,nil I=s[42]A=F[I]I=nil I=s[60]i=A[I]A,I=nil,nil k=w[A2]I=s[88]A=c(i,F,I,k)i,I,k=nil,nil,nil v2=s[103]k=F[v2]i=s[1]v2=nil v2=s[60]I=k[v2]k,v2=nil,nil v2,W2=1,0 k=c(I,F,v2,W2)I,v2,W2=nil,nil,nil A[i]=k A,i,k=nil,nil,nil I=s[42]A=F[I]I=nil I=s[60]i=A[I]A,I=nil,nil k=w[A2]I=s[24]A=c(i,F,I,k)i,I,k=nil,nil,nil i=B()w[i]=A A=nil I,x,L2=s[122],s[34],s[69]A=w[i]k=w[i]W2=w[i]G,v2=s[66],s[7]O=w[i]f2=F[x]x=nil x=s[60]M=f2[x]f2,x=nil,nil F2,g2,x,t2=20,0,0,20 f2=c(M,F,x,F2,g2,t2)M,x,F2,g2,t2=nil,nil,nil,nil,nil F2=s[34]x=F[F2]F2=nil F2=s[60]M=x[F2]x,F2=nil,nil g2,y2,t2,F2=-22,0,.5,1 x=c(M,F,F2,g2,t2,y2)M,F2,g2,t2,y2=nil,nil,nil,nil,nil g2=s[53]F2=F[g2]g2=nil g2=s[60]M=F2[g2]F2,g2=nil,nil g2,t2=0,.5 F2=c(M,F,g2,t2)M,g2,t2=nil,nil,nil t2=s[115]g2=F[t2]t2=nil t2=s[80]M=g2[t2]g2,t2=nil,nil t2,y2,w2=255,255,255 g2=c(M,F,t2,y2,w2)M,t2,y2,w2=nil,nil,nil,nil O[G]=g2 O,G,g2=nil,nil,nil W2[L2]=F2 W2,L2,F2=nil,nil,nil k[v2]=x k,v2,x=nil,nil,nil A[I]=f2 A,I,f2=nil,nil,nil k=s[42]I=F[k]k=nil k=s[60]A=I[k]I,k=nil,nil k=s[88]v2=w[i]I=c(A,F,k,v2)A,k,v2=nil,nil,nil A,W2=s[1],s[103]v2=F[W2]W2=nil W2=s[60]k=v2[W2]v2,W2=nil,nil W2,L2=1,0 v2=c(k,F,W2,L2)k,W2,L2=nil,nil,nil I[A]=v2 I,A,v2=nil,nil,nil k=s[42]I=F[k]k=nil k=s[60]A=I[k]I,k=nil,nil k=s[24]v2=w[X2]I=c(A,F,k,v2)A,k,v2=nil,nil,nil k,f2,A,O=s[122],s[34],I,s[16]M=F[f2]W2,v2,L2=s[7],I,I f2=nil f2=s[60]G=M[f2]M,f2=nil,nil x,F2,f2,g2=-30,0,1,32 M=c(G,F,f2,x,F2,g2)G,f2,x,F2,g2=nil,nil,nil,nil,nil x=s[34]f2=F[x]x=nil x=s[60]G=f2[x]f2,x=nil,nil F2,x,g2,t2=15,0,0,66 f2=c(G,F,x,F2,g2,t2)G,x,F2,g2,t2=nil,nil,nil,nil,nil G=1 L2[O]=G L2,O,G=nil,nil,nil v2[W2]=f2 v2,W2,f2=nil,nil,nil A[k]=M A,k,M=nil,nil,nil v2=s[42]k=F[v2]v2=nil v2=s[60]A=k[v2]k,v2=nil,nil v2=s[84]k=c(A,F,v2,I)A,v2=nil,nil A=B()w[A]=k k=nil G,v2,x,L2=s[15],s[122],s[34],s[16]k=w[A]W2=w[A]O=w[A]f2=F[x]x=nil x=s[60]M=f2[x]f2,x=nil,nil t2,F2,x,g2=0,0,.65,1 f2=c(M,F,x,F2,g2,t2)M,x,F2,g2,t2=nil,nil,nil,nil,nil x=b(-18689)O[G]=x M=1 O,G,x=nil,nil,nil W2[L2]=M W2,L2,M=nil,nil,nil k[v2]=f2 k,v2,f2=nil,nil,nil k=w[A]G,L2=s[116],s[26]W2=w[A]v2,g2=s[106],s[115]O=w[A]f2=s[19]M=w[A]F2=F[g2]g2=nil g2=s[80]x=F2[g2]F2,g2=nil,nil y2,t2,g2=255,180,220 F2=c(x,F,g2,t2,y2)x,g2,t2,y2=nil,nil,nil,nil y2=s[109]t2=F[y2]y2=nil y2=s[26]g2=t2[y2]t2,y2=nil,nil t2=s[101]x=g2[t2]g2,t2=nil,nil J,g2=s[109],13 w2=F[J]J=nil J=s[19]y2=w2[J]w2,J=nil,nil w2=s[27]t2=y2[w2]y2,w2=nil,nil M[f2]=t2 M,f2,t2=nil,nil,nil O[G]=g2 O,G,g2=nil,nil,nil W2[L2]=x W2,L2,x=nil,nil,nil k[v2]=F2 k,v2,F2=nil,nil,nil W2=s[42]v2=F[W2]W2=nil W2=s[60]k=v2[W2]v2,W2=nil,nil W2=s[74]v2=c(k,F,W2,I)k,W2=nil,nil k=B()w[k]=v2 v2=nil O,W2=s[7],s[122]v2=w[k]M,x=s[66],s[15]L2=w[k]G=w[k]f2=w[k]t2=s[34]g2=F[t2]t2=nil t2=s[60]F2=g2[t2]g2,t2=nil,nil J,t2,y2,w2=24,0,50,0 g2=c(F2,F,t2,y2,w2,J)F2,t2,y2,w2,J=nil,nil,nil,nil,nil y2=s[34]t2=F[y2]y2=nil y2=s[60]F2=t2[y2]t2,y2=nil,nil l2,y2,w2,J=-12,1,-50,.5 t2=c(F2,F,y2,w2,J,l2)F2,y2,w2,J,l2=nil,nil,nil,nil,nil w2=s[115]y2=F[w2]w2=nil w2=s[80]F2=y2[w2]y2,w2=nil,nil l2,J,w2=50,20,35 y2=c(F2,F,w2,J,l2)F2,w2,J,l2=nil,nil,nil,nil F2=s[99]f2[x]=F2 f2,x,F2=nil,nil,nil G[M]=y2 G,M,y2=nil,nil,nil L2[O]=t2 L2,O,t2=nil,nil,nil v2[W2]=g2 v2,W2,g2=nil,nil,nil L2=s[42]W2=F[L2]L2=nil L2=s[60]v2=W2[L2]W2,L2=nil,nil O=w[k]L2=s[88]W2=c(v2,F,L2,O)v2,L2,O=nil,nil,nil G=s[103]O=F[G]v2=s[1]G=nil G=s[60]L2=O[G]O,G=nil,nil M,G=0,1 O=c(L2,F,G,M)L2,G,M=nil,nil,nil W2[v2]=O W2,v2,O=nil,nil,nil L2=s[42]W2=F[L2]L2=nil L2=s[60]v2=W2[L2]W2,L2=nil,nil O=w[k]L2=s[24]W2=c(v2,F,L2,O)v2,L2,O=nil,nil,nil v2=B()w[v2]=W2 W2=nil G,F2=s[7],s[66]W2=w[v2]f2=s[69]O=w[v2]M=w[v2]x=w[v2]y2,L2=s[34],s[122]t2=F[y2]y2=nil y2=s[60]g2=t2[y2]t2,y2=nil,nil y2,l2,J,w2=0,20,0,20 t2=c(g2,F,y2,w2,J,l2)g2,y2,w2,J,l2=nil,nil,nil,nil,nil w2=s[34]y2=F[w2]w2=nil w2=s[60]g2=y2[w2]y2,w2=nil,nil z2,l2,w2,J=0,.5,0,2 y2=c(g2,F,w2,J,l2,z2)g2,w2,J,l2,z2=nil,nil,nil,nil,nil J=s[53]w2=F[J]J=nil J=s[60]g2=w2[J]w2,J=nil,nil l2,J=.5,0 w2=c(g2,F,J,l2)g2,J,l2=nil,nil,nil l2=s[115]J=F[l2]l2=nil l2=s[80]g2=J[l2]J,l2=nil,nil M2,z2,l2=255,255,255 J=c(g2,F,l2,z2,M2)g2,l2,z2,M2=nil,nil,nil,nil x[F2]=J x,F2,J=nil,nil,nil M[f2]=w2 M,f2,w2=nil,nil,nil O[G]=y2 O,G,y2=nil,nil,nil W2[L2]=t2 W2,L2,t2=nil,nil,nil O=s[42]L2=F[O]O=nil O=s[60]W2=L2[O]L2,O=nil,nil G=w[v2]O=s[88]L2=c(W2,F,O,G)W2,O,G=nil,nil,nil M=s[103]G=F[M]W2=s[1]M=nil M=s[60]O=G[M]G,M=nil,nil M,f2=1,0 G=c(O,F,M,f2)O,M,f2=nil,nil,nil L2[W2]=G L2,W2,G=nil,nil,nil O=s[42]L2=F[O]O=nil O=s[60]W2=L2[O]L2,O=nil,nil G=w[X2]O=s[24]L2=c(W2,F,O,G)W2,O,G=nil,nil,nil t2,O,M=s[34],s[122],s[7]g2=F[t2]f2,x,W2,G=L2,s[16],L2,L2 t2=nil t2=s[60]F2=g2[t2]g2,t2=nil,nil J,y2,w2,t2=32,-30,0,1 g2=c(F2,F,t2,y2,w2,J)F2,t2,y2,w2,J=nil,nil,nil,nil,nil y2=s[34]t2=F[y2]y2=nil y2=s[60]F2=t2[y2]t2,y2=nil,nil l2,w2,J,y2=100,15,0,0 t2=c(F2,F,y2,w2,J,l2)F2,y2,w2,J,l2=nil,nil,nil,nil,nil F2=1 f2[x]=F2 f2,x,F2=nil,nil,nil G[M]=t2 G,M,t2=nil,nil,nil W2[O]=g2 W2,O,g2=nil,nil,nil G=s[42]O=F[G]G=nil G=s[60]W2=O[G]O,G=nil,nil G=s[84]O=c(W2,F,G,L2)W2,G=nil,nil f2=s[16]W2,G,y2,M,x,F2=O,s[122],s[34],O,O,s[15]t2=F[y2]y2=nil y2=s[60]g2=t2[y2]t2,y2=nil,nil w2,J,y2,l2=0,1,.65,0 t2=c(g2,F,y2,w2,J,l2)g2,y2,w2,J,l2=nil,nil,nil,nil,nil g2,y2=1,b(-18769)x[F2]=y2 x,F2,y2=nil,nil,nil M[f2]=g2 M,f2,g2=nil,nil,nil W2[G]=t2 W2,G,t2=nil,nil,nil G,g2,f2,x,W2,t2,F2,M,J=s[106],O,s[26],O,O,s[19],s[116],O,s[115]w2=F[J]J=nil J=s[80]y2=w2[J]w2,J=nil,nil z2,l2,J=80,175,255 w2=c(y2,F,J,l2,z2)y2,J,l2,z2=nil,nil,nil,nil z2=s[109]l2=F[z2]z2=nil z2=s[26]J=l2[z2]l2,z2=nil,nil l2=s[101]y2=J[l2]J,l2=nil,nil J,i2=13,s[109]M2=F[i2]i2=nil i2=s[19]z2=M2[i2]M2,i2=nil,nil M2=s[27]l2=z2[M2]z2,M2=nil,nil g2[t2]=l2 g2,t2,l2=nil,nil,nil x[F2]=J x,F2,J=nil,nil,nil M[f2]=y2 M,f2,y2=nil,nil,nil W2[G]=w2 W2,G,w2=nil,nil,nil M=s[42]G=F[M]M=nil M=s[60]W2=G[M]G,M=nil,nil M=s[74]G=c(W2,F,M,L2)W2,M=nil,nil W2=B()w[W2]=G G=nil M,x,l2=s[122],s[7],s[34]G=w[W2]f2=w[W2]g2=s[66]F2=w[W2]y2=s[15]t2=w[W2]J=F[l2]l2=nil l2=s[60]w2=J[l2]J,l2=nil,nil i2,l2,M2,z2=24,0,0,50 J=c(w2,F,l2,z2,M2,i2)w2,l2,z2,M2,i2=nil,nil,nil,nil,nil z2=s[34]l2=F[z2]z2=nil z2=s[60]w2=l2[z2]l2,z2=nil,nil i2,z2,V2,M2=.5,1,-12,-50 l2=c(w2,F,z2,M2,i2,V2)w2,z2,M2,i2,V2=nil,nil,nil,nil,nil M2=s[115]z2=F[M2]M2=nil M2=s[80]w2=z2[M2]z2,M2=nil,nil M2,i2,V2=35,20,50 z2=c(w2,F,M2,i2,V2)w2,M2,i2,V2=nil,nil,nil,nil w2=s[99]t2[y2]=w2 t2,y2,w2=nil,nil,nil F2[g2]=z2 F2,g2,z2=nil,nil,nil f2[x]=l2 f2,x,l2=nil,nil,nil G[M]=J G,M,J=nil,nil,nil f2=s[42]M=F[f2]f2=nil f2=s[60]G=M[f2]M,f2=nil,nil x=w[W2]f2=s[88]M=c(G,F,f2,x)G,f2,x=nil,nil,nil G,F2=s[1],s[103]x=F[F2]F2=nil F2=s[60]f2=x[F2]x,F2=nil,nil F2,g2=1,0 x=c(f2,F,F2,g2)f2,F2,g2=nil,nil,nil M[G]=x M,G,x=nil,nil,nil f2=s[42]M=F[f2]f2=nil f2=s[60]G=M[f2]M,f2=nil,nil f2=s[24]x=w[W2]M=c(G,F,f2,x)G,f2,x=nil,nil,nil G=B()w[G]=M M=nil t2,F2=s[69],s[7]M=w[G]z2=s[34]x=w[G]w2=s[66]g2=w[G]f2=s[122]y2=w[G]l2=F[z2]z2=nil z2=s[60]J=l2[z2]l2,z2=nil,nil V2,M2,i2,z2=20,20,0,0 l2=c(J,F,z2,M2,i2,V2)J,z2,M2,i2,V2=nil,nil,nil,nil,nil M2=s[34]z2=F[M2]M2=nil M2=s[60]J=z2[M2]z2,M2=nil,nil O2,i2,V2,M2=0,2,.5,0 z2=c(J,F,M2,i2,V2,O2)J,M2,i2,V2,O2=nil,nil,nil,nil,nil i2=s[53]M2=F[i2]i2=nil i2=s[60]J=M2[i2]M2,i2=nil,nil V2,i2=.5,0 M2=c(J,F,i2,V2)J,i2,V2=nil,nil,nil V2=s[115]i2=F[V2]V2=nil V2=s[80]J=i2[V2]i2,V2=nil,nil V2,O2,Ci=255,255,255 i2=c(J,F,V2,O2,Ci)J,V2,O2,Ci=nil,nil,nil,nil y2[w2]=i2 y2,w2,i2=nil,nil,nil g2[t2]=M2 g2,t2,M2=nil,nil,nil x[F2]=z2 x,F2,z2=nil,nil,nil M[f2]=l2 M,f2,l2=nil,nil,nil x=s[42]f2=F[x]x=nil x=s[60]M=f2[x]f2,x=nil,nil x=s[88]F2=w[G]f2=c(M,F,x,F2)M,x,F2=nil,nil,nil g2,M=s[103],s[1]F2=F[g2]g2=nil g2=s[60]x=F2[g2]F2,g2=nil,nil g2,t2=1,0 F2=c(x,F,g2,t2)x,g2,t2=nil,nil,nil f2[M]=F2 f2,M,F2=nil,nil,nil x=s[42]f2=F[x]x=nil x=s[60]M=f2[x]f2,x=nil,nil x=s[74]F2=w[X2]f2=c(M,F,x,F2)M,x,F2=nil,nil,nil M=B()w[M]=f2 f2=nil x,g2,O2,J=s[122],s[7],s[116],s[106]f2=w[M]F2=w[M]t2=w[M]z2=s[15]w2=w[M]l2=w[M]i2=s[26]M2=w[M]H2=s[34]V2=w[M]N2=F[H2]y2=s[66]H2=nil H2=s[60]Ci=N2[H2]N2,H2=nil,nil H2,C2,p2,h2=0,230,0,35 N2=c(Ci,F,H2,C2,p2,h2)Ci,H2,C2,p2,h2=nil,nil,nil,nil,nil C2=s[34]H2=F[C2]C2=nil C2=s[60]Ci=H2[C2]H2,C2=nil,nil h2,U2,C2,p2=0,140,.5,-115 H2=c(Ci,F,C2,p2,h2,U2)Ci,C2,p2,h2,U2=nil,nil,nil,nil,nil p2=s[115]C2=F[p2]p2=nil p2=s[80]Ci=C2[p2]C2,p2=nil,nil U2,h2,p2=50,20,35 C2=c(Ci,F,p2,h2,U2)Ci,p2,h2,U2=nil,nil,nil,nil h2=s[115]p2=F[h2]h2=nil h2=s[80]Ci=p2[h2]p2,h2=nil,nil U2,h2,n2=255,255,255 p2=c(Ci,F,h2,U2,n2)Ci,h2,U2,n2=nil,nil,nil,nil h=s[109]n2=F[h]Ci=s[70]h=nil h=s[26]U2=n2[h]n2,h=nil,nil n2=s[101]h2=U2[n2]U2,n2=nil,nil U2=14 V2[O2]=U2 V2,O2,U2=nil,nil,nil M2[i2]=h2 M2,i2,h2=nil,nil,nil l2[z2]=Ci l2,z2,Ci=nil,nil,nil w2[J]=p2 w2,J,p2=nil,nil,nil t2[y2]=C2 t2,y2,C2=nil,nil,nil F2[g2]=H2 F2,g2,H2=nil,nil,nil f2[x]=N2 f2,x,N2=nil,nil,nil F2=s[42]x=F[F2]F2=nil F2=s[60]f2=x[F2]x,F2=nil,nil F2=s[88]g2=w[M]x=c(f2,F,F2,g2)f2,F2,g2=nil,nil,nil t2,f2=s[103],s[1]g2=F[t2]t2=nil t2=s[60]F2=g2[t2]g2,t2=nil,nil y2,t2=8,0 g2=c(F2,F,t2,y2)F2,t2,y2=nil,nil,nil x[f2]=g2 x,f2,g2=nil,nil,nil F2=s[42]x=F[F2]F2=nil F2=s[60]f2=x[F2]x,F2=nil,nil F2=s[107]g2=w[M]x=c(f2,F,F2,g2)f2,F2,g2=nil,nil,nil z2=s[115]w2,t2,g2,F2=s[75],s[91],x,s[65]l2=F[z2]y2,f2=x,x z2=nil z2=s[80]J=l2[z2]l2,z2=nil,nil i2,M2,z2=180,40,100 l2=c(J,F,z2,M2,i2)J,z2,M2,i2=nil,nil,nil,nil V2=s[109]i2=F[V2]J=1 V2=nil V2=s[75]M2=i2[V2]i2,V2=nil,nil i2=b(-18715)z2=M2[i2]M2,i2=nil,nil y2[w2]=z2 y2,w2,z2=nil,nil,nil g2[t2]=J g2,t2,J=nil,nil,nil f2[F2]=l2 f2,F2,l2=nil,nil,nil g2=s[42]F2=F[g2]g2=nil g2=s[60]f2=F2[g2]F2,g2=nil,nil g2=s[24]t2=w[X2]F2=c(f2,F,g2,t2)f2,g2,t2=nil,nil,nil f2=B()w[f2]=F2 F2=nil y2,g2=s[7],s[122]F2=w[f2]t2=w[f2]w2=w[f2]z2,J=s[16],s[66]l2=w[f2]V2=s[34]i2=F[V2]V2=nil V2=s[60]M2=i2[V2]i2,V2=nil,nil V2,Ci,O2,N2=1,0,-20,75 i2=c(M2,F,V2,O2,Ci,N2)M2,V2,O2,Ci,N2=nil,nil,nil,nil,nil O2=s[34]V2=F[O2]O2=nil O2=s[60]M2=V2[O2]V2,O2=nil,nil H2,O2,N2,Ci=185,0,0,10 V2=c(M2,F,O2,Ci,N2,H2)M2,O2,Ci,N2,H2=nil,nil,nil,nil,nil Ci=s[115]O2=F[Ci]Ci=nil Ci=s[80]M2=O2[Ci]O2,Ci=nil,nil N2,H2,Ci=20,50,35 O2=c(M2,F,Ci,N2,H2)M2,Ci,N2,H2=nil,nil,nil,nil M2=.5 l2[z2]=M2 l2,z2,M2=nil,nil,nil w2[J]=O2 w2,J,O2=nil,nil,nil t2[y2]=V2 t2,y2,V2=nil,nil,nil F2[g2]=i2 F2,g2,i2=nil,nil,nil t2=s[42]g2=F[t2]t2=nil t2=s[60]F2=g2[t2]g2,t2=nil,nil y2=w[f2]t2=s[88]g2=c(F2,F,t2,y2)F2,t2,y2=nil,nil,nil w2,F2=s[103],s[1]y2=F[w2]w2=nil w2=s[60]t2=y2[w2]y2,w2=nil,nil w2,J=0,8 y2=c(t2,F,w2,J)t2,w2,J=nil,nil,nil g2[F2]=y2 g2,F2,y2=nil,nil,nil t2=s[42]g2=F[t2]t2=nil t2=s[60]F2=g2[t2]g2,t2=nil,nil y2=w[f2]t2=s[107]g2=c(F2,F,t2,y2)F2,t2,y2=nil,nil,nil i2,w2,y2,l2,J,F2=s[115],s[91],g2,s[49],g2,g2 M2=F[i2]t2=s[65]i2=nil i2=s[80]z2=M2[i2]M2,i2=nil,nil O2,V2,i2=180,40,100 M2=c(z2,F,i2,V2,O2)z2,i2,V2,O2=nil,nil,nil,nil i2,z2=.5,1 J[l2]=i2 J,l2,i2=nil,nil,nil y2[w2]=z2 y2,w2,z2=nil,nil,nil F2[t2]=M2 F2,t2,M2=nil,nil,nil F2=B()t2=j(8204324,{},F)w[F2]=t2 t2=nil M2=s[34]t2=p(10399088,{},F)w2=w[f2]z2=F[M2]J=b(-18751)M2=nil M2=s[60]l2=z2[M2]z2,M2=nil,nil M2,i2,O2,V2=0,5,4,0 z2=c(l2,F,M2,i2,V2,O2)l2,M2,i2,V2,O2=nil,nil,nil,nil,nil l2,O2=13,s[109]V2=F[O2]O2=nil O2=s[26]i2=V2[O2]V2,O2=nil,nil V2=s[101]M2=i2[V2]i2,V2=nil,nil y2=c(t2,F,w2,J,J2,z2,l2,M2)w2,J,z2,l2,M2=nil,nil,nil,nil,nil w2=B()w[w2]=y2 y2=nil i2=s[34]J=w[f2]l2=b(-18776)M2=F[i2]i2=nil i2=s[60]z2=M2[i2]M2,i2=nil,nil i2,V2,O2,Ci=0,5,0,24 M2=c(z2,F,i2,V2,O2,Ci)z2,i2,V2,O2,Ci=nil,nil,nil,nil,nil z2,Ci=13,s[109]O2=F[Ci]Ci=nil Ci=s[26]V2=O2[Ci]O2,Ci=nil,nil O2=s[101]i2=V2[O2]V2,O2=nil,nil y2=c(t2,F,J,l2,J2,M2,z2,i2)J,l2,M2,z2,i2=nil,nil,nil,nil,nil J=B()w[J]=y2 y2=nil l2=w[f2]z2,V2=b(-18667),s[34]i2=F[V2]V2=nil V2=s[60]M2=i2[V2]i2,V2=nil,nil Ci,V2,O2,N2=0,0,5,44 i2=c(M2,F,V2,O2,Ci,N2)M2,V2,O2,Ci,N2=nil,nil,nil,nil,nil M2,N2=13,s[109]Ci=F[N2]N2=nil N2=s[26]O2=Ci[N2]Ci,N2=nil,nil Ci=s[101]V2=O2[Ci]O2,Ci=nil,nil y2=c(t2,F,l2,z2,l,i2,M2,V2)l2,z2,i2,M2,V2=nil,nil,nil,nil,nil l2=B()w[l2]=y2 y2=nil M2=b(-18785)z2=w[f2]O2=s[34]V2=F[O2]O2=nil O2=s[60]i2=V2[O2]V2,O2=nil,nil H2,O2,Ci,N2=64,0,5,0 V2=c(i2,F,O2,Ci,N2,H2)i2,O2,Ci,N2,H2=nil,nil,nil,nil,nil i2,H2=13,s[109]N2=F[H2]H2=nil H2=s[26]Ci=N2[H2]N2,H2=nil,nil N2=s[101]O2=Ci[N2]Ci,N2=nil,nil y2=c(t2,F,z2,M2,u2,V2,i2,O2)z2,M2,V2,i2,O2=nil,nil,nil,nil,nil z2=B()w[z2]=y2 y2=nil i2=s[79]M2=w[f2]Ci=s[34]O2=F[Ci]Ci=nil Ci=s[60]V2=O2[Ci]O2,Ci=nil,nil N2,Ci,H2,C2=5,0,0,48 O2=c(V2,F,Ci,N2,H2,C2)V2,Ci,N2,H2,C2=nil,nil,nil,nil,nil V2,C2=12,s[109]H2=F[C2]C2=nil C2=s[26]N2=H2[C2]H2,C2=nil,nil H2=b(-18627)Ci=N2[H2]N2,H2=nil,nil y2=c(t2,F,M2,i2,D2,O2,V2,Ci)M2,i2,O2,V2,Ci=nil,nil,nil,nil,nil M2=B()w[M2]=y2 y2=nil y2=w[l2]V2,i2=8932334<2130966,s[9]y2[i2]=V2 y2,i2,V2=nil,nil,nil i2,V2=s[9],11782588<=8123637 y2=w[z2]y2[i2]=V2 y2,i2,V2=nil,nil,nil i2=T(7097169,{K;l2;z2,M2,S2,f2,X2},F)y2=B()w[y2]=i2 i2=nil V2=u(13181273,{r,S2,k,v2,A,Q},F)i2=B()w[i2]=V2 V2=nil V2=w[i2]O2=c(V2,F)V2,O2=nil,nil V2=w[y2]O2=c(V2,F)V2,O2=nil,nil Ci=s[11]O2=w[A2]V2=O2[Ci]O2,Ci=nil,nil O2=s[29]Ci=u(2050536,{r,S2;A2,i;Q,i2},F)O2=V2[O2]O2=c(O2,F,V2,Ci)O2,V2,Ci=nil,nil,nil O2=w[k]Ci=s[11]V2=O2[Ci]O2,Ci=nil,nil O2=s[29]O2=V2[O2]Ci=T(573455,{r;Q;i2},F)O2=c(O2,F,V2,Ci)O2,V2,Ci=nil,nil,nil O2=w[W2]Ci=s[11]V2=O2[Ci]O2,Ci=nil,nil O2=s[29]Ci=j(13611141,{K,b2,c2;S2;W2,G,y2},F)O2=V2[O2]O2=c(O2,F,V2,Ci)O2,V2,Ci=nil,nil,nil V2=B()O2=j(1324115,{x2},F)w[V2]=O2 O2=nil Ci=T(3324366,{x2},F)O2=B()w[O2]=Ci Ci=nil Ci=B()N2=p(11404746,{P2,g},F)w[Ci]=N2 N2=nil H2,N2=13419373<9998465,3891211>16061424 C2=B()w[C2]=N2 N2=nil N2=B()w[N2]=H2 H2=nil p2,H2,h2,U2=0,0,0,0 n2=B()w[n2]=H2 H2=nil H2=B()w[H2]=p2 p2=nil p2=B()w[p2]=h2 h2=nil h2=B()w[h2]=U2 U2=nil U2,h,r2,j2=0,0,0,0 V=B()w[V]=U2 U2=nil U2=B()w[U2]=h h=nil h=B()w[h]=j2 j2=nil j2=B()w[j2]=r2 r2=nil r2=B()E=u(10617100,{w2;F2;n2;V,J;H2;U2;l2;p2,h;z2;h2,j2},F)w[r2]=E E=nil E=B()G2=u(1395451,{C2,K,k2,Z2;M,b2},F)w[E]=G2 G2=nil G2=B()e=T(1164793,{N2;C2;h2;p2,H2;n2,j2,h;U2,V;d,M;r2;M2;c2;x2},F)w[G2]=e e=nil Y2=s[11]K2=w[M]e=K2[Y2]K2,Y2=nil,nil Y2=T(3869875,{C2,G2,M;h2,p2,H2;n2,j2;h,U2,V;r2,V2;O2,M2,x2,K;a2;E;N2,d,r;Q,o2,q2;Ci,n,k2,E2},F)K2=s[29]K2=e[K2]K2=c(K2,F,e,Y2)K2,e,Y2=nil,nil,nil e=u(10008574,{Y},F)Y2=w[X2]K2=c(e,F,Y2)K2,Y2=nil,nil m2=nil m2=nil d2=q(d2)d2=nil Y=q(Y)Y=nil Z=q(Z)Z=nil S2=q(S2)S2=nil I2=q(I2)I2=nil x2=q(x2)x2=nil T2=q(T2)T2=nil s2=q(s2)s2=nil b2=q(b2)b2=nil N=q(N)N=nil Z2=q(Z2)Z2=nil k2=q(k2)k2=nil R2=q(R2)R2=nil c2=q(c2)c2=nil W=q(W)W=nil S=q(S)S=nil a2=q(a2)a2=nil J2=nil J2=nil l=nil l=nil u2=nil u2=nil D2=nil D2=nil X2=q(X2)X2=nil o=nil o=nil z=nil z=nil n=q(n)n=nil o2=q(o2)o2=nil q2=q(q2)q2=nil E2=q(E2)E2=nil g=q(g)g=nil P2=q(P2)P2=nil d=q(d)d=nil r=q(r)r=nil Q=q(Q)Q=nil K=q(K)K=nil e2=nil e2=nil Q2=nil Q2=nil A2=q(A2)A2=nil i=q(i)i=nil I=nil I=nil A=q(A)A=nil k=q(k)k=nil v2=q(v2)v2=nil L2=nil L2=nil O=nil O=nil W2=q(W2)W2=nil G=q(G)G=nil M=q(M)M=nil x=nil x=nil f2=q(f2)f2=nil g2=nil g2=nil F2=q(F2)F2=nil t2=nil t2=nil w2=q(w2)w2=nil J=q(J)J=nil l2=q(l2)l2=nil z2=q(z2)z2=nil M2=q(M2)M2=nil y2=q(y2)y2=nil i2=q(i2)i2=nil V2=q(V2)V2=nil O2=q(O2)O2=nil Ci=q(Ci)Ci=nil C2=q(C2)C2=nil N2=q(N2)N2=nil n2=q(n2)n2=nil H2=q(H2)H2=nil p2=q(p2)p2=nil h2=q(h2)h2=nil V=q(V)V=nil U2=q(U2)U2=nil h=q(h)h=nil j2=q(j2)j2=nil r2=q(r2)r2=nil E=q(E)E=nil G2=q(G2)G2=nil e=nil e=nil y=nil B2=H()end else if y<16027585 then Y=s[2]d2=w[f[1]]m2=s[46]m2=d2[m2]m2=c(m2,F,d2,Y)d2,Y=nil,nil d2=w[f[2]]m=m2[d2]m2,d2=nil,nil d2=s[39]d2=m[d2]d2=c(d2,F,m)d2,m=nil,nil y=nil B2=H()elseif 16081658>y then T2=s[34]x2=F[T2]T2=nil T2=s[60]k2=x2[T2]x2,T2=nil,nil T2,N,s2,b2=0,0,2,.5 x2=c(k2,F,T2,s2,b2,N)k2,T2,s2,b2,N=nil,nil,nil,nil,nil I2=x2 x2=nil y=11379873 else y=S2 and 439430 or 962417 S2=nil end end else if y>16355323 then if 16364645.5>y then m=15951987<10682732 w[f[5]]=m m=nil y=16343045 else y=m and 2443513 or 13158597 m=nil end else if 16334347.5>y then s2,b2,T2,I2,k2=s[14],b(-18742),d2,s[15],d2 S2=w[f[14]]x2,R2=s[44],s[44]Z2=F[R2]R2=nil R2=s[60]N=Z2[R2]Z2,R2=nil,nil R2=w[f[16]]Z2=c(N,F,R2)N,R2=nil,nil N=12424649>=4338719 T2[s2]=N T2,s2,N=nil,nil,nil k2[x2]=Z2 k2,x2,Z2=nil,nil,nil S2[I2]=b2 S2,I2,b2=nil,nil,nil k2=s[57]I2=F[k2]k2=nil k2=s[48]S2=I2[k2]I2,k2=nil,nil k2=1 I2=c(S2,F,k2)S2,I2,k2=nil,nil,nil I2=w[f[1]]S2=not I2 I2=nil y=S2 and 13825421 or 9918043 S2=nil elseif 16346589.5>y then m=w[f[6]]d2=c(m,F)m,d2=nil,nil B2=H()y=nil else Z2=s[28]N=F[Z2]Z2=nil Z2=s[22]b2=N[Z2]N,Z2=nil,nil Z2=s[61]N=c(b2,F,Y,Z2)b2,Z2=nil,nil T2=N N=nil y=16138756 end end end end end end end else if y>3570176 then if y>5962834.5 then if y<7246100.5 then if 6510517>y then if 6278913>y then if 6244927>y then if y<6096764.5 then I2,x2,b2=y,y,s[28]s2=F[b2]b2=nil b2=s[22]T2=s2[b2]s2,b2=nil,nil b2=s[61]s2=c(T2,F,m2,b2)T2,b2=nil,nil y,k2=s2 and 8564953 or 5563639,s2 s2=nil elseif y<6200879 then W=s[28]c2=F[W]W=nil W=s[22]R2=c2[W]c2,W=nil,nil W=s[20]c2=c(R2,F,k2,W)R2,W=nil,nil N=c2 c2=nil y=15702409 else Y={[S2]=I2}I2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil m=w[f[4]]m2=w[f[6]]S2=s[40]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil S2=s[7]T2=w[f[1]]k2,x2=T2,y y=T2 and 3470469 or 15818904 T2=nil end else if 6248642>y then y=I2 I2=nil y=S2 and 16488310 or 1593542 S2=nil elseif y<6253075 then W=s[28]c2=F[W]Z2=y W=nil W=s[22]R2=c2[W]c2,W=nil,nil W=s[50]c2=c(R2,F,T2,W)R2,W=nil,nil N,y=c2,c2 and 5841280 or 8306578 c2=nil else S2=I2 m2=S2 S2=nil S2=x2>Z y=S2 and 4834785 or 5122034 S2=nil end end else if 6371768>y then if 6322756>y then s2=s[17]T2=F[s2]s2=nil s2=s[73]x2=T2[s2]T2,s2=nil,nil T2=c(x2,F)x2=nil I2=T2 T2=nil x2=w[f[4]]T2=c(x2,F)x2=nil s2=#T2 b2=0 x2=s2>b2 b2,s2=nil,nil y=x2 and 6344119 or 11077958 x2=nil elseif 6348910.5>y then x2=w[f[7]]y=x2 and 9183821 or 1699390 x2=nil else m,T2=S2,s[28]x2=F[T2]T2=nil T2=s[22]k2=x2[T2]x2,T2=nil,nil b2=s[28]s2=F[b2]b2=nil b2=s[41]T2=s2[b2]s2,b2=nil,nil N=s[3]b2=I2[N]N=nil s2=c(T2,F,b2)T2,b2=nil,nil T2=s[71]x2=c(k2,F,s2,T2)k2,s2,T2=nil,nil,nil y=x2 and 10271669 or 9418851 x2=nil end else if y<6436882 then I2=s[39]S2=w[f[7]]I2=S2[I2]I2=c(I2,F,S2)I2,S2=nil,nil y=14624355 else m2=b(-18618)m2=m[m2]Y=b(-18779)m2=c(m2,F,m,Y)Y=nil d2=not m2 m2=nil y=d2 and 14012612 or 13618377 d2=nil end end end else if y>7049307 then if y<7165768 then if 7098503.5>y then m=w[f[1]]y=m and 6537104 or 1190259 m=nil elseif 7103765.5>y then m=w[f[4]]S2=s[40]m2=w[f[5]]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil T2=w[f[1]]S2,k2,x2=s[66],T2,y y=T2 and 11938815 or 1106649 T2=nil else y=nil B2=H()end else if y<7234693 then Y=s[55]m2=w[f[1]]d2=m2[Y]m2,Y=nil,nil S2=s[109]Z=F[S2]S2=nil S2=s[55]Y=Z[S2]Z,S2=nil,nil Z=b(-18697)m2=Y[Z]Y,Z=nil,nil m=d2==m2 m2,d2=nil,nil y=m and 2670309 or 11668302 m=nil else S2=s[39]S2=Z[S2]S2=c(S2,F,Z)S2=nil y=6812824 end end else if 6656285>y then if 6537504>y then m=w[f[2]]d2,m2=s[9],15505037~=5545585 m[d2]=m2 m,d2,m2=nil,nil,nil m=w[f[3]]m2,d2=9783945<13870513,s[9]m[d2]=m2 m,d2,m2=nil,nil,nil d2=s[7]m=w[f[4]]Z=s[34]Y=F[Z]Z=nil Z=s[60]m2=Y[Z]Y,Z=nil,nil S2,Z,I2,k2=5,0,0,88 Y=c(m2,F,Z,S2,I2,k2)m2,Z,S2,I2,k2=nil,nil,nil,nil,nil m[d2]=Y m,d2,Y=nil,nil,nil m=w[f[5]]S2=s[40]m2=w[f[6]]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil S2,x2=s[122],s[34]k2=F[x2]x2=nil x2=s[60]I2=k2[x2]k2,x2=nil,nil b2,s2,T2,x2=112,0,-20,1 k2=c(I2,F,x2,T2,s2,b2)I2,x2,T2,s2,b2=nil,nil,nil,nil,nil Y={[S2]=k2}k2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil m=w[f[5]]m2=w[f[7]]S2=s[40]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil S2,x2=s[122],s[34]k2=F[x2]x2=nil x2=s[60]I2=k2[x2]k2,x2=nil,nil b2,T2,s2,x2=310,260,0,0 k2=c(I2,F,x2,T2,s2,b2)I2,x2,T2,s2,b2=nil,nil,nil,nil,nil Y={[S2]=k2}k2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil y=7107693 elseif y<6543388.5 then y=c2 c2=nil y,Z2=R2 and 7634185 or 9568913,R2 R2=nil else S=s[38]W=m2[S]S=nil S=0 c2=W>S S,W=nil,nil Z2=c2 c2=nil y=11362720 end else if y<6788260.5 then I2=B()w[I2]=S2 S2,d2=I2,Z I2=nil x2=w[f[1]]k2=not x2 x2=nil I2,y=k2,k2 and 15013013 or 13149895 k2=nil elseif y<6907134.5 then m=nil m=nil Z=nil Z=nil y=2761492 else S2=w[f[15]]I2=c(S2,F)S2=nil d2=I2 I2=nil S2=not d2 y=S2 and 9235192 or 15235181 S2=nil end end end end else if 7561505.5>y then if y>7410582.5 then if y>7479867 then if y<7525187.5 then S2=w[f[4]]I2=c(S2,F)S2=nil k2=#I2 x2=0 S2=k2>x2 x2,k2=nil,nil y=S2 and 9556447 or 3166577 S2=nil else s2,T2=s[113],s[32]T2=k2[T2]T2=c(T2,F,k2,s2)s2=nil x2,y=T2,T2 and 7258976 or 11507430 T2=nil end else if 7428313>y then d2=w[f[2]]m2=s[18]m=d2[m2]d2,m2=nil,nil m2=not m y,d2=m2 and 14847621 or 2013408,m2 m2=nil elseif y<7447114 then Y=s[7]m2=m[Y]Y=nil Y=w[f[3]]d2=m2-Y Y,m2=nil,nil m2=w[f[4]]I2,Y=s[34],s[7]S2=F[I2]I2=nil I2=s[60]Z=S2[I2]S2,I2=nil,nil x2=w[f[5]]T2=s[104]k2=x2[T2]x2,T2=nil,nil x2=s[35]I2=k2[x2]k2,x2=nil,nil s2=w[f[5]]b2=s[104]T2=s2[b2]s2,b2=nil,nil s2=s[59]x2=T2[s2]T2,s2=nil,nil s2=s[104]T2=d2[s2]s2=nil k2=x2+T2 T2,x2=nil,nil s2=w[f[5]]b2=s[97]T2=s2[b2]s2,b2=nil,nil s2=s[35]x2=T2[s2]T2,s2=nil,nil N=w[f[5]]Z2=s[97]b2=N[Z2]N,Z2=nil,nil N=s[59]s2=b2[N]b2,N=nil,nil N=s[97]b2=d2[N]N=nil T2=s2+b2 b2,s2=nil,nil S2=c(Z,F,I2,k2,x2,T2)Z,I2,k2,x2,T2=nil,nil,nil,nil,nil m2[Y]=S2 m2,Y,S2=nil,nil,nil d2=nil d2=nil y=193923 else Y=not m m2=Y Y=nil y=12258425 end end else if 7285132.5>y then if y<7248576.5 then Z=b(-18726)m=w[f[3]]d2=s[15]m2=w[f[3]]k2,Y=s[115],s[66]I2=F[k2]k2=nil k2=s[80]S2=I2[k2]I2,k2=nil,nil x2,T2,k2=50,255,150 I2=c(S2,F,k2,x2,T2)S2,k2,x2,T2=nil,nil,nil,nil m2[Y]=I2 m2,Y,I2=nil,nil,nil m[d2]=Z m,d2,Z=nil,nil,nil d2,m2,Y,m=0,0,0,0 w[f[4]]=Y Y=nil w[f[5]]=m2 m2=nil w[f[6]]=d2 d2=nil w[f[7]]=m m=nil m2,m,Y,d2=0,0,0,0 w[f[8]]=Y Y=nil w[f[9]]=m2 m2=nil w[f[10]]=d2 d2=nil w[f[11]]=m m=nil m=w[f[12]]d2=c(m,F)m,d2=nil,nil m2=s[57]d2=F[m2]m2=nil m2=s[102]m=d2[m2]d2,m2=nil,nil m2=P(1207778,{f[13],f[14];f[1],f[7];f[5];f[4],f[11],f[6];f[10],f[9];f[8];f[12],f[15]},F)d2=c(m,F,m2)m,d2,m2=nil,nil,nil m2=s[57]d2=F[m2]m2=nil m2=s[102]m=d2[m2]d2,m2=nil,nil m2=u(2029419,{f[1],f[16];f[17];f[18];f[19],f[20],f[21];f[22],f[23];f[24],f[25];f[26];f[27];f[3];f[28],f[29],f[6],f[12],f[2]},F)d2=c(m,F,m2)m,d2,m2=nil,nil,nil B2=H()y=nil elseif 7254735.5>y then x2=nil x2=nil y=5665433 else T2=w[f[5]]b2=b(-18778)s2=c(T2,F,x2,b2)T2,s2,b2=nil,nil,nil b2=w[f[1]]s2=b2[k2]b2=nil T2=not s2 s2=nil y=T2 and 7710129 or 7250495 T2=nil end else if y<7351665.5 then c2,T2=y,s2 W=T2==k2 y,R2=W and 8082586 or 6537904,W W=nil elseif 7401024.5>y then T2=s[34]x2=F[T2]T2=nil T2=s[60]k2=x2[T2]x2,T2=nil,nil b2,T2,N,s2=.5,0,0,2 x2=c(k2,F,T2,s2,b2,N)k2,T2,s2,b2,N=nil,nil,nil,nil,nil I2=x2 x2=nil y=1462844 else T2=s[57]x2=F[T2]T2=nil T2=s[48]k2=x2[T2]x2,T2=nil,nil s2=w[f[6]]b2=s[112]T2=s2[b2]s2,b2=nil,nil x2=c(k2,F,T2)k2,x2,T2=nil,nil,nil d2=nil d2=nil S2=q(S2)S2=nil I2=q(I2)I2=nil y=9222661 end end end else if y>7770899.5 then if y<8022974 then if 7870537>y then y=8696007 elseif y<7937943.5 then s2,k2=s[115],s[66]T2=F[s2]s2=nil s2=s[80]x2=T2[s2]T2,s2=nil,nil s2,N,b2=255,255,255 T2=c(x2,F,s2,b2,N)x2,s2,b2,N=nil,nil,nil,nil Y={[S2]=I2;[k2]=T2}I2,S2,T2,k2=nil,nil,nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil y=13914631 else x2=w[f[4]]T2=c(x2,F,k2)Y=I2 x2=nil y=T2 and 7539401 or 5665433 T2=nil end else if y<8081025.5 then k2=s[57]I2=F[k2]k2=nil k2=s[48]S2=I2[k2]I2,k2=nil,nil k2=1 I2=c(S2,F,k2)S2,I2,k2=nil,nil,nil Z,m,m2,d2,Y,y=nil,nil,nil,nil,nil,15109964 else X2=1 a2=k2-X2 X2=nil S=Z*a2 a2=nil W=Y-S S=nil R2=W W=nil y=6537904 end end else if y<7637930 then if y<7595626 then N=s[28]b2=F[N]T2=y N=nil N=s[22]s2=b2[N]b2,N=nil,nil N=s[92]b2=c(s2,F,k2,N)s2,N=nil,nil y,x2=b2 and 13833328 or 2961791,b2 b2=nil elseif y<7620913.5 then I2=w[f[17]]k2=1 S2=I2+k2 k2,I2=nil,nil w[f[17]]=S2 S2=nil S2=w[f[18]]I2=c(S2,F)S2,I2=nil,nil y=4643648 else W=s[44]c2=F[W]W=nil W=s[117]R2=c2[W]c2,W=nil,nil a2=w[S2]u2=1 l=T2-u2 u2=nil J2=l*Z l=nil u2=2 l=Z2/u2 u2=nil X2=J2+l l,J2=nil,nil S=a2*X2 X2,a2=nil,nil W=m+S S=nil J2=w[S2]n=1 D2=T2-n n=nil u2=D2*Z D2=nil n=2 D2=Z2/n n=nil l=u2+D2 D2,u2=nil,nil X2=J2*l l,J2=nil,nil a2=m+X2 X2=nil X2=w[S2]S=a2+X2 X2,a2=nil,nil c2=c(R2,F,W,S)R2,W,S=nil,nil,nil a2=s[56]S=F[a2]a2=nil a2=s[60]W=S[a2]S,a2=nil,nil X2,a2=2,15 S=c(W,F,a2,X2,Z2)W,a2,X2=nil,nil,nil X2=s[56]a2=F[X2]X2=nil X2=s[60]W=a2[X2]a2,X2=nil,nil X2,l,J2=0,0,-7.5 a2=c(W,F,X2,J2,l)W,X2,J2,l=nil,nil,nil,nil W=6421226<=10694144 R2=c(I2,F,c2,S,a2,W)R2,S,a2,W=nil,nil,nil,nil a2=s[56]S=F[a2]a2=nil a2=s[60]W=S[a2]S,a2=nil,nil X2,a2=2,15 S=c(W,F,a2,X2,Z2)W,a2,X2=nil,nil,nil X2=s[56]a2=F[X2]X2=nil X2=s[60]W=a2[X2]a2,X2=nil,nil l,X2,J2=0,0,7.5 a2=c(W,F,X2,J2,l)W,X2,J2,l=nil,nil,nil,nil W=11323387>=12305189 R2=c(I2,F,c2,S,a2,W)R2,S,a2,W=nil,nil,nil,nil a2=s[56]S=F[a2]a2=nil a2=s[60]W=S[a2]S,a2=nil,nil X2,a2=15,2 S=c(W,F,a2,X2,Z2)W,a2,X2=nil,nil,nil X2=s[56]a2=F[X2]X2=nil X2=s[60]W=a2[X2]a2,X2=nil,nil J2,l,X2=0,0,-7.5 a2=c(W,F,X2,J2,l)W,X2,J2,l=nil,nil,nil,nil W=5529242>=9451565 R2=c(I2,F,c2,S,a2,W)R2,S,a2,W=nil,nil,nil,nil a2=s[56]S=F[a2]a2=nil a2=s[60]W=S[a2]S,a2=nil,nil X2,a2=15,2 S=c(W,F,a2,X2,Z2)W,a2,X2=nil,nil,nil X2=s[56]a2=F[X2]X2=nil X2=s[60]W=a2[X2]a2,X2=nil,nil J2,X2,l=0,7.5,0 a2=c(W,F,X2,J2,l)W,X2,J2,l=nil,nil,nil,nil W=9883737<8961280 R2=c(I2,F,c2,S,a2,W)R2,S,a2,W=nil,nil,nil,nil T2=nil T2=nil Z2=nil Z2=nil c2=nil c2=nil y=2031799 end else if 7675902>y then m=w[f[1]]d2=b(-18664)d2=m[d2]d2=c(d2,F,m)d2,m=nil,nil m=w[f[1]]Z=s[53]Y=F[Z]Z=nil Z=s[58]m2=Y[Z]Y,Z=nil,nil d2=b(-18783)d2=m[d2]d2=c(d2,F,m,m2)d2,m,m2=nil,nil,nil y=nil B2=H()else b2=s[51]s2=F[b2]b2=nil b2=s[98]T2=s2[b2]s2,b2=nil,nil s2=c(T2,F,m,k2)T2,s2=nil,nil y=7250495 end end end end end else if y>4781376.5 then if y>5255921.5 then if 5436760.5>y then if y>5332633.5 then if 5365946.5>y then y=k2 k2=nil y,S2=I2 and 14883080 or 12175214,I2 I2=nil else b2=s[115]s2=F[b2]b2=nil b2=s[80]T2=s2[b2]s2,b2=nil,nil Z2,b2,N=255,150,50 s2=c(T2,F,b2,N,Z2)T2,b2,N,Z2=nil,nil,nil,nil k2=s2 s2=nil y=11543201 end else if y<5284946.5 then Y=s[95]m=F[Y]Y=nil k2=s[120]k2=m2[k2]I2=H(c(k2,F,m2))k2=nil k2={c(m,F,U(I2))}S2,Y,Z=k2[3],k2[1],k2[2]k2,m,I2=nil,nil,nil y=9835555 elseif 5303224>y then b2=s[34]s2=F[b2]b2=nil b2=s[60]T2=s2[b2]s2,b2=nil,nil R2,Z2,b2,N=0,.5,1,-22 s2=c(T2,F,b2,N,Z2,R2)T2,b2,N,Z2,R2=nil,nil,nil,nil,nil k2=s2 s2=nil y=8889219 else Z2=s[28]N=F[Z2]Z2=nil Z2=s[22]b2=N[Z2]N,Z2=nil,nil Z2=b(-18638)N=c(b2,F,m2,Z2)b2,Z2=nil,nil T2=N N=nil y=14672643 end end else if 5753356.5>y then if y<5531690 then I2=s[42]S2=F[I2]m2,d2,m,Y=R[3],R[2],R[1],R[4]I2=nil I2=s[60]Z=S2[I2]S2,I2=nil,nil k2=w[f[1]]I2=b(-18690)S2=c(Z,F,I2,k2)Z,I2,k2=nil,nil,nil I2,R2,Z,k2,W,l,T2,b2,N,c2,S,Z2,x2=s[122],s[49],S2,S2,s[85],s[44],S2,S2,b(-18581),S2,d2,S2,s[44]J2=F[l]s2=s[14]l=nil l=s[60]X2=J2[l]J2,l=nil,nil J2=c(X2,F,m2)X2=nil a2=m*J2 J2=nil o,X2=s[109],6983515>=5274174 l=w[f[2]]J2=8872527<=10719590 n=F[o]o=nil o=s[85]D2=n[o]n,o=nil,nil n=b(-18721)u2=D2[n]D2,n=nil,nil c2[W]=u2 c2,W,u2=nil,nil,nil Z2[R2]=l Z2,R2,l=nil,nil,nil b2[N]=J2 b2,N,J2=nil,nil,nil T2[s2]=X2 T2,s2,X2=nil,nil,nil k2[x2]=a2 k2,x2,a2=nil,nil,nil Z[I2]=S Z,I2,S=nil,nil,nil y=Y and 8386096 or 12649545 elseif 5614536>y then Z2=s[28]N=F[Z2]s2=y Z2=nil Z2=s[22]b2=N[Z2]N,Z2=nil,nil Z2=b(-18669)N=c(b2,F,m2,Z2)b2,Z2=nil,nil y,T2=N and 14672643 or 5307154,N N=nil else Y=nil Y=nil k2=nil k2=nil y=13316574 end else if 5866445.5>y then y=Z2 Z2=nil s2=N N=nil y=1856380 else x2=s[28]k2=F[x2]x2=nil x2=s[41]I2=k2[x2]k2,x2=nil,nil T2=s[3]x2=d2[T2]T2=nil k2=c(I2,F,x2)I2,x2=nil,nil Z=k2 k2=nil y=13866544 end end end else if y<5011885 then if y<4891015.5 then if 4835606>y then T2=w[f[5]]s2=x2-Z S2=T2+s2 s2,T2=nil,nil w[f[5]]=S2 S2=nil y=5122034 elseif 4863642>y then Y,Z,S2=nil,nil,nil y=4890857 else m=0 B2=H(m)m=nil y=nil end else if 4919768.5>y then T2=w[f[4]]s2=I2-m2 S2=T2+s2 s2,T2=nil,nil w[f[4]]=S2 S2=nil y=6256433 elseif y<4960624.5 then T2,b2=y,y N=w[f[9]]s2,y=N,N and 9556411 or 14504810 N=nil else R2,W=y,s[63]c2=d2[W]W=nil y,Z2=c2 and 6548873 or 11362720,c2 c2=nil end end else if 5214160>y then if y<5086459 then Y=s[57]m2=F[Y]Y=nil Y=s[48]d2=m2[Y]m2,Y=nil,nil Y=1 m2=c(d2,F,Y)d2,m2,Y=nil,nil,nil Z,m,Y,d2,m2,y=nil,nil,nil,nil,nil,15109964 elseif 5166661.5>y then S2=k2>Y y=S2 and 3034936 or 10912629 S2=nil else Z=s[42]Y=F[Z]Z=nil Z=s[60]m2=Y[Z]Y,Z=nil,nil Z=b(-18730)Y=c(m2,F,Z)m2,Z=nil,nil S2=s[51]Z=F[S2]S2=nil S2=s[98]m2=Z[S2]Z,S2=nil,nil S2=w[f[2]]Z=c(m2,F,S2,Y)m2,Z,S2=nil,nil,nil Z,m2,S2=s[3],Y,s[89]m2[Z]=S2 m2,Z,S2=nil,nil,nil k2=s[115]I2=F[k2]m2,Z=Y,b(-18773)k2=nil k2=s[80]S2=I2[k2]I2,k2=nil,nil k2,x2,T2=255,140,20 I2=c(S2,F,k2,x2,T2)S2,k2,x2,T2=nil,nil,nil,nil m2[Z]=I2 m2,Z,I2=nil,nil,nil m2,k2,Z=Y,s[115],b(-18746)I2=F[k2]k2=nil k2=s[80]S2=I2[k2]I2,k2=nil,nil T2,x2,k2=0,215,255 I2=c(S2,F,k2,x2,T2)S2,k2,x2,T2=nil,nil,nil,nil m2[Z]=I2 m2,Z,I2=nil,nil,nil Z,m2,S2=b(-18741),Y,.45 m2[Z]=S2 m2,Z,S2=nil,nil,nil m2,Z,S2=Y,b(-18593),0 m2[Z]=S2 m2,Z,S2=nil,nil,nil Z,m2,x2=b(-18602),Y,s[109]k2=F[x2]x2=nil x2=b(-18611)I2=k2[x2]k2,x2=nil,nil k2=s[23]S2=I2[k2]I2,k2=nil,nil m2[Z]=S2 m2,Z,S2=nil,nil,nil Z,S2,m2=s[52],m,Y m2[Z]=S2 m2,Z,S2=nil,nil,nil S2,m2,Z=m,Y,s[63]m2[Z]=S2 m2,Z,S2=nil,nil,nil I2=s[47]I2=m[I2]S2,k2=y,s[25]I2=c(I2,F,m,k2)k2=nil y,Z=I2 and 9572863 or 1753050,I2 I2=nil end else if 5229137.5>y then T2=s[39]x2=w[f[7]]T2=x2[T2]T2=c(T2,F,x2)T2,x2=nil,nil x2=nil w[f[7]]=x2 x2=nil y=16411814 else x2=0 k2=w[m]I2=k2==x2 x2,k2=nil,nil Z=I2 I2=nil y=13629529 end end end end else if 4182320>y then if y<4044358.5 then if 3792724>y then if y<3675059 then y=N N=nil T2=b2 b2=nil y=8701735 elseif 3750850>y then m=q(m)m=nil B2=H()y=nil else y=T2 T2=nil y=x2 and 16234674 or 7583610 x2=nil end else if 3839152.5>y then m2=s[95]d2=F[m2]m2=nil I2=s[120]I2=m[I2]S2=H(c(I2,F,m))I2=nil I2={c(d2,F,U(S2))}m2,Z,Y=I2[1],I2[3],I2[2]I2,d2,S2=nil,nil,nil y=8344787 elseif 3955291.5>y then d2=w[f[1]]m=not d2 d2=nil w[f[1]]=m m=nil d2=w[f[1]]m=not d2 d2=nil y=m and 14077370 or 7246658 m=nil else c2=w[R2]W,a2,X2=s[63],s[46],s[2]S=w[x2]a2=S[a2]a2=c(a2,F,S,X2)S,X2=nil,nil c2[W]=a2 c2,W,a2=nil,nil,nil y=16247492 end end else if 4118090.5>y then if y<4057992.5 then y=15463300 elseif 4081121.5>y then T2=w[f[8]]x2,y=T2,T2 and 12267450 or 906768 T2=nil else s2,d2=s[63],S2 T2=d2[s2]s2=nil x2=not T2 T2=nil k2,y=x2,x2 and 13188978 or 2109475 x2=nil end else if y<4152486 then b2=s[7]s2=d2[b2]b2=nil b2=s[105]T2=s2[b2]s2,b2=nil,nil N=s[105]b2=S2[N]N=nil N=30 s2=b2-N N,b2=nil,nil x2=T2>=s2 s2,T2=nil,nil y=x2 and 802572 or 4067976 x2=nil else m2=w[f[2]]d2=m2 m2=nil y=12473829 end end end else if 4542280.5>y then if y<4257337.5 then if y<4218178 then R2=s[28]Z2=F[R2]b2=y R2=nil R2=s[22]N=Z2[R2]Z2,R2=nil,nil R2=s[110]Z2=c(N,F,k2,R2)N,R2=nil,nil y,s2=Z2 and 14458598 or 14443723,Z2 Z2=nil elseif y<4240848.5 then I2=w[f[1]]S2=not I2 I2=nil y=S2 and 9294217 or 2586888 S2=nil else Z,d2=s[115],s[106]m=w[f[5]]Y=F[Z]Z=nil Z=s[80]m2=Y[Z]Y,Z=nil,nil I2,S2,Z=255,180,220 Y=c(m2,F,Z,S2,I2)m2,Z,S2,I2=nil,nil,nil,nil m[d2]=Y m,d2,Y=nil,nil,nil S2=s[40]m=w[f[2]]m2=w[f[3]]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil T2=w[f[6]]k2,x2,S2=T2,y,s[66]y=T2 and 15104890 or 10784028 T2=nil end else if y<4376147 then y=k2 and 171612 or 14735217 k2=nil elseif y<4508980.5 then d2=nil d2=nil I2=nil I2=nil y=358221 else s2=w[S2]b2=s[63]T2=s2[b2]s2,b2=nil,nil x2=not T2 T2=nil k2=x2 x2=nil y=4267752 end end else if y>4630658.5 then if 4685808>y then y=718625 else d2=s[95]m=F[d2]d2=nil Z=w[f[1]]S2={c(m,F,Z)}d2,Y,m2=S2[1],S2[3],S2[2]S2,m,Z=nil,nil,nil y=2761492 end else if 4567898>y then s2=s[57]T2=F[s2]s2=nil s2=s[48]x2=T2[s2]T2,s2=nil,nil s2=.1 T2=c(x2,F,s2)x2,T2,s2=nil,nil,nil y=10359298 elseif 4601161.5>y then Z=s[95]d2=F[Z]Z=nil x2=s[120]x2=Y[x2]k2=H(c(x2,F,Y))x2=nil x2={c(d2,F,U(k2))}S2,Z,I2=x2[2],x2[1],x2[3]x2,d2,k2=nil,nil,nil y=3020876 else k2=s[17]I2=F[k2]k2=nil k2=s[100]S2=I2[k2]I2,k2=nil,nil I2=c(S2,F)S2=nil m=I2-d2 I2=nil S2=w[f[1]]I2=c(S2,F)S2=nil S2=w[f[2]]T2={c(S2,F)}x2,k2=T2[2],T2[1]T2,S2=nil,nil S2=I2>m2 y=S2 and 4891174 or 6256433 S2=nil end end end end end end else if 1999048.5>y then if 1199018.5>y then if y<532358.5 then if 344622>y then if y>182767.5 then if 251272.5>y then m=nil m=nil B2=H()y=nil elseif y<319822.5 then y=nil B2=H()else T2=s[115]x2=F[T2]T2=nil T2=s[80]k2=x2[T2]x2,T2=nil,nil T2,b2,s2=35,50,20 x2=c(k2,F,T2,s2,b2)k2,T2,s2,b2=nil,nil,nil,nil I2=x2 x2=nil y=6242287 end else if y<83590.5 then y=nil B2=H()elseif 167517>y then y=T2 T2=nil I2=x2 x2=nil y=16551649 else I2=q(I2)y,d2=13151815,nil S2=q(S2)end end else if y>464346 then if 510763.5>y then m=w[f[3]]d2=c(m,F)m,d2=nil,nil y=7099838 else R2=s[28]Z2=F[R2]b2=y R2=nil R2=s[22]N=Z2[R2]Z2,R2=nil,nil R2=s[92]Z2=c(N,F,T2,R2)N,R2=nil,nil s2,y=Z2,Z2 and 1856380 or 6249717 Z2=nil end else if y<369398.5 then S2,I2=Y(Z,S2)y=S2 and 4094267 or 15698119 elseif y<410003 then s2=y b2=w[f[1]]T2,y=b2,b2 and 14505465 or 8701735 b2=nil else s2=s[96]T2=F[s2]s2=nil s2=s[83]S2=T2[s2]T2,s2=nil,nil N=w[f[4]]b2=N/m N=nil N=3600 s2=b2*N N,b2=nil,nil T2=c(S2,F,s2)S2,s2=nil,nil w[f[7]]=T2 T2=nil s2=s[96]T2=F[s2]s2=nil s2=s[83]S2=T2[s2]T2,s2=nil,nil N=w[f[8]]b2=N/m N=nil N=3600 s2=b2*N N,b2=nil,nil T2=c(S2,F,s2)S2,s2=nil,nil w[f[9]]=T2 T2=nil s2=s[96]T2=F[s2]s2=nil s2=s[83]S2=T2[s2]T2,s2=nil,nil N=w[f[5]]b2=N/m N=nil N=3600 s2=b2*N N,b2=nil,nil T2=c(S2,F,s2)S2,s2=nil,nil w[f[10]]=T2 T2=nil s2=s[96]T2=F[s2]s2=nil s2=s[83]S2=T2[s2]T2,s2=nil,nil N=w[f[6]]b2=N/m N=nil N=3600 s2=b2*N N,b2=nil,nil T2=c(S2,F,s2)S2,s2=nil,nil w[f[11]]=T2 T2=nil y=962417 end end end else if y<892238.5 then if y<646040 then if 534086.5>y then Y,m2=s[62],s[81]m2=m[m2]m2=c(m2,F,m,Y)Y=nil d2=m2 m2=nil y=14245338 elseif y<554588 then b2,c2=s[15],s[121]s2=w[f[14]]Z2=b(-18609)R2=I2 ..c2 c2=nil N=Z2 ..R2 R2,Z2=nil,nil s2[b2]=N s2,b2,N=nil,nil,nil N=s[57]b2=F[N]N=nil N=s[48]s2=b2[N]b2,N=nil,nil N=1 b2=c(s2,F,N)s2,b2,N=nil,nil,nil I2=nil I2=nil y=12089147 else d2=w[f[1]]m=not d2 d2=nil y=m and 2852914 or 16473726 m=nil end else if y<760598.5 then I2=w[f[1]]S2=not I2 I2=nil y=S2 and 12960369 or 1806020 S2=nil elseif y<840140.5 then y=14147715 else b2=120 s2=m%b2 b2=nil b2=0 T2=s2==b2 b2,s2=nil,nil S2=T2 T2=nil y=16112520 end end else if y>1135721 then if y<1177526 then d2=6971728>13607088 w[f[1]]=d2 m=1638764>11163119 d2=nil w[f[2]]=m m=nil m,d2,m2,Y=0,0,0,0 w[f[3]]=Y Y=nil w[f[4]]=m2 m2=nil w[f[5]]=d2 d2=nil w[f[6]]=m m=nil Y,m,d2=0,0,0 w[f[7]]=Y m2=0 Y=nil w[f[8]]=m2 m2=nil w[f[9]]=d2 d2=nil w[f[10]]=m m=nil m=w[f[11]]y=m and 11379466 or 13080544 m=nil else m=w[f[2]]m2,d2=13831954<=4924966,s[9]m[d2]=m2 m,d2,m2=nil,nil,nil m2=1398685>5790995 m=w[f[3]]d2=s[9]m[d2]=m2 m,d2,m2=nil,nil,nil Z=s[34]m=w[f[4]]Y=F[Z]d2=s[7]Z=nil Z=s[60]m2=Y[Z]Y,Z=nil,nil S2,Z,I2,k2=5,0,0,48 Y=c(m2,F,Z,S2,I2,k2)m2,Z,S2,I2,k2=nil,nil,nil,nil,nil m[d2]=Y m,d2,Y=nil,nil,nil m=w[f[5]]m2=w[f[6]]S2=s[40]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil S2,x2=s[122],s[34]k2=F[x2]x2=nil x2=s[60]I2=k2[x2]k2,x2=nil,nil s2,x2,b2,T2=0,1,72,-20 k2=c(I2,F,x2,T2,s2,b2)I2,x2,T2,s2,b2=nil,nil,nil,nil,nil Y={[S2]=k2}k2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil S2=s[40]m=w[f[5]]m2=w[f[7]]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil x2=s[34]k2=F[x2]S2=s[122]x2=nil x2=s[60]I2=k2[x2]k2,x2=nil,nil x2,s2,T2,b2=0,0,260,270 k2=c(I2,F,x2,T2,s2,b2)I2,x2,T2,s2,b2=nil,nil,nil,nil,nil Y={[S2]=k2}k2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil y=7107693 end else if 934592.5>y then y=x2 and 3459836 or 4551142 x2=nil elseif 1034533>y then S2=w[f[12]]T2=c(S2,F)S2,T2=nil,nil S2=w[f[13]]N,T2=s[28],s[15]b2=F[N]N=nil N=b(-18640)s2=b2[N]b2,N=nil,nil N,c2=b(-18599),s[96]R2=F[c2]c2=nil c2=s[83]Z2=R2[c2]R2,c2=nil,nil W=3600 c2=m/W W=nil R2=c(Z2,F,c2)Z2,c2=nil,nil W=s[96]c2=F[W]W=nil W=s[83]Z2=c2[W]c2,W=nil,nil a2=3600 S=m%a2 a2=nil a2=60 W=S/a2 a2,S=nil,nil c2=c(Z2,F,W)Z2,W=nil,nil W=60 Z2=m%W W=nil b2=c(s2,F,N,R2,c2,Z2)s2,N,R2,c2,Z2=nil,nil,nil,nil,nil S2[T2]=b2 S2,T2,b2=nil,nil,nil s2=s[57]T2=F[s2]s2=nil s2=s[48]S2=T2[s2]T2,s2=nil,nil s2=1 T2=c(S2,F,s2)S2,T2,s2=nil,nil,nil m=nil m=nil I2=nil I2=nil k2=nil k2=nil x2=nil x2=nil y=3079099 else y=x2 x2=nil I2,y=k2,k2 and 6242287 or 331023 k2=nil end end end end else if y>1577854 then if y>1748112.5 then if y<1918732 then if 1779535>y then y=S2 S2=nil y,m2=Z and 12285392 or 13027602,Z Z=nil elseif y<1831200 then k2,I2=b(-18670),s[15]S2=w[f[14]]S2[I2]=k2 S2,I2,k2=nil,nil,nil m=nil m=nil d2=nil d2=nil m2=nil m2=nil Y=nil Y=nil Z=nil Z=nil y=15109964 else y=b2 b2=nil y=s2 and 10732137 or 1424139 s2=nil end else if y<1982886.5 then k2,T2,x2,S2=nil,nil,nil,nil y=718625 else m,Y=R[1],s[37]m2=m[Y]Y=nil I2=s[109]S2=F[I2]I2=nil I2=s[37]Z=S2[I2]S2,I2=nil,nil S2=b(-18687)Y=Z[S2]Z,S2=nil,nil d2=m2==Y Y,m2=nil,nil y=d2 and 1416369 or 3090523 d2=nil end end else if 1722252.5>y then if 1646466>y then S2=5931602>11101380 B2=H(S2)S2=nil y=nil elseif 1709153>y then x2=w[f[5]]s2=c(x2,F,T2)x2,s2=nil,nil x2=5680422<9259513 Y=x2 x2=nil y,T2=14147715,nil else Y=w[f[3]]d2=Y Y=nil y=2379968 end else if y<1728194 then b2=s[5]s2=F[b2]b2=nil R2=s[114]Z2=S2[R2]R2=nil R2=s[82]N=Z2[R2]Z2,R2=nil,nil b2=c(s2,F,N)s2,N=nil,nil x2=b2 b2=nil y=2650108 elseif y<1736987 then Z,m2,y,Y,m,d2=nil,nil,14315169,nil,nil,nil else I2,y=nil,1981084 end end end else if y>1420254 then if y>1497494 then if y<1540037 then k2,T2,x2,S2=nil,nil,nil,nil S2=w[f[1]]y=S2 and 7607642 or 4643648 S2=nil else Z,S2,I2=nil,nil,nil y=15974830 end else if y<1443491.5 then y=16632017 elseif 1469962>y then Y={[S2]=I2}I2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil d2=w[f[1]]m=not d2 d2=nil y=m and 16360512 or 16343045 m=nil else d2=w[f[1]]m2=w[f[2]]m=d2[m2]d2,m2=nil,nil d2=s[39]d2=m[d2]d2=c(d2,F,m)d2,m=nil,nil B2=H()y=nil end end else if y>1318976.5 then if 1359783>y then m2=s[12]m=w[f[1]]d2=s[81]d2=m[d2]d2=c(d2,F,m,m2)m,m2=nil,nil y,m=d2 and 16753654 or 16368779,d2 elseif y<1405910 then m,m2=R[1],s[95]d2=F[m2]m2=nil S2={c(d2,F,m)}Y,Z,m2=S2[2],S2[3],S2[1]S2,d2=nil,nil y=9222661 else d2=m w[f[1]]=d2 d2=nil y=3090523 end else if 1233231.5>y then m2=s[17]d2=F[m2]m2=nil m2=s[100]m=d2[m2]d2,m2=nil,nil d2=c(m,F)m=nil m=w[f[1]]m2=c(m,F)m=nil m=w[f[2]]S2={c(m,F)}Z,Y=S2[2],S2[1]S2,m=nil,nil y=3079099 elseif 1286261.5>y then a2=s[28]S=F[a2]a2=nil a2=s[22]W=S[a2]S,a2=nil,nil a2=s[20]S=c(W,F,T2,a2)W,a2=nil,nil R2=S S=nil y=13727485 else R2=s[28]Z2=F[R2]R2=nil R2=s[22]N=Z2[R2]Z2,R2=nil,nil R2=s[119]Z2=c(N,F,k2,R2)N,R2=nil,nil s2=Z2 Z2=nil y=11268369 end end end end end else if y>2736640.5 then if y>3069529 then if 3392101>y then if y<3230495 then if 3084811>y then m=w[f[3]]y=m and 4617669 or 10505272 m=nil elseif 3128550>y then m=nil m=nil B2=H()y=nil else I2=nil I2=nil y=15828391 end else if 3309389.5>y then I2=w[f[1]]S2=I2 I2=nil y=8222285 else d2,m=0,0 m2=B()w[m2]=m m=nil m=B()w[m]=d2 d2=nil Y,Z=s[81],s[12]d2=w[f[1]]Y=d2[Y]Y=c(Y,F,d2,Z)d2,Z=nil,nil y=Y and 4584654 or 15974830 end end else if 3510054.5>y then if 3465152.5>y then x2=14464083<14723852 Z=x2 x2=nil y=14147715 elseif 3489414>y then b2=s[34]s2=F[b2]b2=nil b2=s[60]T2=s2[b2]s2,b2=nil,nil N,b2,R2,Z2=-22,1,0,.5 s2=c(T2,F,b2,N,Z2,R2)T2,b2,N,Z2,R2=nil,nil,nil,nil,nil k2=s2 s2=nil y=15818904 else m=R[1]d2=not m y=d2 and 308622 or 3808430 d2=nil end else if 3513333>y then m=w[f[2]]S2=s[40]m2=w[f[3]]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil x2=s[115]k2=F[x2]S2=s[66]x2=nil x2=s[80]I2=k2[x2]k2,x2=nil,nil T2,x2,s2=15,25,35 k2=c(I2,F,x2,T2,s2)I2,x2,T2,s2=nil,nil,nil,nil Y={[S2]=k2}k2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil S2=s[40]m=w[f[2]]m2=w[f[4]]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil S2,x2=s[7],s[34]k2=F[x2]x2=nil x2=s[60]I2=k2[x2]k2,x2=nil,nil b2,s2,x2,T2=0,.5,0,2 k2=c(I2,F,x2,T2,s2,b2)I2,x2,T2,s2,b2=nil,nil,nil,nil,nil I2,s2=s[66],s[115]T2=F[s2]s2=nil s2=s[80]x2=T2[s2]T2,s2=nil,nil s2,b2,N=100,100,100 T2=c(x2,F,s2,b2,N)x2,s2,b2,N=nil,nil,nil,nil Y={[S2]=k2;[I2]=T2}k2,S2,T2,I2=nil,nil,nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil m=w[f[5]]Z=s[115]Y=F[Z]d2=s[106]Z=nil Z=s[80]m2=Y[Z]Y,Z=nil,nil I2,S2,Z=100,100,100 Y=c(m2,F,Z,S2,I2)m2,Z,S2,I2=nil,nil,nil,nil m[d2]=Y m,d2,Y=nil,nil,nil y=13914631 else Z,d2=s[7],2518625<16593571 Y=w[m]m2=Y[Z]Y,Z=nil,nil Z=w[f[1]]S2=s[7]Y=Z[S2]Z,S2=nil,nil w[f[2]]=Y Y=nil w[f[3]]=m2 m2=nil w[f[4]]=d2 d2=nil m2=w[m]Y=b(-18718)d2=m2[Y]m2,Y=nil,nil Y=j(7223843,{m,f[4]},F)m2=s[29]m2=d2[m2]m2=c(m2,F,d2,Y)m2,d2,Y=nil,nil,nil y=3724682 end end end else if y>2929591 then if 3027906>y then if 2978890.5>y then b2,R2=y,s[28]Z2=F[R2]R2=nil R2=s[22]N=Z2[R2]Z2,R2=nil,nil R2=s[50]Z2=c(N,F,k2,R2)N,R2=nil,nil s2,y=Z2,Z2 and 11268369 or 1313838 Z2=nil elseif 3008433>y then Y,m=s[17],{}m2=F[Y]Y=nil Y=s[73]d2=m2[Y]m2,Y=nil,nil m2=c(d2,F)d2=nil Y=b(-18772)d2=F[Y]Y=nil I2=w[f[1]]k2={c(d2,F,I2)}Y,S2,Z=k2[1],k2[3],k2[2]k2,d2,I2=nil,nil,nil y=358221 else I2,k2=Z(S2,I2)y=I2 and 2050527 or 1562166 end else if 3047447.5>y then T2=w[f[6]]s2=k2-Y S2=T2+s2 s2,T2=nil,nil w[f[6]]=S2 S2=nil y=10912629 else Z=w[m2]S2=w[m]B2=H(Z,S2)Z,S2=nil,nil y=nil end end else if y<2824111 then if 2761122.5>y then y=S2 and 7245543 or 6812824 S2=nil elseif 2778400>y then Y,Z=d2(m2,Y)y=Y and 12406738 or 9162154 else d2=nil d2=nil S2=nil S2=nil k2=nil k2=nil y=8344787 end else if 2853434.5>y then B2=H()y=nil elseif y<2875673 then I2,y=nil,1517908 else T2=w[f[2]]x2=T2+I2 T2=nil w[f[2]]=x2 x2=nil y=11408866 end end end end else if 2381210>y then if y<2080452 then if y>2041163 then if 2050531.5>y then s2,d2=s[28],I2 T2=F[s2]s2=nil s2=s[41]x2=T2[s2]T2,s2=nil,nil b2=s[3]s2=k2[b2]b2=nil T2=c(x2,F,s2)x2,s2=nil,nil b2=s[5]s2=F[b2]b2=nil Z2=s[82]N=k2[Z2]Z2=nil b2=c(s2,F,N)s2,N=nil,nil s2=0 x2=b2 or s2 b2,s2=nil,nil N=s[28]b2=F[N]N=nil N=s[22]s2=b2[N]b2,N=nil,nil N=s[21]b2=c(s2,F,T2,N)s2,N=nil,nil y=b2 and 9150366 or 16632017 b2=nil elseif y<2050982.5 then d2=w[f[1]]m=not d2 d2=nil w[f[1]]=m m=nil m=w[f[2]]m2=w[f[3]]S2=s[40]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil S2=s[66]T2=w[f[1]]k2,x2=T2,y y=T2 and 5373780 or 11543201 T2=nil else W=s[28]c2=F[W]Z2=y W=nil W=s[22]R2=c2[W]c2,W=nil,nil W=s[110]c2=c(R2,F,T2,W)R2,W=nil,nil N,y=c2,c2 and 2382452 or 10257015 c2=nil end else if 2021413.5>y then I2,Y,S2=s[62],y,s[81]S2=m[S2]S2=c(S2,F,m,I2)I2=nil Z=not S2 S2=nil y,m2=Z and 14442768 or 12578086,Z Z=nil elseif y<2030609 then y=15109964 else s2=b2+s2 T2,Z2=s2<=x2,not N T2=Z2 and T2 Z2=x2<=s2 Z2=N and Z2 T2=Z2 or T2 Z2=nil Z2=7311289 y=T2 and Z2 Z2,T2=nil,nil T2=9084960 y=y or T2 T2=nil end end else if y>2283011.5 then if 2371893.5>y then b2=s[34]s2=F[b2]b2=nil b2=s[60]T2=s2[b2]s2,b2=nil,nil N,Z2,R2,b2=-22,.5,0,1 s2=c(T2,F,b2,N,Z2,R2)T2,b2,N,Z2,R2=nil,nil,nil,nil,nil k2=s2 s2=nil y=15487880 else Z=s[95]Y=F[Z]Z=nil x2=b(-18594)x2=d2[x2]k2=H(c(x2,F,d2))x2=nil x2={c(Y,F,U(k2))}I2,Z,S2=x2[3],x2[1],x2[2]x2,Y,k2=nil,nil,nil y=13316574 end else if 2125736>y then T2=m2-I2 N=s[30]b2=w[f[2]]s2=b2[N]b2,N=nil,nil x2=T2>s2 s2,T2=nil,nil k2=x2 x2=nil y=13188978 elseif y<2172100.5 then y=S2 S2=nil I2=y y,S2=Z and 9374720 or 13841605,Z else y=T2 T2=nil I2=x2 x2=nil y=5358113 end end end else if y>2614516.5 then if y<2673720.5 then if y<2646126.5 then b2=s[28]s2=F[b2]x2=y b2=nil b2=s[22]T2=s2[b2]s2,b2=nil,nil b2=b(-18674)s2=c(T2,F,Y,b2)T2,b2=nil,nil k2,y=s2,s2 and 9126075 or 9765922 s2=nil elseif 2660208.5>y then y=T2 T2=nil T2=1 I2=x2 or T2 x2,T2=nil,nil N=s[28]b2=F[N]T2=y N=nil N=s[22]s2=b2[N]b2,N=nil,nil N=s[77]b2=c(s2,F,k2,N)s2,N=nil,nil x2,y=b2,b2 and 3777018 or 4201582 b2=nil else m=12181601>16263178 w[f[2]]=m m=nil y=11668302 end else if 2694830>y then k2=w[f[3]]x2=c(k2,F)k2=nil I2=B()w[I2]=x2 x2=nil T2=w[I2]x2=not T2 T2=nil y,k2=x2 and 4267752 or 4533419,x2 x2=nil else B2=H(d2)d2=nil y=nil end end else if y<2455294.5 then if 2407886.5>y then y=Z2 Z2=nil s2=N N=nil y=11793615 elseif 2438417>y then S2=6303197>15326124 Y=S2 S2=nil S2=w[f[3]]y=S2 and 7510974 or 15828391 S2=nil else Y=s[5]m2=F[Y]Y=nil I2=s[13]S2=d2[I2]I2=nil I2=s[82]Z=S2[I2]S2,I2=nil,nil Y=c(m2,F,Z)m2,Z=nil,nil m2=0 m=Y or m2 Y,m2=nil,nil B2=H(m)m=nil y=nil end else if 2492626>y then Y={[S2]=I2}I2,S2=nil,nil d2=s[111]d2=m[d2]d2=c(d2,F,m,m2,Z,Y)m,m2,Z,Y=nil,nil,nil,nil m=s[68]m=d2[m]m=c(m,F,d2)m,d2=nil,nil m=w[f[2]]S2=s[40]m2=w[f[4]]Z=F[S2]S2=nil S2=s[60]Y=Z[S2]Z,S2=nil,nil S2=.2 Z=c(Y,F,S2)Y,S2=nil,nil x2=y T2=w[f[1]]k2,S2,y=T2,s[7],T2 and 5299294 or 8889219 T2=nil elseif 2552532>y then I2=w[f[1]]S2=not I2 I2=nil y=S2 and 1730799 or 7001445 S2=nil else S2=w[f[3]]y=S2 and 11111818 or 2518176 S2=nil end end end end end end end end end y=#v return U(B2)end,function(C,b,X)local y=n(b)local R=function(R)return r(C,{R,[s[54]]=1},b,y,f and f(1)or X)end if k then k(R,X)end return R end,function(C)return i(C,1,C[s[54]])end,function()A=A+1 V[A]=1 return A end,function(C)for b=1,#C,1 do V[C[b]]=1+V[C[b]]end if y then local b=y(true)local X=R(b)X[s[67]],X[s[86]],X[s[76]]=C,K,function()return 3019639 end return b else return v({},{[s[86]]=K;[s[67]]=C,[s[76]]=function()return 3019639 end})end end,function(C,b,X)local y=n(b)local R=function()return r(C,{[s[54]]=0},b,y,f and f(1)or X)end if k then k(R,X)end return R end,function(C,b,...)if f and C==f then local C=...if C==nil or C==1 then return b end end return C(...)end,function(C,b,X)local y=n(b)local R=function(R,v,F,i,z,g,k,L,H)return r(C,{R;v,F,i;z;g,k;L,H;[s[54]]=9},b,y,f and f(1)or X)end if k then k(R,X)end return R end return(N(12743204,{},g))(U(F))end)(error,tonumber,newproxy,getmetatable,getfenv,setmetatable,{[s[54]]=select(s[4],...),...},unpack or table[b(-18580)],select,getfenv and getfenv()or _ENV,setfenv)end)(...)
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+local UserInputService = game:GetService("UserInputService")
+local CoreGui = game:GetService("CoreGui")
+local TweenService = game:GetService("TweenService")
+local VirtualUser = game:GetService("VirtualUser")
+
+local player = Players.LocalPlayer
+local LocalPlayer = player
+local guiName = "EsteiraFarmExecutorGUI"
+
+local Config = {
+    HouseESP = false,
+    TouchDelay = 0.18,
+    DoorCooldown = 12,
+    SafeSkyHeight = 250
+}
+
+local ESPCriados = {}
+local PortasVisitadas = {}
+
+local function GetRootPart()
+    local char = LocalPlayer.Character
+    return char and char:FindFirstChild("HumanoidRootPart")
+end
+
+player.Idled:Connect(function()
+    VirtualUser:CaptureController()
+    VirtualUser:ClickButton2(Vector2.zero)
+end)
+
+pcall(function() CoreGui[guiName]:Destroy() end)
+pcall(function() player:WaitForChild("PlayerGui")[guiName]:Destroy() end)
+
+local screenGui = Instance.new("ScreenGui")
+screenGui.Name = guiName
+if not pcall(function() screenGui.Parent = CoreGui end) then
+    screenGui.Parent = player:WaitForChild("PlayerGui")
+end
+
+local function LimparESPCasas()
+    for _, inst in ipairs(ESPCriados) do
+        if inst and inst.Parent then
+            inst:Destroy()
+        end
+    end
+    table.clear(ESPCriados)
+end
+
+local function CriarESP(alvo, texto)
+    if not Config.HouseESP or not alvo then return end
+    if alvo:FindFirstChild("HouseESP_Highlight") then return end
+
+    local highlight = Instance.new("Highlight")
+    table.insert(ESPCriados, highlight)
+    highlight.Name = "HouseESP_Highlight"
+    highlight.FillColor = Color3.fromRGB(255, 140, 20)
+    highlight.OutlineColor = Color3.fromRGB(255, 215, 0)
+    highlight.FillTransparency = 0.45
+    highlight.OutlineTransparency = 0
+    highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+    highlight.Adornee = alvo
+    highlight.Parent = alvo
+
+    local basePart = alvo:IsA("BasePart") and alvo or alvo:FindFirstChildWhichIsA("BasePart", true)
+    if basePart then
+        local billboard = Instance.new("BillboardGui")
+        table.insert(ESPCriados, billboard)
+        billboard.Name = "HouseESP_Label"
+        billboard.Adornee = basePart
+        billboard.Size = UDim2.new(0, 160, 0, 40)
+        billboard.StudsOffset = Vector3.new(0, 6, 0)
+        billboard.AlwaysOnTop = true
+
+        local label = Instance.new("TextLabel")
+        label.Size = UDim2.new(1, 0, 1, 0)
+        label.BackgroundTransparency = 1
+        label.Text = texto
+        label.TextColor3 = Color3.fromRGB(255, 170, 0)
+        label.TextStrokeTransparency = 0.1
+        label.TextScaled = true
+        label.Font = Enum.Font.GothamBold
+        label.Parent = billboard
+
+        billboard.Parent = alvo
+    end
+end
+
+local function EhPortaDeCasa(part)
+    if not part:IsA("BasePart") then return false end
+    if not part:FindFirstChildOfClass("TouchTransmitter") then return false end
+
+    local nomePart = string.lower(part.Name)
+    local modeloPai = part:FindFirstAncestorOfClass("Model")
+    local nomePai = modeloPai and string.lower(modeloPai.Name) or ""
+    local pastaHouses = Workspace:FindFirstChild("Houses") or Workspace:FindFirstChild("HalloweenHouses")
+
+    if pastaHouses and part:IsDescendantOf(pastaHouses) then
+        return true
+    end
+
+    if (string.find(nomePart, "door") or string.find(nomePart, "touch") or string.find(nomePart, "pad")) and
+       (string.find(nomePai, "house") or string.find(nomePai, "halloween") or string.find(nomePai, "door")) then
+        return true
+    end
+
+    return false
+end
+
+local function BuscarPortasDisponiveis()
+    local portas = {}
+    local agora = os.clock()
+
+    for porta, tempo in pairs(PortasVisitadas) do
+        if not porta.Parent or (agora - tempo) > Config.DoorCooldown then
+            PortasVisitadas[porta] = nil
+        end
+    end
+
+    local container = Workspace:FindFirstChild("Houses") or Workspace
+    for _, desc in ipairs(container:GetDescendants()) do
+        if EhPortaDeCasa(desc) then
+            local modeloCasa = desc:FindFirstAncestorOfClass("Model") or desc
+            CriarESP(modeloCasa, "CASA DE DOCE [PORTA]")
+
+            if not PortasVisitadas[desc] then
+                table.insert(portas, desc)
+            end
+        end
+    end
+
+    return portas
+end
+
+local CorGoldAndBlock = Color3.fromRGB(75, 225, 255)
+local CorYellowCandy  = Color3.fromRGB(255, 225, 50)
+local CorPurpleCandy  = Color3.fromRGB(230, 105, 255)
+local CorTimer        = Color3.fromRGB(190, 160, 230)
+
+local frame = Instance.new("Frame", screenGui)
+frame.Size = UDim2.new(0, 260, 0, 275)
+frame.Position = UDim2.new(0.5, -130, 0.2, 0)
+frame.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
+frame.BackgroundTransparency = 0.2
+frame.BorderSizePixel = 0
+frame.Active = true
+
+Instance.new("UICorner", frame).CornerRadius = UDim.new(0, 12)
+
+local strokeMain = Instance.new("UIStroke", frame)
+strokeMain.Color = Color3.fromRGB(100, 40, 180)
+strokeMain.Thickness = 1
+strokeMain.Transparency = 0.3
+
+local title = Instance.new("TextLabel", frame)
+title.Size = UDim2.new(1, 0, 0, 30)
+title.BackgroundTransparency = 1
+title.Text = "Auto Farm - Build a Boat"
+title.TextColor3 = Color3.fromRGB(200, 150, 255)
+title.Font = Enum.Font.GothamBold
+title.TextSize = 14
+
+local posInicial = Vector3.new(-51, 73, 1000)
+local posFinalTotal = Vector3.new(-51, 73, 8710)
+local posFinalCurta = Vector3.new(-51, 73, 3000)
+local posPausa = Vector3.new(-55, 0, 9497)
+
+local currentSpeed, transpFixa, currentCorredor = 370, 0.8, nil
+local goldBlockAtivo, modoGoldAtivo, candyModeAtivo = true, false, false
+
+local switchContainer = Instance.new("Frame", frame)
+switchContainer.Size, switchContainer.Position, switchContainer.BackgroundTransparency = UDim2.new(1, -30, 0, 32), UDim2.new(0, 15, 0, 32), 1
+
+local switchLabel = Instance.new("TextLabel", switchContainer)
+switchLabel.Size, switchLabel.BackgroundTransparency, switchLabel.Text = UDim2.new(0.65, 0, 1, 0), 1, "Modo Gold Block"
+switchLabel.TextColor3, switchLabel.Font, switchLabel.TextSize, switchLabel.TextXAlignment = Color3.fromRGB(220, 180, 255), Enum.Font.GothamBold, 13, Enum.TextXAlignment.Left
+
+local switchBtn = Instance.new("TextButton", switchContainer)
+switchBtn.Size, switchBtn.Position, switchBtn.BackgroundColor3, switchBtn.Text = UDim2.new(0, 50, 0, 24), UDim2.new(1, -50, 0.5, -12), Color3.fromRGB(150, 50, 255), ""
+Instance.new("UICorner", switchBtn).CornerRadius = UDim.new(1, 0)
+
+local switchKnob = Instance.new("Frame", switchBtn)
+switchKnob.Size, switchKnob.Position, switchKnob.AnchorPoint, switchKnob.BackgroundColor3 = UDim2.new(0, 20, 0, 20), UDim2.new(1, -22, 0.5, 0), Vector2.new(0, 0.5), Color3.fromRGB(255, 255, 255)
+Instance.new("UICorner", switchKnob).CornerRadius = UDim.new(1, 0)
+
+local switchContainerGold = Instance.new("Frame", frame)
+switchContainerGold.Size, switchContainerGold.Position, switchContainerGold.BackgroundTransparency = UDim2.new(1, -30, 0, 32), UDim2.new(0, 15, 0, 66), 1
+
+local switchLabelGold = Instance.new("TextLabel", switchContainerGold)
+switchLabelGold.Size, switchLabelGold.BackgroundTransparency, switchLabelGold.Text = UDim2.new(0.65, 0, 1, 0), 1, "Modo Gold"
+switchLabelGold.TextColor3, switchLabelGold.Font, switchLabelGold.TextSize, switchLabelGold.TextXAlignment = Color3.fromRGB(220, 180, 255), Enum.Font.GothamBold, 13, Enum.TextXAlignment.Left
+
+local switchBtnGold = Instance.new("TextButton", switchContainerGold)
+switchBtnGold.Size, switchBtnGold.Position, switchBtnGold.BackgroundColor3, switchBtnGold.Text = UDim2.new(0, 50, 0, 24), UDim2.new(1, -50, 0.5, -12), Color3.fromRGB(35, 20, 50), ""
+Instance.new("UICorner", switchBtnGold).CornerRadius = UDim.new(1, 0)
+
+local switchKnobGold = Instance.new("Frame", switchBtnGold)
+switchKnobGold.Size, switchKnobGold.Position, switchKnobGold.AnchorPoint, switchKnobGold.BackgroundColor3 = UDim2.new(0, 20, 0, 20), UDim2.new(0, 2, 0.5, 0), Vector2.new(0, 0.5), Color3.fromRGB(255, 255, 255)
+Instance.new("UICorner", switchKnobGold).CornerRadius = UDim.new(1, 0)
+
+local switchContainerCandy = Instance.new("Frame", frame)
+switchContainerCandy.Size, switchContainerCandy.Position, switchContainerCandy.BackgroundTransparency = UDim2.new(1, -30, 0, 32), UDim2.new(0, 15, 0, 100), 1
+
+local switchLabelCandy = Instance.new("TextLabel", switchContainerCandy)
+switchLabelCandy.Size, switchLabelCandy.BackgroundTransparency, switchLabelCandy.Text = UDim2.new(0.65, 0, 1, 0), 1, "Candy Farm (Halloween)"
+switchLabelCandy.TextColor3, switchLabelCandy.Font, switchLabelCandy.TextSize, switchLabelCandy.TextXAlignment = Color3.fromRGB(255, 175, 80), Enum.Font.GothamBold, 13, Enum.TextXAlignment.Left
+
+local switchBtnCandy = Instance.new("TextButton", switchContainerCandy)
+switchBtnCandy.Size, switchBtnCandy.Position, switchBtnCandy.BackgroundColor3, switchBtnCandy.Text = UDim2.new(0, 50, 0, 24), UDim2.new(1, -50, 0.5, -12), Color3.fromRGB(35, 20, 50), ""
+Instance.new("UICorner", switchBtnCandy).CornerRadius = UDim.new(1, 0)
+
+local switchKnobCandy = Instance.new("Frame", switchBtnCandy)
+switchKnobCandy.Size, switchKnobCandy.Position, switchKnobCandy.AnchorPoint, switchKnobCandy.BackgroundColor3 = UDim2.new(0, 20, 0, 20), UDim2.new(0, 2, 0.5, 0), Vector2.new(0, 0.5), Color3.fromRGB(255, 255, 255)
+Instance.new("UICorner", switchKnobCandy).CornerRadius = UDim.new(1, 0)
+
+local startBtn = Instance.new("TextButton", frame)
+startBtn.Size, startBtn.Position, startBtn.BackgroundColor3, startBtn.TextColor3, startBtn.Text, startBtn.Font, startBtn.TextSize = UDim2.new(0, 230, 0, 35), UDim2.new(0.5, -115, 0, 140), Color3.fromRGB(35, 20, 50), Color3.fromRGB(255, 255, 255), "AUTO FARM: OFF", Enum.Font.GothamBold, 14
+Instance.new("UICorner", startBtn).CornerRadius = UDim.new(0, 8)
+
+local btnStroke = Instance.new("UIStroke", startBtn)
+btnStroke.Color, btnStroke.Thickness, btnStroke.ApplyStrokeMode = Color3.fromRGB(100, 40, 180), 1, Enum.ApplyStrokeMode.Border
+
+local statsFrame = Instance.new("Frame", frame)
+statsFrame.Size, statsFrame.Position, statsFrame.BackgroundColor3, statsFrame.BackgroundTransparency = UDim2.new(1, -20, 0, 75), UDim2.new(0, 10, 0, 185), Color3.fromRGB(35, 20, 50), 0.5
+Instance.new("UICorner", statsFrame).CornerRadius = UDim.new(0, 8)
+
+local statsStroke = Instance.new("UIStroke", statsFrame)
+statsStroke.Color, statsStroke.Thickness, statsStroke.Transparency = Color3.fromRGB(100, 40, 180), 1, 0.5
+
+local function formatNum(n)
+    local formated, k = tostring(math.floor(n)), nil
+    while true do
+        formated, k = string.gsub(formated, "^(-?%d+)(%d%d%d)", '%1.%2')
+        if k == 0 then break end
+    end
+    return formated
+end
+
+local function createLabel(parentFrame, text, color, pos, size, font)
+    local lbl = Instance.new("TextLabel", parentFrame)
+    lbl.Size, lbl.Position, lbl.BackgroundTransparency, lbl.Text, lbl.TextColor3, lbl.Font, lbl.TextSize, lbl.TextXAlignment = UDim2.new(1, -10, 0, 20), pos, 1, text, color, font, size, Enum.TextXAlignment.Center
+    return lbl
+end
+
+local earnedLabel = createLabel(statsFrame, "+0 Gold (0/h)", CorGoldAndBlock, UDim2.new(0, 5, 0, 4), 13, Enum.Font.GothamBold)
+local blocksLabel = createLabel(statsFrame, "+0 Gold Block (0/h)", CorGoldAndBlock, UDim2.new(0, 5, 0, 24), 13, Enum.Font.GothamBold)
+local ycLabel     = createLabel(statsFrame, "+0 Yellow Candy (0/h)", CorYellowCandy, UDim2.new(0, 5, 0, 44), 13, Enum.Font.GothamBold)
+local pcLabel     = createLabel(statsFrame, "+0 Purple Candy (0/h)", CorPurpleCandy, UDim2.new(0, 5, 0, 64), 13, Enum.Font.GothamBold)
+local timeLabel   = createLabel(statsFrame, "00:00:00", CorTimer, UDim2.new(0, 5, 0, 48), 12, Enum.Font.Gotham)
+
+ycLabel.Visible = false
+pcLabel.Visible = false
+
+local function updateStatsLayout()
+    if candyModeAtivo then
+        ycLabel.Visible = true
+        pcLabel.Visible = true
+        timeLabel.Position = UDim2.new(0, 5, 0, 88)
+        TweenService:Create(statsFrame, TweenInfo.new(0.2), {Size = UDim2.new(1, -20, 0, 112)}):Play()
+        TweenService:Create(frame, TweenInfo.new(0.2), {Size = UDim2.new(0, 260, 0, 310)}):Play()
+    else
+        ycLabel.Visible = false
+        pcLabel.Visible = false
+        timeLabel.Position = UDim2.new(0, 5, 0, 48)
+        TweenService:Create(statsFrame, TweenInfo.new(0.2), {Size = UDim2.new(1, -20, 0, 72)}):Play()
+        TweenService:Create(frame, TweenInfo.new(0.2), {Size = UDim2.new(0, 260, 0, 270)}):Play()
+    end
+end
+
+local function updateGoldSwitchVisuals()
+    if not goldBlockAtivo then
+        TweenService:Create(switchBtnGold, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(25, 15, 35)}):Play()
+        TweenService:Create(switchKnobGold, TweenInfo.new(0.2), {Position = UDim2.new(0, 2, 0.5, 0), BackgroundColor3 = Color3.fromRGB(100, 100, 100)}):Play()
+        switchLabelGold.TextColor3 = Color3.fromRGB(100, 100, 100)
+    else
+        switchLabelGold.TextColor3 = Color3.fromRGB(220, 180, 255)
+        TweenService:Create(switchBtnGold, TweenInfo.new(0.2), {BackgroundColor3 = modoGoldAtivo and Color3.fromRGB(150, 50, 255) or Color3.fromRGB(35, 20, 50)}):Play()
+        TweenService:Create(switchKnobGold, TweenInfo.new(0.2), {Position = modoGoldAtivo and UDim2.new(1, -22, 0.5, 0) or UDim2.new(0, 2, 0.5, 0), BackgroundColor3 = Color3.fromRGB(255, 255, 255)}):Play()
+    end
+end
+
+updateGoldSwitchVisuals()
+updateStatsLayout()
+
+switchBtn.MouseButton1Click:Connect(function()
+    goldBlockAtivo = not goldBlockAtivo
+    TweenService:Create(switchBtn, TweenInfo.new(0.2), {BackgroundColor3 = goldBlockAtivo and Color3.fromRGB(150, 50, 255) or Color3.fromRGB(35, 20, 50)}):Play()
+    TweenService:Create(switchKnob, TweenInfo.new(0.2), {Position = goldBlockAtivo and UDim2.new(1, -22, 0.5, 0) or UDim2.new(0, 2, 0.5, 0)}):Play()
+    if not goldBlockAtivo then modoGoldAtivo = false end
+    updateGoldSwitchVisuals()
+end)
+
+switchBtnGold.MouseButton1Click:Connect(function()
+    if not goldBlockAtivo then return end
+    modoGoldAtivo = not modoGoldAtivo
+    updateGoldSwitchVisuals()
+end)
+
+switchBtnCandy.MouseButton1Click:Connect(function()
+    candyModeAtivo = not candyModeAtivo
+    Config.HouseESP = candyModeAtivo
+    if not candyModeAtivo then
+        LimparESPCasas()
+    end
+    TweenService:Create(switchBtnCandy, TweenInfo.new(0.2), {BackgroundColor3 = candyModeAtivo and Color3.fromRGB(230, 105, 20) or Color3.fromRGB(35, 20, 50)}):Play()
+    TweenService:Create(switchKnobCandy, TweenInfo.new(0.2), {Position = candyModeAtivo and UDim2.new(1, -22, 0.5, 0) or UDim2.new(0, 2, 0.5, 0)}):Play()
+    updateStatsLayout()
+end)
+
+local function getGoldSeguro()
+    local dataFolder = player:FindFirstChild("Data")
+    if dataFolder and dataFolder:FindFirstChild("Gold") then return tonumber(dataFolder.Gold.Value) or 0 end
+    local leaderstats = player:FindFirstChild("leaderstats")
+    if leaderstats then
+        for _, stat in ipairs(leaderstats:GetChildren()) do
+            if string.find(string.lower(stat.Name), "gold") then return tonumber(stat.Value) or 0 end
+        end
+    end
+    return 0
+end
+
+local function getCandiesSeguro()
+    local roxa, amarela = 0, 0
+    local dataFolder = player:FindFirstChild("Data")
+    if dataFolder then
+        for _, item in ipairs(dataFolder:GetChildren()) do
+            local nome = string.lower(item.Name)
+            local val = tonumber(item.Value) or 0
+            if string.find(nome, "candy") then
+                if string.find(nome, "purple") or string.find(nome, "pink") or string.find(nome, "roxa") or string.find(nome, "rosa") then
+                    roxa = roxa + val
+                elseif string.find(nome, "yellow") or string.find(nome, "orange") or string.find(nome, "amarela") or string.find(nome, "gold") then
+                    amarela = amarela + val
+                end
+            end
+        end
+    end
+
+    local function checarContainer(container)
+        if not container then return end
+        for _, tool in ipairs(container:GetChildren()) do
+            local nome = string.lower(tool.Name)
+            if string.find(nome, "candy") or string.find(nome, "doce") or string.find(nome, "bala") then
+                local qtd = (tool:FindFirstChild("Amount") and tonumber(tool.Amount.Value)) or 1
+                if string.find(nome, "purple") or string.find(nome, "pink") or string.find(nome, "roxa") or string.find(nome, "rosa") then
+                    roxa = roxa + qtd
+                elseif string.find(nome, "yellow") or string.find(nome, "orange") or string.find(nome, "amarela") then
+                    amarela = amarela + qtd
+                end
+            end
+        end
+    end
+
+    if roxa == 0 and amarela == 0 then
+        checarContainer(player:FindFirstChild("Backpack"))
+        checarContainer(player.Character)
+    end
+
+    return roxa, amarela
+end
+
+local function criarCorredorEsteira(p1, p2)
+    local modelo = Instance.new("Model", workspace)
+    modelo.Name = "CorredorAutoFarm"
+
+    local distancia, direcao = (p2 - p1).Magnitude, (p2 - p1).Unit
+    local maxPartSize = 2000
+    local numChunks = math.ceil(distancia / maxPartSize)
+
+    local function criarParede(cf, tam, posOffset, isChao)
+        local p = Instance.new("Part", modelo)
+        p.Size, p.CFrame, p.Anchored, p.CanCollide, p.Transparency, p.Material = tam, cf * CFrame.new(posOffset), true, true, transpFixa, Enum.Material.SmoothPlastic
+        if isChao then
+            p.Name, p.BrickColor, p.AssemblyLinearVelocity = "Esteira", BrickColor.new("Royal purple"), direcao * currentSpeed
+        else
+            p.BrickColor = BrickColor.new("Magenta")
+        end
+    end
+
+    for i = 1, numChunks do
+        local chunkSize = (i == numChunks) and (distancia - (maxPartSize * (numChunks - 1))) or maxPartSize
+        local cfChunk = CFrame.lookAt(p1 + (direcao * (((i - 1) * maxPartSize) + (chunkSize / 2))), p1 + (direcao * (((i - 1) * maxPartSize) + (chunkSize / 2))) + direcao)
+        criarParede(cfChunk, Vector3.new(15, 2, chunkSize), Vector3.new(0, -7.5, 0), true)
+        criarParede(cfChunk, Vector3.new(15, 2, chunkSize), Vector3.new(0, 7.5, 0), false)
+        criarParede(cfChunk, Vector3.new(2, 15, chunkSize), Vector3.new(-7.5, 0, 0), false)
+        criarParede(cfChunk, Vector3.new(2, 15, chunkSize), Vector3.new(7.5, 0, 0), false)
+    end
+
+    local cfTotal = CFrame.lookAt(p1:Lerp(p2, 0.5), p2)
+    criarParede(cfTotal, Vector3.new(15, 15, 2), Vector3.new(0, 0, distancia/2 + 2), false)
+    criarParede(cfTotal, Vector3.new(15, 15, 2), Vector3.new(0, 0, -distancia/2 - 2), false)
+
+    return modelo
+end
+
+local autoFarmAtivo, isTraveling = false, false
+local goldEarned, blocksEarned, ycEarned, pcEarned = 0, 0, 0, 0
+local gPerHour, gbPerHour, ycPerHour, pcPerHour = 0, 0, 0, 0
+
+local function atualizarTextosStats()
+    earnedLabel.Text = "+" .. formatNum(goldEarned) .. " Gold (" .. formatNum(gPerHour) .. "/h)"
+    blocksLabel.Text = "+" .. formatNum(blocksEarned) .. " Gold Block (" .. formatNum(gbPerHour) .. "/h)"
+    ycLabel.Text     = "+" .. formatNum(ycEarned) .. " Yellow Candy (" .. formatNum(ycPerHour) .. "/h)"
+    pcLabel.Text     = "+" .. formatNum(pcEarned) .. " Purple Candy (" .. formatNum(pcPerHour) .. "/h)"
+end
+
+local function VisitarCasasDisponiveis(portas)
+    for _, porta in ipairs(portas) do
+        if not autoFarmAtivo or not candyModeAtivo then break end
+        local root = GetRootPart()
+        if not root or not porta.Parent then break end
+
+        PortasVisitadas[porta] = os.clock()
+        startBtn.Text = "PEGANDO DOCES..."
+
+        root.Anchored = false
+        root.AssemblyLinearVelocity = Vector3.zero
+        root.CFrame = porta.CFrame * CFrame.new(0, 1.5, 0)
+
+        if typeof(firetouchinterest) == "function" then
+            pcall(function()
+                firetouchinterest(root, porta, 0)
+                firetouchinterest(root, porta, 1)
+            end)
+        end
+
+        task.wait(Config.TouchDelay)
+    end
+end
+
+local function desligarAutoFarm()
+    autoFarmAtivo, isTraveling = false, false
+    goldEarned, blocksEarned, ycEarned, pcEarned = 0, 0, 0, 0
+    gPerHour, gbPerHour, ycPerHour, pcPerHour = 0, 0, 0, 0
+
+    if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
+    startBtn.Text, startBtn.BackgroundColor3 = "AUTO FARM: OFF", Color3.fromRGB(35, 20, 50)
+    atualizarTextosStats()
+    timeLabel.Text = "00:00:00"
+    LimparESPCasas()
+
+    local character = player.Character
+    if character and character:FindFirstChild("HumanoidRootPart") then
+        character.HumanoidRootPart.Anchored = false
+        character.HumanoidRootPart.AssemblyLinearVelocity, character.HumanoidRootPart.AssemblyAngularVelocity = Vector3.zero, Vector3.zero
+    end
+end
+
+startBtn.MouseButton1Click:Connect(function()
+    autoFarmAtivo = not autoFarmAtivo
+    if not autoFarmAtivo then return desligarAutoFarm() end
+
+    startBtn.Text, startBtn.BackgroundColor3 = "AUTO FARM: ON", Color3.fromRGB(150, 50, 255)
+    goldEarned, blocksEarned, ycEarned, pcEarned = 0, 0, 0, 0
+    gPerHour, gbPerHour, ycPerHour, pcPerHour = 0, 0, 0, 0
+    atualizarTextosStats()
+
+    task.spawn(function()
+        local tempoInicial = os.time()
+        local lastGold = getGoldSeguro()
+        local lastRoxa, lastAmarela = getCandiesSeguro()
+
+        while autoFarmAtivo do
+            local tempoDecorrido = os.time() - tempoInicial
+            local currentGold = getGoldSeguro()
+            local curRoxa, curAmarela = getCandiesSeguro()
+
+            if currentGold > lastGold then
+                goldEarned = goldEarned + (currentGold - lastGold)
+            end
+            lastGold = currentGold
+
+            if curAmarela > lastAmarela then
+                ycEarned = ycEarned + (curAmarela - lastAmarela)
+            end
+            if curRoxa > lastRoxa then
+                pcEarned = pcEarned + (curRoxa - lastRoxa)
+            end
+            lastRoxa, lastAmarela = curRoxa, curAmarela
+
+            if tempoDecorrido > 0 and (tempoDecorrido % 120 == 0) then
+                gPerHour  = math.floor((goldEarned / tempoDecorrido) * 3600)
+                gbPerHour = math.floor((blocksEarned / tempoDecorrido) * 3600)
+                ycPerHour = math.floor((ycEarned / tempoDecorrido) * 3600)
+                pcPerHour = math.floor((pcEarned / tempoDecorrido) * 3600)
+            end
+
+            atualizarTextosStats()
+            timeLabel.Text = string.format("%02d:%02d:%02d", math.floor(tempoDecorrido / 3600), math.floor((tempoDecorrido % 3600) / 60), tempoDecorrido % 60)
+            task.wait(1)
+        end
+    end)
+
+    task.spawn(function()
+        while autoFarmAtivo do
+            local character = player.Character
+            if not character or not character:FindFirstChild("HumanoidRootPart") or not character:FindFirstChild("Humanoid") then
+                task.wait(1)
+                continue
+            end
+
+            local hrp, humanoid = character.HumanoidRootPart, character.Humanoid
+            if humanoid.Health <= 0 then
+                task.wait(1)
+                continue
+            end
+
+            local visitouCasasNesteCiclo = false
+
+            if candyModeAtivo then
+                local portasIniciais = BuscarPortasDisponiveis()
+                if #portasIniciais > 0 then
+                    VisitarCasasDisponiveis(portasIniciais)
+                    visitouCasasNesteCiclo = true
+                end
+            end
+
+            local tempoExcedido = false
+
+            if not visitouCasasNesteCiclo and autoFarmAtivo then
+                isTraveling = true
+                if currentCorredor then currentCorredor:Destroy() end
+
+                local alvoDaEsteira = (goldBlockAtivo and (modoGoldAtivo and posFinalTotal or posFinalCurta)) or posFinalTotal
+                currentCorredor = criarCorredorEsteira(posInicial, alvoDaEsteira)
+                hrp.Anchored, hrp.CFrame, startBtn.Text = false, CFrame.new(posInicial + Vector3.new(0, 3, 0)), "NA ESTEIRA..."
+
+                local tempoInicioEsteira = os.clock()
+                local ultimoCheckCasas = 0
+
+                while isTraveling and autoFarmAtivo and character and hrp.Parent and humanoid.Health > 0 do
+                    if candyModeAtivo and (os.clock() - ultimoCheckCasas >= 0.4) then
+                        ultimoCheckCasas = os.clock()
+                        local portasMeio = BuscarPortasDisponiveis()
+                        if #portasMeio > 0 then
+                            if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
+                            VisitarCasasDisponiveis(portasMeio)
+                            visitouCasasNesteCiclo = true
+                            break
+                        end
+                    end
+
+                    if hrp.Position.Z >= (alvoDaEsteira.Z - 30) then break end
+                    if goldBlockAtivo and (os.clock() - tempoInicioEsteira) >= 24 then tempoExcedido = true; break end
+                    task.wait(0.1)
+                end
+
+                isTraveling = false
+                if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
+            end
+
+            if not autoFarmAtivo then break end
+
+            if candyModeAtivo then
+                local portasFinais = BuscarPortasDisponiveis()
+                if #portasFinais > 0 then
+                    VisitarCasasDisponiveis(portasFinais)
+                end
+            end
+
+            if not autoFarmAtivo then break end
+            hrp = GetRootPart()
+            if not hrp then continue end
+
+            hrp.AssemblyLinearVelocity, hrp.AssemblyAngularVelocity = Vector3.zero, Vector3.zero
+
+            if goldBlockAtivo and not tempoExcedido then
+                startBtn.Text, hrp.CFrame, hrp.Anchored = "NO BAÚ (ANCORADO)...", CFrame.new(posPausa), true
+                task.wait(1)
+
+                if not autoFarmAtivo then break end
+                hrp.AssemblyLinearVelocity, hrp.AssemblyAngularVelocity, hrp.Anchored = Vector3.zero, Vector3.zero, false
+
+                for i = 17, 1, -1 do
+                    if not autoFarmAtivo then break end
+                    startBtn.Text = "ESPERANDO: " .. i .. "s"
+                    task.wait(1)
+                end
+
+                if autoFarmAtivo then
+                    blocksEarned = blocksEarned + 1
+                    atualizarTextosStats()
+                end
+            else
+                startBtn.Text, hrp.CFrame, humanoid.Health = "MORRENDO...", CFrame.new(posFinalTotal.X, -5000, posFinalTotal.Z), 0
+                for i = 5, 1, -1 do
+                    if not autoFarmAtivo then break end
+                    startBtn.Text = "RECOMEÇANDO: " .. i .. "s"
+                    task.wait(1)
+                end
+            end
+
+            if not autoFarmAtivo then break end
+            startBtn.Text = "REINICIANDO..."
+        end
+        desligarAutoFarm()
+    end)
+end)
+
+local function tornarArrastavel(janela)
+    local dragging, dragInput, dragStart, startPos
+    janela.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 then
+            dragging, dragStart, startPos = true, input.Position, janela.Position
+            input.Changed:Connect(function()
+                if input.UserInputState == Enum.UserInputState.End then dragging = false end
+            end)
+        end
+    end)
+
+    janela.InputChanged:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseMovement then dragInput = input end
+    end)
+
+    UserInputService.InputChanged:Connect(function(input)
+        if input == dragInput and dragging then
+            local delta = input.Position - dragStart
+            janela.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+        end
+    end)
+end
+
+tornarArrastavel(frame)

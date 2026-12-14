@@ -1,1 +1,1311 @@
-return(function(...)local W={"npRpIqFzsZReMEm==";"z8&OE0pEhF","npnpMqRB7GuSJZRBlZnxBZlr=","nhgoBZpJPGkDx+3z7+nBmq/==","nquCiZneTZ2==","ntReljkpMqnB7Ar==","z8tr*/ZMs]`%5Q0Q","nAldsZpd8r2==";"npRwPGkDVAgzO","z6(omQ6(LND6dUMZ6(t","nKHNOz7+kEO2WEtrMEHr=","nrkSPGkDFAgoBGTos+2==","zm*H9Tp:k,QZ(U","zm;R<jth_+E%_!P";"nKHNOztGCzH2TKHjxKtG=";"zZt9nR";"nEtFCKtEIztrMzOrSzO2C";"ngW+=","z\'T&t.\\[tfY6]pB<oH8[","npRexGk2=","n+Rpw+nm=","nrgoxGuSPQn3M";"znBemheJf.V","njnpOAgo4ZBzmGgqV","nGuSNAg5=","zHe-Wc\"i";"znBIM>!,e.[n5j.@ta0Y&HVcmb9iAE";"ncuCOqRBWqgoPZkCwZ/==","n";"nhuxwAkpEGudBZ/==";"zp#\"/","z9;VYSZ5*k=<``1<9u]QBZfhleHF!:P!ll%=Z.+7H!sT:a\"_Y\\fHe-KeHe-b2ZfK_pp$\'JgnBemheJf.V1ruO.";"nrWAMGuxB","ze#Lldp$Vqjt0M";"nrnB9ZRdsGgdNoTpP","zHr]ts<N";"znO?<)HV/FNp$FW#p1";"z<=n6Yt0o";"zn2bfD!h\'%sp#+";"npgzB+NBV+8pWp8BmAr==";"nrneWp3/=";"ntuBVcjxwcuC0qRI=";"noneljTow+lr=";"nZRescW3W","z$QkH-mg(H","zmi\"1+H^mkHp8;p7<N";"z8RJ$#nYW9i!h[";"zn@`0t<`d?0pEFQ`ZS","z%_th,!a[/,\"i","npjB8+nBNtR3CZTpW";"z.F","ze#Lldp$D","zpN=\\5";"zp+9p4","njRSwZn9=","z=>p:$=;?CDHF1c1Z(E@QpEBO4R!/..pE7;";"n+kBBZnCw","nrkww+n37qRpM","nhuCmqgo3ZnoBA/==","zn>\\sX:a??Z9ieD";"zn5j\\\"!hVO?9iS_","zSeYpDHFp";"npnBMq8pwZFBV+8pWtu3VGuqB+2==";"zeE;`LeE;?`ZYkTVHFXko<N";"z9nI;b!Y","nrk3Vqn3OjkBXAr==";"znqb#a8]8","npk3PqFAs+NzLcuSN";"z!hFms9g>4)\"i","nrn37ckqMZTpVA3oMGuCO+R3MAuC7Qr==";"njkBD","npjBtq8dsckj=","zZ]>;o!Y","znqbkZ:T5C:HJeA","nonBVAFAP+lzWrkwPZRogcRB7cFBOrr==","njnpDZToBogABZlr=";"z$T7)Kt)Pa79\\YrX!,L";"nokpWrkwPZRoMAuI=";"nAkpw+2==";"zZthm_<[Fc.";"njToxA8z4AnAOAgr=";"z:a??Z9ieD","nILcG","nqRpwZ/==";"zHAc=A";"zt)8(?ZM]\":!CG";"zt).n=";"zZ!i]q9;,tBZt&";"zSS)Ld%qK3tp$Cu\"9*X.5HV/V","n+RzwZRm=";"z$TfD0","ntTpWZRBVAjzsZReM","z!,,7a!ll:","nhuCmqgoHcR3VAkpN","ntuex+kp0qgoWZkIS";"nhgzFAgz7AuCNGuCWtkG=","njRBlATBKjFE=";"zoH#-V\\%pYQoGL<LoG\\";"z\'T&pH\'C2`96]U<LoGLX","nruSTGgBOtkCjZT/=","nGk3Vrke9ZRBNAr==";"nrke9ZT5O","zeS?5!RH>(","z<[mOn","njkpVAFxsqgzBtuekAjpkAuCW";"n+RSwZn9=";"nrkp9Z3zPQnj=";"z6d?9C6dKB<6]=a96(\\";"npRpIqFSwGnp9";"nGTBwZnDBQr==";"nATpV";"z6(<FXoGM\'Z\\%eo^6]>";"z:$()Z","z!K?\"";"zeE;`LeE;?`Zp\'dJt0M","zn_ZAV!Q?H";"nj8pM+RSB5FDBQr==","zSmH#?e+%c";"z9g>ji<&1&","njReOcgoPZkI=";"zn@`*_!TknsHe>","ntTpWZRBVApoMGuCO+R3MAuC7Qr==";"zSF3L3Rp\\=i!-)_J";"zZshPP<cu%7";"nj8dsQRBDcgoCj8dsZgJW","z\\ce\'L6(Ll%\\-";"z:)7;cHF!0";"ze$Ko><dF2`p+>";"z!Y";"nAkpWAkpVq2==";"nZkSPqnj=","zSFGF*p$-WK","zeSW-69nK74HV423pl","zeE;UFnOnKO<N";"n5/==","z\'T*W%6dUBt6]eP\"\\%e[","nGkSBGg5=","z:aA9J!l\"","njkzMZkS9rn3MhuxwAkpHZkSs+7E=";"nhgoBZj3xqRejj/==";"znBemhRp-KU!5","z\'h!PL\\cp8C";"npgzB+NBV+8pWjkpMqnB7Ar==","z8ttD8","npRpIqFzLGuCVAuSO","zeE;`LeE;?`Zp\'dJt0=.Wn>b\\D<#","n+npNckpC","zn2jZjHV/BT!lC\'FHe-m";"zm4+`Wm*Ho&$T7)OHV+","zq_LJ9HJ_","nonB9Z3oMGuCO+R3MAuC7Qr==","zm4+`WeNXbVH%";"z8\"iX?","z9iSP7<cd","nGk3DZm==","nIL0j","zn5:Y","znYQMDm*TlO!1_8=m4+`W","npRpIqFzLGgotAgdkcuzB","nrkeNAr==";"ntuex+kpzZTABZupVq/==","nrgpWZxzWGgdWonel","zYnk[g[kPqd=_CS";"ze#)\'D!9X\"3p8]","ntuBVcjxwcuCHZkCWGuBVAg5=";"n+TpU","nGkSwZg/=";"nEtGSKt2OEHN=","zm;R<En>\\,NHFp","z:)7;cHFt:(9(";"zHAcmk<[riH9i,WR%5WT9!1`W";"ntRBlc8oPZn+=","zeNXbVH%","z$T7)Kt0/Z%<(YfKp#5kAZ]+","zpEa\'/";"noTdBAuI2hkpC";"z:L9i-9gN6>HJR";"ze+%K.ta0J5<f*sh!M+/Z<`(Q_HFp";"z<`()#!h5";"nq8BmAr==";"zn@`0t<`db?<Rl","npnp7qReMEm==";"z!,,L#9<","zp$F*_","nrk3DAgdwtu3IunesZjoP+TowZnzB","zeNo\'K";"z$a6>4!5";"z9udFk","z<=n6Yt0e9A\"i";"z.si$)Hl@NN\"i";"zSF3L3","nhkpC502=";"nQup9ZRpM","z:)7;cHFtsQHe-m";"n4RAsZlr2Gke9ZT5edTdlGU2Sz7/95HGmy0/MztjPdOC340enZkCW47SnZkCW5RzsZReM4hqMAk5LE7jxy0/SEHj95HFIE0Nl4BJPAkqC40enZkCW42==","npkeMcTzmGuzB","z=Y0J=6]Bp4g>3hC","z.d6!c!aM8kHJR";"zn2jZ-<cng","zY@Q\"J","nGnew+nr=";"nrke9ZT5=","zm*TlOSmC9lSecUjHFp";"zm*H9OSW+";"zq:_q2qi","z.m";"z<`4mS9;3\'Bo3L,,%5W.@nBIM>Z.sfggF","z$ZgCJHV/s_p$\"";"znBemh$hi\"aZS","zn/ifl9guecH%";"zZM]\":!CG";"nGnSxAuDBQr==","ncR3DZupM";"znBIM>!,e.[mDC9Jp8[tUt)8h2Z<?","z9gu@a";"ntupOc3Jw+lr=","zn>\\,NHFp";"noRpkhRpVARpMopzrgxoBQ8r=";"z8RJ$#.]+da<RLD","ncgJwcgdO";"nokpWjR3MqFdsquCN+WBVjn3NcgpO";"nyTzicg/=","zZ(]1[p+/","njkeMqFeMARpM";"n+RSwGkj=","zmiZlFt0o";"zSecgXZtCh)ZS","zm*TlOSF3L3nYQ]";"nfr==";"nrldPGkDHZkSs+2==";"n+npDZTAB";"z$Tm)NnBI80ph","zn_q_L\"It";"njkzMAupVoTpP";"njTJBGkBwZFxB+k2=","zSmCc@!Ckn_$lBC+:aA9K","z:\\SPL","nrneW5Fptj/==","nrneMARpMjkBXApJPQRp9","zo9Gcj6(LLD\\[+\'Q\\&T";"nokpWjkpMqnB7Ar==","zSFGl)Zp7D^p$O","z$lO*JHF!k,p+q","ndkAs+U+2cuCPqRBwZ0JkGuSxAhJDqgzW5RdB5RF2ZlpDGnpM","npRpIq3zPQnj=","z\"Hs-gH%";"z8&ucd!hWF","zZ<\\h=Z]>;,HV/_7","nK75C","nGk3VjgpB+lN=";"nrgpWZWdxq8osZNzsZReM";"ntuBVcjBWAuxHZkCWGuBVAg5=";"zn.Z+%:aA9K","njnpVARpMjToB+8JBA/==";"zn@`0t<`dUE!%fkk!RG]OZt9GkH%";"zn2jZLt\\1nP!C8Fbp8MlPRp\\=i!-0X@<c_5CeJ`ogpo9mMZ]L\\g!l\'h=!llTqHFXk=\"I\"3:!QZO\'HV&c2HS(F=HV/Nu<[rO\\p+h?4t-";"znOna>p$-F";"nQup9ZReT","z!QA_","znOn4UHWhh","zp#\"?0";"z8RJ$#","nj8dPZu3MQpJw+lr=";"nouCxZr==";"nopJPAkqCrkSBGuCx+/==","zo3)D";"zSF3L3R.Q","njkpVAFxsqgzBrlpWqReVogABZlr=","npk3Pq/==","z\"Hs-gHV>*G","zSF3L-<#","znU8M@RHnm*";"zY@QX&He-/";"zSF3L3nBemh8]Y!_!Q?E","nonBW";"z$T7nDH%";"n+npN";"zm^No&Z(f<_He-c","z!1P?\'";"nKH+IzO2xz7NIKtNxKHr=","zm4+UD9iAl,H%";"njnB7c3oBQ8r=";"z8[OA09j;hQpEhJK","ze+%K\\HFXY?!QK\'AZ<e","nhgoBZjxPZNdWZ2==","nhuxwAkj=","zn>lAX8&n$?9ip*";"z!,,>","zpkXj5","njkpWtueNAr==","zn5j\\\"!hF<_","nZu3Wc/==";"nduri","nAlpVGToPZkI=","ndkAs+U+2ZRBDcgr2ZgpOq0JUAhJw5RCxZudB+2==";"ntueNAum=","nZRBDAr==";"njk3CtupO+k3lApdB+gpB+Tr=";"nqReOq8dPZn+=";"zZtHNbH%","zpN%t6!Y","nrneWp3JEZkem";"npjoPZt5=";"nrkeMZnpMjn3NcgpO";"z<[FK";"n+R3mAg5=","nZuBV";"z$T7)f<=[X2t0o";"zn@`*\'Zd[F.","nrneWopzrgWwE";"nqk3Pq/==","z6dKnj6dK7Q\\[EB\"\\c>","nrn37ckqMZTpVAFzsZReMEm==","zn2j^gZfK`X\"I*\"2miZ;W";"z\'T2Z$\'C*fl6!YbH6!Q1";"zeE;?V$Tm/?HFp";"nqTdBZnzL";"npTdBZnzL","zmg(9@!KKOke$c^tt0e[";"zmi\"1+H^:L-Z!iI^n>bQ%t9","nonelouCN";"z:XRoUHFW","nokpWj8ds+RpMq8BHcR3VAkpNjkBlZn39","nEt/kKtEWzHrWE7jTE7jx";"z9n1o]","z8trD#<c[%1";"z$T7nDH;o+rH%","n+R3P+lE=","znqbke$cP";"noRpnGgp9qFzLGgotQgzWAuxHcR3WogABZloO";"zSmCc@!Ckn_","n+RBOqRe9";"noRpOGkeVcRp7cuos";"nzt5WzO/kEt5k","zt).L1<N";"nopzrKUJ4oNG=","nZTdwZnqB","nATdBAuCiAgN=","nrlpWqReV+WzsZlowcuCB+2==","nhgzJ";"nAkpw+nqMAupV","njnpN5FqBGg5=";"npnBBqTJs+lotcgPB","z8[/!&Z]>;,HV/_7","noRpkh8pUhgzzZkdPZRj=","zSS6fXt0UL+ZS";"njnpmZRB7GgoBA3zWZTdwAkj=","npjBtGk39Ar==","ngxe9AuI=","z\"H0!\\","n+ndIqRwxZu5XyMeWQgJB4j3O+kpWdnBN4t2TKH+IztGCKHNCzt2Wdl+eEtjmdn2eEtjm","ntueNAr==";"z[n"}for X,H in ipairs({{1;353};{1;69},{70;353}})do while H[1]<H[2]do W[H[1]],W[H[2]],H[1],H[2]=W[H[2]],W[H[1]],H[1]+1,H[2]-1 end end local function X(X)return W[X+6112]end do local X=string.char local H=type local s=W local N=string.sub local E=table.insert local p=table.concat local Z={O=51,j=20;Z=27;T=55,P=41,p=21,E=12;c=26,I=56,b=60;["2"]=32;["7"]=35,X=58,R=6,x=53,["9"]=44,B=37,F=4;w=33,["6"]=63,S=49,["/"]=0;["3"]=5;J=1,v=31,["4"]=15;["5"]=8,l=39;Y=62;K=14,n=38,Q=30,G=24;["8"]=7;V=46,d=9;A=25;H=3;m=48;u=22;W=52,h=18;i=43,["1"]=59;y=11;C=57,r=16;M=50;t=19;o=17,e=61,L=40,z=13;N=36;a=42;k=54,U=34;s=47;f=10;["0"]=2,D=45;g=23;["+"]=28,q=29}local q=math.floor local r=string.len local j={["&"]=65;["4"]=73,R=10;_=1;g=19,L=45;Z=37,J=52;X=44,["]"]=8;[")"]=72,P=0,q=29;s=7,M=9;["#"]=81;["3"]=59;D=47,O=57,[";"]=48;C=41;["$"]=26;h=69;["*"]=74,["6"]=17;["1"]=14;["5"]=2;["."]=28,["/"]=84;H=32;["^"]=46;f=61;["["]=11,["!"]=35,k=82,["+"]=80;["%"]=39,u=20,["9"]=33,["`"]=64;["\""]=38;n=21;["?"]=76;c=66;U=58;r=78;["8"]=27;l=42,F=51;["7"]=6,["2"]=83,W=49;a=70,["-"]=60,K=67;Y=30;S=23;T=68;["\'"]=15,["("]=63;B=3;b=79;p=31,j=43,["@"]=55,m=24,E=53;I=4,Q=40;[":"]=25,e=22,d=62;["="]=12;G=5;A=77;t=34;o=18;["<"]=36;["\\"]=16;[","]=13,[">"]=56,V=50,["0"]=71;i=75,N=54}for W=1,#s,1 do local L=s[W]if H(L)=="string"then local H=N(L,1,1)if H=="n"then L=N(L,2)local H=r(L)local j={}local k=1 local l=0 local n=0 while k<=H do local W=N(L,k,k)local s=Z[W]if s then l=l+s*(64^((3-n)))n=n+1 if n==4 then n=0 local W=q(l/65536)local H=q((l%65536)/256)local s=l%256 E(j,X(W,H,s))l=0 end elseif W=="="then E(j,X(q(l/65536)))if k>=H or N(L,k+1,k+1)~="="then E(j,X(q((l%65536)/256)))end break end k=k+1 end s[W]=p(j)elseif H=="z"then L=N(L,2)local H=r(L)local Z={}local k=1 while k<=H do local W=(H-k)+1 local s=W>=5 and 5 or W local p=0 local r=s>1 for W=0,4,1 do local X if W<s then local H=N(L,k+W,k+W)X=j[H]if not X then r=false break end else X=84 end p=p*85+X end if r then local W=q(p/16777216)%256 local H=q(p/65536)%256 local N=q(p/256)%256 local r=p%256 if s==5 then E(Z,X(W,H,N,r))elseif s==4 then E(Z,X(W,H,N))elseif s==3 then E(Z,X(W,H))elseif s==2 then E(Z,X(W))end end k=k+s end s[W]=p(Z)end end end end local H={X(-5819);X(-5844),X(-5992);X(-6101);X(-5996),X(-6093);X(-6020),X(-5899);X(-5821),X(-5797),X(-5780),X(-5896);X(-5914),X(-5929);X(-5964);X(-5806),X(-5944);X(-6041);X(-5884),X(-5770);X(-6096),X(-6061);X(-5782),X(-5788),X(-5790);X(-6013);X(-5948),X(-5911);X(-6083);X(-6025);X(-5842);X(-6052);X(-5765);X(-5832);X(-5859);X(-5854);X(-5799),X(-5954);X(-5881);X(-6092);X(-6109),X(-5949),X(-5860),X(-6058),X(-6004);X(-5795);X(-6064);X(-6068),X(-6000);X(-5834);X(-6069),X(-5880),X(-5830),X(-5807);X(-5802),X(-5823),X(-5773),X(-6075);X(-6098);X(-6106),X(-5971);X(-6110),X(-5837),X(-5882),X(-5965);X(-5839);X(-5893),X(-6082),X(-5872),X(-5858),X(-5897);X(-5863);X(-5894),X(-6055),X(-5905),X(-6091);X(-5767),X(-6040),X(-5932),X(-5778);X(-6048);X(-5974),X(-6074);X(-6014),X(-6085);X(-5969),X(-5973),X(-5809),X(-5933),X(-5923);X(-5843);X(-5889);X(-6034),X(-5814);X(-6104);X(-5826),X(-5941),X(-5958),X(-5928),X(-5979);X(-5833),X(-5903),X(-5970);X(-6059),X(-5775);X(-6084);X(-5913),X(-6067);X(-6076);X(-5785),X(-5870);X(-5841);X(-6079);X(-6023),X(-5798),X(-5861),X(-5779);X(-6003),X(-5953);X(-5857);X(-6010),X(-6056),X(-6005),X(-5831);X(-6094);X(-6002),X(-6100);X(-6087),X(-6102),X(-5877);X(-5856);X(-5801);X(-5931),X(-5887);X(-6007);X(-6108);X(-5873),X(-6051),X(-5762),X(-6060),X(-5840),X(-5766);X(-6107);X(-5862),X(-5783),X(-6070);X(-5994),X(-5995),X(-5956),X(-6047),X(-5793);X(-6043);X(-6105),X(-5942),X(-5968),X(-6088);X(-5987),X(-6035);X(-5984),X(-5810),X(-6042);X(-5890),X(-5978);X(-5918);X(-5924);X(-6099);X(-5922),X(-6009);X(-6053),X(-6080);X(-5997),X(-5825),X(-5927);X(-5937),X(-5999);X(-5781),X(-5982);X(-5828);X(-5796),X(-5759),X(-5804);X(-6006),X(-6027);X(-5792),X(-5952),X(-5784),X(-5934),X(-6103);X(-6086);X(-5768)}return(function(W,s,N,E,p,Z,q,r,j,L,k,l,n,S,R,e,a,c,F,Q,v,G,K,M,B,h,u,b,y,Y)y,Y,u,v,h,S,R,c,M,F,b,K,B,G,a,l,e,Q,n=0,function(W,s,N,E,Z)local r,j,L,k,n,e,h,b,y,Y,m,x,w,C,z,I,d,U,T,P,J,A,t,D,f,o,O,g,i,V,Wq,Xq,Hq,sq,Nq,Eq,pq,Zq,qq,rq,jq,Lq,kq,lq,nq,Sq,Rq,eq,aq,cq,Fq,Qq,vq,Gq,Kq,Mq,Bq,hq,uq,bq,yq,Yq,mq,xq,wq,Cq,zq,Iq,dq,Uq,Tq,Pq,Jq,Aq,tq,Dq,fq,oq,Oq,gq,iq,Vq,Wf,Xf,Hf,sf,Nf,Ef,pf while W do if W>7974457.5 then if W>12636972.5 then if 14816417>W then if 13730448>W then if W<13285542 then if W>13037120.5 then if 13133948>W then if 13105587>W then if W<13042858.5 then Tq=nil Tq=nil z=nil z=nil W=6824413 elseif 13072577>W then W=Cq Cq=nil fq=pf pf=nil W=5920431 else W=fq fq=nil cq=z z=nil W=12951642 end else if 13119483.5>W then Cq,Ef,cq=H[122],H[127],Xq Cq=pf[Cq]Cq=c(Cq,Z,pf,Ef)Ef=nil W=Cq and 15733272 or 11732818 Cq=nil else x=a()Tq=s[2]M[x]=s[1]h=183820>11376574 jq=a()Y=a()M[Y]=s[3]M[jq]=h h=nil cq=a()h=nil M[cq]=h h=nil h=nil z=a()M[z]=h h=nil h=nil fq=a()M[fq]=h h=nil Xq=a()h=4212626>=14509875 M[Xq]=h h=nil h=M[N[1]]Ef=H[132]Cq=Tq[Ef]Ef=nil Wf=H[145]dq=v(13577754,{jq,cq,z,x,fq,Xq},Z)Wf=Cq[Wf]Ef=K(c(Wf,Z,Cq,dq))Wf,Cq,dq=nil,nil,nil pf=c(h,Z,Q(Ef))h,pf,Ef=nil,nil,nil h=M[N[1]]Ef=H[159]Cq=Tq[Ef]Ef=nil dq=v(3499256,{cq;jq;Xq;Y},Z)Wf=H[145]Wf=Cq[Wf]Ef=K(c(Wf,Z,Cq,dq))Wf,Cq,dq=nil,nil,nil pf=c(h,Z,Q(Ef))h,pf,Ef=nil,nil,nil h=M[N[1]]dq=H[42]Ef=M[N[2]]Cq=Ef[dq]Ef,dq=nil,nil Wf=H[145]dq=F(4953921,{jq,z;Xq,x,fq},Z)Wf=Cq[Wf]Ef=K(c(Wf,Z,Cq,dq))Wf,Cq,dq=nil,nil,nil pf=c(h,Z,Q(Ef))h,pf,Ef=nil,nil,nil x=R(x)x=nil Tq=nil Tq=nil Y=R(Y)Y=nil jq=R(jq)jq=nil cq=R(cq)cq=nil z=R(z)z=nil fq=R(fq)fq=nil Xq=R(Xq)Xq=nil W=nil Eq=K()end end else if W<13255869.5 then if W<13186954 then Y=M[N[1]]h=H[49]Tq=Y[h]Y,h=nil,nil Y=100000 x=Tq~=Y Y,Tq=nil,nil W=x and 812119 or 8212390 x=nil elseif W<13244838 then z=H[56]cq=Z[z]z=nil pf={c(cq,Z,jq)}fq,Xq,z=pf[2],pf[3],pf[1]pf,cq=nil,nil W=6962057 else W=Tq and 13714247 or 8755587 Tq=nil end else if 13268918>W then x=M[N[1]]Y,Tq=H[131],H[170]Tq=x[Tq]Tq=c(Tq,Z,x,Y)Tq,x,Y=nil,nil,nil h,Y=H[131],H[60]x=M[N[1]]Tq=H[170]Tq=x[Tq]Tq=c(Tq,Z,x,Y,h)Tq,x,Y,h=nil,nil,nil,nil Y=X(-6044)x=M[N[1]]h,Tq=H[131],H[170]Tq=x[Tq]Tq=c(Tq,Z,x,Y,h)Tq,x,Y,h=nil,nil,nil,nil jq,Tq,h,Y=H[131],H[170],H[60],X(-5786)x=M[N[1]]Tq=x[Tq]Tq=c(Tq,Z,x,Y,h,jq)Tq,x,Y,h,jq=nil,nil,nil,nil,nil W=nil Eq=K()else x=h W,cq=x and 15912471 or 13590310,x end end end else if 12923243>W then if W<12826236 then if 12710196>W then pf=H[34]Xq=Z[pf]z=W pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil pf=X(-5986)Xq=c(fq,Z,Y,pf)fq,pf=nil,nil cq,W=Xq,Xq and 4912017 or 1582996 Xq=nil elseif 12754135>W then Ef=H[34]Cq=Z[Ef]Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=X(-6015)Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil fq=Cq Cq=nil W=9970363 else Tq=M[N[1]]Y=H[169]x=Tq[Y]Tq,Y=nil,nil h=H[95]Y=Z[h]h=nil h=H[135]Tq=Y[h]Y,h=nil,nil cq=H[63]jq=x[cq]cq=nil cq=2 h=jq/cq cq,jq=nil,nil Y=c(Tq,Z,h)Tq,h=nil,nil Tq=a()M[Tq]=Y Y=nil jq=H[95]h=Z[jq]jq=nil jq=H[135]Y=h[jq]h,jq=nil,nil z=H[3]cq=x[z]z=nil z=2 jq=cq/z z,cq=nil,nil h=c(Y,Z,jq)Y,jq=nil,nil Y=a()M[Y]=h h=nil h=M[N[2]]W=h and 6046495 or 8315514 h=nil end else if W<12895182 then jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[53]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 10510434 or 6918581 h=nil else z=M[N[1]]Tq=x cq=z[Tq]z=nil W,z=cq and 589585 or 74352,cq end end else if W>12983307.5 then if 13015710>W then Tq=M[N[1]]x=#Tq Tq=nil Tq=x x=nil x=1 Y=x x=nil x=-1 h=x x=nil Tq=p(Tq)or q(H[37])Y=p(Y)or q(H[4])h=p(h)or q(H[157])x=0 jq=x>h x=nil x=Tq-h Tq=nil W=3936079 else jq=H[75]h=M[N[4]]Y=h[jq]h,jq=nil,nil Tq=Y Y=nil W=10745467 end else if 12944355>W then Tq=M[N[1]]Y=X(-5898)x=Tq[Y]Tq,Y=nil,nil Y,Tq=X(-5835),H[99]Tq=x[Tq]Tq=c(Tq,Z,x,Y)x,Y=nil,nil W=Tq and 927070 or 4680078 elseif 12959604>W then W=cq and 9310929 or 10834224 cq=nil else cq=H[122]cq=jq[cq]z=H[5]cq=c(cq,Z,jq,z)x=h z=nil W=cq and 15366169 or 16279034 cq=nil end end end end else if W>13583892.5 then if W<13652914.5 then if W>13612501.5 then if 13631788.5>W then cq=H[176]jq=h[cq]cq=nil pf=H[34]Xq=Z[pf]pf=nil pf=H[130]fq=Xq[pf]Xq,pf=nil,nil pf=-3 Xq=c(fq,Z,jq,pf)fq,pf=nil,nil fq=X(-5794)z=Xq==fq fq,Xq=nil,nil cq,W=z,z and 12176801 or 1321830 z=nil else z=H[84]cq=Tq==z z=nil W=cq and 12683648 or 6357407 cq=nil end else if W<13590170.5 then pq,Kq=H[34],W Nq=Z[pq]pq=nil pq=H[98]gq=Nq[pq]Nq,pq=nil,nil pq=X(-5764)Nq=c(gq,Z,Y,pq)gq,pq=nil,nil Wf,W=Nq,Nq and 15716642 or 14439340 Nq=nil elseif 13594180>W then W=cq and 5001518 or 462999 cq=nil else Xq=fq Tq=Xq Xq=nil h,fq,W=nil,nil,4602367 end end else if W<13687876 then z=H[119]cq=Z[z]z=nil fq=F(10587357,{jq},Z)z=c(cq,Z,fq)cq,z,fq=nil,nil,nil z=H[119]cq=Z[z]z=nil fq=S(249831,{jq},Z)z=c(cq,Z,fq)cq,z,fq=nil,nil,nil z=H[119]cq=Z[z]z=nil fq=F(7823196,{jq},Z)z=c(cq,Z,fq)cq,z,fq=nil,nil,nil W=5114597 elseif W<13710397 then M[pq]=Nq Nq=nil W=10673956 elseif W<13719367.5 then Tq=10 Eq=K(Tq)Tq=nil W=nil else W=nil Eq=K()end end else if 13409837.5>W then if 13362994>W then if 13294320.5>W then Y=13543605<2746537 x=M[N[1]]Tq=H[18]x[Tq]=Y x,Tq,Y=nil,nil,nil x=M[N[2]]Tq=c(x,Z)x,Tq=nil,nil Tq=H[48]x=Z[Tq]Tq=nil z=H[65]jq=M[N[3]]z=jq[z]cq=K(c(z,Z,jq))z,jq=nil,nil jq={c(x,Z,Q(cq))}Tq,Y,h=jq[1],jq[2],jq[3]jq,x,cq=nil,nil,nil W=4554177 elseif 13329627>W then Y,h=H[99],H[59]Y=Tq[Y]Y=c(Y,Z,Tq,h)h=nil x=Y Y=nil W=6890251 else Y=3768525>=8584772 x=M[N[1]]Tq=H[18]x[Tq]=Y x,Tq,Y=nil,nil,nil Tq=H[18]x=M[N[2]]Y=12281230>742872 x[Tq]=Y x,Tq,Y=nil,nil,nil W=nil Eq=K()end else if W<13385727.5 then Tq=2 Eq=K(Tq)Tq=nil W=nil else h,Y=H[25],H[122]Y=x[Y]Y=c(Y,Z,x,h)h=nil Tq=Y Y=nil W=7297145 end end else if W>13476499.5 then if 13537884>W then dq,Wf=Cq(Ef,dq)W=dq and 10232182 or 10108710 else x,jq=s[1],H[118]h=x[jq]jq=nil fq=H[117]z=Z[fq]fq=nil fq=H[118]cq=z[fq]z,fq=nil,nil z=H[27]jq=cq[z]cq,z=nil,nil Y=h==jq jq,h=nil,nil W,Tq=Y and 15149040 or 2157055,Y Y=nil end else if 13433676.5>W then x,jq=s[1],H[118]h=x[jq]jq=nil fq=H[117]z=Z[fq]fq=nil fq=H[118]cq=z[fq]z,fq=nil,nil z=H[27]jq=cq[z]cq,z=nil,nil Y=h==jq jq,h=nil,nil W,Tq=Y and 362420 or 10779811,Y Y=nil elseif W<13454583 then Cq,fq=H[16],W pf=jq[Cq]Cq=nil Cq=H[141]Xq=pf==Cq Cq,pf=nil,nil z,W=Xq,Xq and 13101307 or 3068692 Xq=nil else h=H[11]Y=M[N[2]]Tq=Y[h]Y,h=nil,nil x=Tq Tq=nil W=4921852 end end end end end else if W<14202724 then if W<13990399.5 then if W>13866156.5 then if W<13973846 then if W<13919827.5 then pf=H[34]Xq=Z[pf]z=W pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil pf=H[163]Xq=c(fq,Z,Y,pf)fq,pf=nil,nil W,cq=Xq and 2541537 or 15297159,Xq Xq=nil elseif W<13968275.5 then Wf=H[119]dq=Z[Wf]Wf=nil Nq=H[30]gq=Z[Nq]Nq=nil Nq=H[80]Kq=gq[Nq]gq,Nq=nil,nil Wf=c(dq,Z,Kq)dq,Wf,Kq=nil,nil,nil W=395340 else W=jq jq=nil Tq=h h=nil W=1442241 end else if 13977964>W then W=Tq and 597952 or 14239540 else pf,Tq=H[34],cq Xq=Z[pf]pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil Xq=c(fq,Z,Y,Tq)fq=nil W=Xq and 2224122 or 13041870 Xq=nil end end else if 13791376.5>W then if 13743129.5>W then h=8506917<16007028 M[N[1]]=h h=nil fq=M[N[2]]Xq=H[24]h=fq[Xq]fq,Xq=nil,nil fq=a()M[fq]=h h=nil pf=H[70]Xq=M[N[2]]h=Xq[pf]Xq,pf=nil,nil Xq=a()M[Xq]=h h=nil pf=M[N[4]]Cq=H[171]h=pf[Cq]pf,Cq=nil,nil pf=a()M[pf]=h h=nil Ef=H[144]Cq=M[z]h=Cq[Ef]Cq,Ef=nil,nil Cq=a()M[Cq]=h h=nil dq=H[148]Ef=M[z]h=Ef[dq]Ef,dq=nil,nil Ef=a()M[Ef]=h h=nil Wf=H[121]dq=M[z]h=dq[Wf]dq,Wf=nil,nil dq=a()M[dq]=h h=nil Wf=a()h={}M[Wf]=h h=nil h=a()Kq=B(6890952,{Wf},Z)M[h]=Kq Kq=nil gq=B(12771526,{z;N[5];N[6]},Z)Kq=a()M[Kq]=gq gq=nil Nq=u(5305476,{cq;z},Z)gq=a()M[gq]=Nq Nq=nil pq=F(347249,{cq,gq,Kq},Z)Nq=a()M[Nq]=pq pq=nil U=H[119]pq=Z[U]U=nil Mq=G(3226263,{x,z,N[4];N[2],cq,N[3];jq;Wf,Y;Kq,h;N[7],Tq;Nq},Z)U=c(pq,Z,Mq)pq,Mq=nil,nil pq=M[h]Mq=c(pq,Z)pq,Mq=nil,nil Mq=H[119]pq=Z[Mq]Mq=nil lq=l(14938341,{cq},Z)Mq=c(pq,Z,lq)pq,Mq,lq=nil,nil,nil Mq=H[119]pq=Z[Mq]Mq=nil lq=v(16763773,{N[2];fq},Z)Mq=c(pq,Z,lq)pq,Mq,lq=nil,nil,nil Mq=H[119]pq=Z[Mq]Mq=nil lq=S(4733804,{N[2];Xq},Z)Mq=c(pq,Z,lq)pq,Mq,lq=nil,nil,nil Mq=H[119]pq=Z[Mq]Mq=nil lq=l(2583649,{N[4],pf},Z)Mq=c(pq,Z,lq)pq,Mq,lq=nil,nil,nil Mq=H[119]pq=Z[Mq]Mq=nil lq=v(2398602,{z;Ef},Z)Mq=c(pq,Z,lq)pq,Mq,lq=nil,nil,nil Mq=H[119]pq=Z[Mq]Mq=nil lq=v(11569187,{z,Cq},Z)Mq=c(pq,Z,lq)pq,Mq,lq=nil,nil,nil D=H[117]Mq=M[Cq]Qq=Z[D]D=nil D=H[144]d=Qq[D]Qq,D=nil,nil Qq=H[156]lq=d[Qq]d,Qq=nil,nil pq=Mq==lq lq,Mq=nil,nil W=pq and 11747977 or 4963733 pq=nil elseif W<13755859 then o=H[6]Sq=Z[o]o=nil o=H[186]Gq=Sq[o]Sq,o=nil,nil o,Rq,bq,nq=0,230,0,265 Sq=c(Gq,Z,o,Rq,bq,nq)Gq,o,Rq,bq,nq=nil,nil,nil,nil,nil b=Sq Sq=nil W=11146820 else W=Cq and 16472201 or 14188361 Cq=nil end else if 13839092.5>W then cq=M[N[1]]z=H[125]jq=cq[z]cq,z=nil,nil W=jq and 16207002 or 3779361 jq=nil else jq,h,fq=H[29],Y,H[97]z=Z[fq]fq=nil fq=H[158]cq=z[fq]z,fq=nil,nil pf,fq,Xq=50,35,20 z=c(cq,Z,fq,Xq,pf)cq,fq,Xq,pf=nil,nil,nil,nil h[jq]=z h,jq,z=nil,nil,nil fq,jq,h=H[97],H[161],Y z=Z[fq]fq=nil fq=H[158]cq=z[fq]z,fq=nil,nil Xq,pf,fq=150,255,200 z=c(cq,Z,fq,Xq,pf)cq,fq,Xq,pf=nil,nil,nil,nil h[jq]=z h,jq,z=nil,nil,nil W=2623405 end end end else if W<14068384 then if W>14041201 then if W<14061144.5 then Tq=15906549<=557477 M[N[2]]=Tq Tq=nil h=M[N[3]]Y=not h h=nil Tq,W=Y,Y and 7882873 or 1311815 Y=nil else x=s[1]Y=not x W,Tq=Y and 5524018 or 10770574,Y Y=nil end else if W<14008406 then h=M[N[2]]jq=c(h,Z,Tq)h=nil h=M[N[3]]cq=c(h,Z,Tq)h=nil fq=H[28]z=Z[fq]fq=nil fq=H[186]h=z[fq]z,fq=nil,nil fq=X(-6008)z=c(h,Z,fq)h,fq=nil,nil Xq,h,fq=H[172],z,H[16]h[fq]=Xq h,fq,Xq=nil,nil,nil Xq,fq,h=x,H[173],z h[fq]=Xq h,fq,Xq=nil,nil,nil Xq=H[95]fq=Z[Xq]Xq=nil Xq=H[136]h=fq[Xq]fq,Xq=nil,nil Ef,Xq=H[95],18 Cq=Z[Ef]Ef=nil Ef=H[135]pf=Cq[Ef]Cq,Ef=nil,nil dq=40 Wf=M[N[4]]Ef=dq*Wf Wf,dq=nil,nil Cq=K(c(pf,Z,Ef))pf,Ef=nil,nil fq=c(h,Z,Xq,Q(Cq))h,Xq,Cq=nil,nil,nil h,Xq,Ef=z,H[185],H[6]Cq=Z[Ef]Ef=nil Ef=H[186]pf=Cq[Ef]Cq,Ef=nil,nil Ef,dq=0,0 Cq=c(pf,Z,Ef,fq,dq,fq)pf,Ef,dq=nil,nil,nil h[Xq]=Cq h,Xq,Cq=nil,nil,nil Ef=H[116]Cq=Z[Ef]h,Xq=z,X(-5962)Ef=nil Ef=H[186]pf=Cq[Ef]Cq,Ef=nil,nil Ef,Wf,dq=0,0,2 Cq=c(pf,Z,Ef,dq,Wf)pf,Ef,dq,Wf=nil,nil,nil,nil h[Xq]=Cq h,Xq,Cq=nil,nil,nil h,pf,Xq=z,1000209<=3283492,X(-5943)h[Xq]=pf h,Xq,pf=nil,nil,nil h,pf,Xq=z,x,H[75]h[Xq]=pf h,Xq,pf=nil,nil,nil pf=H[28]Xq=Z[pf]pf=nil pf=H[186]h=Xq[pf]Xq,pf=nil,nil pf=H[111]Xq=c(h,Z,pf)h,pf=nil,nil pf=H[185]h,dq=Xq,H[6]Ef=Z[dq]dq=nil dq=H[186]Cq=Ef[dq]Ef,dq=nil,nil gq,dq,Kq,Wf=0,1,1,0 Ef=c(Cq,Z,dq,Wf,Kq,gq)Cq,dq,Wf,Kq,gq=nil,nil,nil,nil,nil h[pf]=Ef h,pf,Ef=nil,nil,nil pf,dq=H[29],H[97]Ef=Z[dq]h=Xq dq=nil dq=H[158]Cq=Ef[dq]Ef,dq=nil,nil Wf,dq,Kq=30,30,30 Ef=c(Cq,Z,dq,Wf,Kq)Cq,dq,Wf,Kq=nil,nil,nil,nil h[pf]=Ef h,pf,Ef=nil,nil,nil pf,Cq,h=H[181],0,Xq h[pf]=Cq h,pf,Cq=nil,nil,nil h,Cq,pf=Xq,z,H[75]h[pf]=Cq h,pf,Cq=nil,nil,nil Cq=H[28]pf=Z[Cq]Cq=nil Cq=H[186]h=pf[Cq]pf,Cq=nil,nil Cq=H[146]pf=c(h,Z,Cq)h,Cq=nil,nil Wf=H[8]h=pf dq=Z[Wf]Cq=H[40]Wf=nil Wf=H[186]Ef=dq[Wf]dq,Wf=nil,nil Nq,Wf=H[95],0 gq=Z[Nq]Nq=nil Nq=H[136]Kq=gq[Nq]gq,Nq=nil,nil Nq,Mq=3,H[95]U=Z[Mq]Mq=nil Mq=H[135]pq=U[Mq]U,Mq=nil,nil lq=6 d=M[N[4]]Mq=lq*d d,lq=nil,nil U=K(c(pq,Z,Mq))pq,Mq=nil,nil gq=K(c(Kq,Z,Nq,Q(U)))Kq,Nq,U=nil,nil,nil dq=c(Ef,Z,Wf,Q(gq))Ef,Wf,gq=nil,nil,nil h[Cq]=dq h,Cq,dq=nil,nil,nil h,Cq,Ef=pf,H[75],Xq h[Cq]=Ef h,Cq,Ef=nil,nil,nil Ef=H[28]Cq=Z[Ef]Ef=nil Ef=H[186]h=Cq[Ef]Cq,Ef=nil,nil Ef=H[61]Cq=c(h,Z,Ef)h,Ef=nil,nil Ef,dq=H[112],jq h=Cq h[Ef]=dq h,Ef,dq=nil,nil,nil h,Kq,Ef=Cq,H[95],H[93]Wf=Z[Kq]Kq=nil Kq=H[136]dq=Wf[Kq]Wf,Kq=nil,nil Kq,Nq=1,2 pq=M[N[4]]gq=Nq*pq pq,Nq=nil,nil Wf=c(dq,Z,Kq,gq)dq,Kq,gq=nil,nil,nil h[Ef]=Wf h,Ef,Wf=nil,nil,nil Ef,dq,h=H[75],Xq,Cq h[Ef]=dq h,Ef,dq=nil,nil,nil dq=H[95]Ef=Z[dq]dq=nil dq=H[136]h=Ef[dq]Ef,dq=nil,nil dq,gq=2,H[95]Kq=Z[gq]gq=nil gq=H[135]Wf=Kq[gq]Kq,gq=nil,nil Nq=4 pq=M[N[4]]gq=Nq*pq pq,Nq=nil,nil Kq=K(c(Wf,Z,gq))Wf,gq=nil,nil Ef=c(h,Z,dq,Q(Kq))h,dq,Kq=nil,nil,nil Wf=H[28]dq=Z[Wf]Wf=nil Wf=H[186]h=dq[Wf]dq,Wf=nil,nil Wf=H[26]dq=c(h,Z,Wf)h,Wf=nil,nil h,Nq=dq,H[6]gq=Z[Nq]Wf=H[185]Nq=nil Nq=H[186]Kq=gq[Nq]gq,Nq=nil,nil Mq=2 U=-Ef Nq=1 pq=U*Mq Mq,U=nil,nil U,d=1,2 lq=-Ef Mq=lq*d d,lq=nil,nil gq=c(Kq,Z,Nq,pq,U,Mq)Kq,Nq,pq,U,Mq=nil,nil,nil,nil,nil h[Wf]=gq h,Wf,gq=nil,nil,nil Nq,h=H[6],dq gq=Z[Nq]Wf=H[90]Nq=nil Nq=H[186]Kq=gq[Nq]gq,Nq=nil,nil pq,Nq=0,0 gq=c(Kq,Z,Nq,Ef,pq,Ef)Kq,Nq,pq=nil,nil,nil h[Wf]=gq h,Wf,gq=nil,nil,nil h,Kq,Wf=dq,1,H[87]h[Wf]=Kq h,Wf,Kq=nil,nil,nil h,Kq,Wf=dq,cq,H[62]h[Wf]=Kq h,Wf,Kq=nil,nil,nil h,Wf,pq=dq,H[51],H[117]Nq=Z[pq]pq=nil pq=H[51]gq=Nq[pq]Nq,pq=nil,nil Nq=H[190]Kq=gq[Nq]gq,Nq=nil,nil h[Wf]=Kq h,Wf,Kq=nil,nil,nil h,Wf,Kq=dq,H[75],Xq h[Wf]=Kq h,Wf,Kq=nil,nil,nil Kq=H[21]Wf=Z[Kq]Kq=nil Kq=H[92]h=Wf[Kq]Wf,Kq=nil,nil Kq=M[N[5]]Wf=c(h,Z,Kq,z)h,Wf,Kq=nil,nil,nil x=nil x=nil Tq=nil Tq=nil Y=nil Y=nil jq=nil jq=nil cq=nil cq=nil z=nil z=nil fq=nil fq=nil Xq=nil Xq=nil pf=nil pf=nil Cq=nil Cq=nil Ef=nil Ef=nil dq=nil dq=nil W=nil Eq=K()elseif 14019389.5>W then dq,Wf=H[25],4066610~=16282629 Cq=M[Xq]Ef=H[155]Ef=Cq[Ef]Ef=c(Ef,Z,Cq,dq,Wf)Cq,dq,Wf=nil,nil,nil pf,W=Ef,Ef and 11126246 or 2750004 Ef=nil else fq=M[Xq]Ef,Cq=H[25],H[122]Cq=fq[Cq]Cq=c(Cq,Z,fq,Ef)Ef=nil pf=not Cq Cq=nil W=pf and 14016159 or 8149907 pf=nil end end else if W<14089386 then W=h h=nil Tq=Y Y=nil W=2461810 elseif 14146436>W then Tq=M[N[2]]Y=c(Tq,Z,x)Tq,Y=nil,nil x=nil x=nil Eq=K()W=nil elseif W<14192037.5 then jq=nil jq=nil pf=nil pf=nil W=2607219 else Cq,dq,Ef,Xq=nil,nil,nil,nil Xq=#fq pf=Xq Xq=nil Xq=2 Cq=Xq Xq=nil Xq=-1 Ef=Xq Xq=nil pf=p(pf)or q(H[37])Xq=0 Cq=p(Cq)or q(H[4])Ef=p(Ef)or q(H[157])dq=Ef<Xq Xq=nil Xq=pf-Ef pf=nil W=8940075 end end end else if W>14482192.5 then if 14657032.5>W then if 14557604>W then if W<14491492 then fq=H[97]z=Z[fq]h,jq=Y,H[29]fq=nil fq=H[158]cq=z[fq]z,fq=nil,nil pf,fq,Xq=255,150,50 z=c(cq,Z,fq,Xq,pf)cq,fq,Xq,pf=nil,nil,nil,nil h[jq]=z h,jq,z=nil,nil,nil fq,h=H[97],Y z=Z[fq]jq=H[161]fq=nil fq=H[158]cq=z[fq]z,fq=nil,nil pf,fq,Xq=255,255,255 z=c(cq,Z,fq,Xq,pf)cq,fq,Xq,pf=nil,nil,nil,nil h[jq]=z h,jq,z=nil,nil,nil W=2623405 elseif W<14501166 then Xq,pf,Cq=nil,nil,nil Xq,fq=1,{}pf=Xq Xq=nil Xq=#x Cq=Xq Xq=nil Xq=1 Ef=Xq Xq=nil pf=p(pf)or q(H[37])Cq=p(Cq)or q(H[4])Ef=p(Ef)or q(H[157])Xq=0 dq=Xq>Ef Xq=nil Xq=pf-Ef pf=nil W=3928368 else jq=M[N[9]]cq=H[155]cq=jq[cq]z,fq=H[164],2830346<12776061 cq=c(cq,Z,jq,z,fq)jq,z,fq=nil,nil,nil h=cq cq=nil W=8049914 end else if W<14623815 then Tq=nil Tq=nil z=R(z)z=nil W=1359252 else W=fq and 6247594 or 14606217 fq=nil end end else if W<14676602 then W=Xq Xq=nil cq=fq fq=nil W=9598526 elseif W<14729496.5 then Tq=nil Tq=nil cq=nil cq=nil W=12048601 elseif W<14797422 then jq=H[102]h=x==jq jq=nil W=h and 16523614 or 15073795 h=nil else x=nil x=nil W=nil Eq=K()end end else if 14303836>W then if 14258741>W then if W<14216200.5 then Tq,Y,h=nil,nil,nil Eq=K()W=nil elseif 14231103.5>W then h,jq,cq=nil,nil,nil jq=H[95]h=Z[jq]jq=nil jq=H[136]Y=h[jq]h,jq=nil,nil fq,jq=H[95],1 z=Z[fq]fq=nil fq=H[135]cq=z[fq]z,fq=nil,nil Kq=H[185]Wf=M[N[12]]dq=Wf[Kq]Wf,Kq=nil,nil Wf=H[63]Ef=dq[Wf]dq,Wf=nil,nil dq=H[83]Cq=Ef[dq]Ef,dq=nil,nil Ef=35 pf=Cq-Ef Ef,Cq=nil,nil Cq=115 Xq=pf/Cq Cq,pf=nil,nil pf=.5 fq=Xq+pf pf,Xq=nil,nil z=K(c(cq,Z,fq))cq,fq=nil,nil h=c(Y,Z,jq,Q(z))Y,jq,z=nil,nil,nil cq=H[95]jq=Z[cq]cq=nil cq=X(-5989)Y=jq[cq]jq,cq=nil,nil cq=x/h jq=c(Y,Z,cq)Y,cq=nil,nil cq=X(-5977)Y=M[N[2]]Xq=H[6]fq=Z[Xq]Xq=nil Xq=H[186]z=fq[Xq]fq,Xq=nil,nil Xq,Cq,pf,dq=0,0,0,115 Ef=jq*dq dq=nil fq=c(z,Z,Xq,pf,Cq,Ef)z,Xq,pf,Cq,Ef=nil,nil,nil,nil,nil Y[cq]=fq Y,cq,fq=nil,nil,nil x=nil x=nil Tq=nil Tq=nil h=nil h=nil jq=nil jq=nil Eq=K()W=nil else jq=H[125]h=M[N[6]]cq=10149377>=11690423 h[jq]=cq h,jq,cq=nil,nil,nil cq=H[86]jq=M[N[6]]h=jq[cq]jq,cq=nil,nil W=h and 5296864 or 8017120 h=nil end else if W<14280511 then Y,Tq=11861288>12340922,H[153]x=M[N[1]]x[Tq]=Y x,Tq,Y=nil,nil,nil W=9986909 else W=nil Eq=K(x)end end else if W<14445033.5 then if 14350432.5>W then pf,gq=Xq,H[95]Kq=Z[gq]gq=nil gq=X(-5864)Wf=Kq[gq]Kq,gq=nil,nil gq=1 Kq=c(Wf,Z,gq,pf)Wf,gq=nil,nil Wf,gq,Nq=fq,pf,fq pq=Kq U=fq[Kq]Mq=fq[pf]Nq[pq]=Mq Nq,pq,Mq=nil,nil,nil Wf[gq]=U Wf,gq,U=nil,nil,nil pf=nil pf=nil Kq=nil Kq=nil W=8940075 elseif W<14407806.5 then Wf=H[34]dq=Z[Wf]Wf=nil Wf=H[98]Ef=dq[Wf]dq,Wf=nil,nil Wf=X(-6018)dq=c(Ef,Z,Y,Wf)Ef,Wf=nil,nil pf=dq dq=nil W=13043847 else pq=H[34]Nq=Z[pq]pq=nil pq=H[98]gq=Nq[pq]Nq,pq=nil,nil pq=X(-5919)Nq=c(gq,Z,Y,pq)gq,pq=nil,nil Wf=Nq Nq=nil W=15716642 end else if W<14462734.5 then W=dq and 9115903 or 15320939 dq=nil else W=1394370 end end end end end end else if 15724957>W then if 15274762.5>W then if W>15112203.5 then if W<15234749.5 then if W<15185435 then if W<15142797.5 then Wf,Cq=H[34],W dq=Z[Wf]Wf=nil Wf=H[98]Ef=dq[Wf]dq,Wf=nil,nil Wf=X(-5959)dq=c(Ef,Z,Y,Wf)Ef,Wf=nil,nil pf,W=dq,dq and 4201076 or 145921 dq=nil elseif W<15166965.5 then W=Tq and 10571597 or 8849138 Tq=nil else Kq=H[21]Wf=Z[Kq]Kq=nil Kq=H[92]dq=Wf[Kq]Wf,Kq=nil,nil Wf=c(dq,Z,cq,Ef)dq,Wf=nil,nil W=11537010 end else if W<15210327 then Tq=H[178]x=Z[Tq]Tq=nil jq,Y=X(-5925),X(-6011)jq=x[jq]h=11426162<=16572193 Tq=K(c(jq,Z,x,Y,h))jq,x,Y,h=nil,nil,nil,nil Eq=K(Q(Tq))Tq=nil W=nil else h=11559645>13358695 Eq=K(h)h=nil W=nil end end else if 15235720>W then jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[36]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 12276193 or 10949890 h=nil elseif 15237073.5>W then jq,x=H[118],s[1]h=x[jq]jq=nil fq=H[117]z=Z[fq]fq=nil fq=H[118]cq=z[fq]z,fq=nil,nil z=H[27]jq=cq[z]cq,z=nil,nil Y=h==jq jq,h=nil,nil Tq,W=Y,Y and 2310151 or 11535710 Y=nil elseif 15247475>W then dq=934433~=15244082 pf=M[Xq]Ef,Cq=H[164],H[155]Cq=pf[Cq]Cq=c(Cq,Z,pf,Ef,dq)pf,Ef,dq=nil,nil,nil fq=Cq Cq=nil W=4975938 else Y=H[183]Tq=Z[Y]Y=nil Y=H[85]x=Tq[Y]Tq,Y=nil,nil Y=1 Tq=c(x,Z,Y)x,Tq,Y=nil,nil,nil h=H[75]Y=M[N[1]]Tq=Y[h]Y,h=nil,nil W,x=Tq and 1090690 or 3246059,Tq Tq=nil end end else if W>14952094 then if W<15079193 then if W<15008947 then Lq=H[28]eq=Z[Lq]Lq=nil Lq=H[186]Rq=eq[Lq]eq,Lq=nil,nil Lq=H[5]eq=c(Rq,Z,Lq)Rq,Lq=nil,nil Rq=a()M[Rq]=eq eq=nil Lq,Jq=H[185],H[6]eq=M[Rq]zq=Z[Jq]Jq=nil Jq=H[186]Bq=zq[Jq]zq,Jq=nil,nil g,Pq,Jq,Oq=25,65,0,0 zq=c(Bq,Z,Jq,Pq,Oq,g)Bq,Jq,Pq,Oq,g=nil,nil,nil,nil,nil eq[Lq]=zq eq,Lq,zq=nil,nil,nil Lq,Jq=H[90],H[6]eq=M[Rq]zq=Z[Jq]Jq=nil Jq=H[186]Bq=zq[Jq]zq,Jq=nil,nil g,Pq,Oq,Jq=7,-150,0,1 zq=c(Bq,Z,Jq,Pq,Oq,g)Bq,Jq,Pq,Oq,g=nil,nil,nil,nil,nil eq[Lq]=zq eq,Lq,zq=nil,nil,nil eq=M[Rq]Jq,Lq=H[97],H[29]zq=Z[Jq]Jq=nil Jq=H[158]Bq=zq[Jq]zq,Jq=nil,nil Pq,Jq,Oq=20,35,50 zq=c(Bq,Z,Jq,Pq,Oq)Bq,Jq,Pq,Oq=nil,nil,nil,nil eq[Lq]=zq eq,Lq,zq=nil,nil,nil Lq=H[181]eq=M[Rq]Bq=0 eq[Lq]=Bq eq,Lq,Bq=nil,nil,nil eq=M[Rq]Lq,Bq=H[176],H[140]eq[Lq]=Bq eq,Lq,Bq=nil,nil,nil eq=M[Rq]Jq=H[97]zq=Z[Jq]Lq=H[161]Jq=nil Jq=H[158]Bq=zq[Jq]zq,Jq=nil,nil Jq,Pq,Oq=200,150,255 zq=c(Bq,Z,Jq,Pq,Oq)Bq,Jq,Pq,Oq=nil,nil,nil,nil eq[Lq]=zq eq,Lq,zq=nil,nil,nil eq=M[Rq]Lq,Pq=H[120],H[117]Jq=Z[Pq]Pq=nil Pq=H[120]zq=Jq[Pq]Jq,Pq=nil,nil Jq=H[168]Bq=zq[Jq]zq,Jq=nil,nil eq[Lq]=Bq eq,Lq,Bq=nil,nil,nil eq=M[Rq]Lq,Bq=H[115],10 eq[Lq]=Bq eq,Lq,Bq=nil,nil,nil eq=M[Rq]Lq=H[75]Bq=M[xq]eq[Lq]=Bq eq,Lq,Bq=nil,nil,nil Bq=H[28]Lq=Z[Bq]Bq=nil Bq=H[186]eq=Lq[Bq]Lq,Bq=nil,nil Bq=H[146]Lq=c(eq,Z,Bq)eq,Bq=nil,nil Pq=H[8]eq=Lq Jq=Z[Pq]Bq=H[40]Pq=nil Pq=H[186]zq=Jq[Pq]Jq,Pq=nil,nil Oq,Pq=6,0 Jq=c(zq,Z,Pq,Oq)zq,Pq,Oq=nil,nil,nil eq[Bq]=Jq eq,Bq,Jq=nil,nil,nil Bq,eq=H[75],Lq zq=M[Rq]eq[Bq]=zq eq,Bq,zq=nil,nil,nil zq=H[28]Bq=Z[zq]zq=nil zq=H[186]eq=Bq[zq]Bq,zq=nil,nil zq=H[5]Bq=c(eq,Z,zq)eq,zq=nil,nil Oq=H[6]zq=H[185]Pq=Z[Oq]eq=Bq Oq=nil Oq=H[186]Jq=Pq[Oq]Pq,Oq=nil,nil g,Oq,Vq,tq=70,0,25,0 Pq=c(Jq,Z,Oq,g,tq,Vq)Jq,Oq,g,tq,Vq=nil,nil,nil,nil,nil eq[zq]=Pq eq,zq,Pq=nil,nil,nil eq,zq,Oq=Bq,H[90],H[6]Pq=Z[Oq]Oq=nil Oq=H[186]Jq=Pq[Oq]Pq,Oq=nil,nil g,Vq,tq,Oq=-75,7,0,1 Pq=c(Jq,Z,Oq,g,tq,Vq)Jq,Oq,g,tq,Vq=nil,nil,nil,nil,nil eq[zq]=Pq eq,zq,Pq=nil,nil,nil zq,Oq,eq=H[29],H[97],Bq Pq=Z[Oq]Oq=nil Oq=H[158]Jq=Pq[Oq]Pq,Oq=nil,nil tq,Oq,g=50,35,20 Pq=c(Jq,Z,Oq,g,tq)Jq,Oq,g,tq=nil,nil,nil,nil eq[zq]=Pq eq,zq,Pq=nil,nil,nil Jq,eq,zq=0,Bq,H[181]eq[zq]=Jq eq,zq,Jq=nil,nil,nil eq,zq,Jq=Bq,H[176],X(-6021)eq[zq]=Jq eq,zq,Jq=nil,nil,nil zq,eq,Oq=H[161],Bq,H[97]Pq=Z[Oq]Oq=nil Oq=H[158]Jq=Pq[Oq]Pq,Oq=nil,nil Oq,tq,g=200,255,150 Pq=c(Jq,Z,Oq,g,tq)Jq,Oq,g,tq=nil,nil,nil,nil eq[zq]=Pq eq,zq,Pq=nil,nil,nil eq,g=Bq,H[117]Oq=Z[g]zq=H[120]g=nil g=H[120]Pq=Oq[g]Oq,g=nil,nil Oq=X(-5991)Jq=Pq[Oq]Pq,Oq=nil,nil eq[zq]=Jq eq,zq,Jq=nil,nil,nil zq,Jq,eq=H[115],11,Bq eq[zq]=Jq eq,zq,Jq=nil,nil,nil Jq=M[xq]zq,eq=H[75],Bq eq[zq]=Jq eq,zq,Jq=nil,nil,nil Jq=H[28]zq=Z[Jq]Jq=nil Jq=H[186]eq=zq[Jq]zq,Jq=nil,nil Jq=H[146]zq=c(eq,Z,Jq)eq,Jq=nil,nil g=H[8]Oq=Z[g]Jq=H[40]eq=zq g=nil g=H[186]Pq=Oq[g]Oq,g=nil,nil tq,g=6,0 Oq=c(Pq,Z,g,tq)Pq,g,tq=nil,nil,nil eq[Jq]=Oq eq,Jq,Oq=nil,nil,nil Jq,eq,Pq=H[75],zq,Bq eq[Jq]=Pq eq,Jq,Pq=nil,nil,nil Pq=H[28]Jq=Z[Pq]Pq=nil Pq=H[186]eq=Jq[Pq]Jq,Pq=nil,nil Pq=X(-5966)Jq=c(eq,Z,Pq)eq,Pq=nil,nil eq=a()M[eq]=Jq Jq=nil Jq=M[eq]tq=H[6]g=Z[tq]Pq=H[185]tq=nil tq=H[186]Oq=g[tq]g,tq=nil,nil tq,Vq,oq,A=1,-16,1,-60 g=c(Oq,Z,tq,Vq,oq,A)Oq,tq,Vq,oq,A=nil,nil,nil,nil,nil Jq[Pq]=g Jq,Pq,g=nil,nil,nil Jq=M[eq]tq,Pq=H[6],H[90]g=Z[tq]tq=nil tq=H[186]Oq=g[tq]g,tq=nil,nil oq,tq,A,Vq=0,0,50,8 g=c(Oq,Z,tq,Vq,oq,A)Oq,tq,Vq,oq,A=nil,nil,nil,nil,nil Jq[Pq]=g Jq,Pq,g=nil,nil,nil Jq=M[eq]Oq,Pq=1,H[87]Jq[Pq]=Oq Jq,Pq,Oq=nil,nil,nil Jq=M[eq]Pq,Oq=X(-5869),4 Jq[Pq]=Oq Jq,Pq,Oq=nil,nil,nil Jq=M[eq]Pq,tq=X(-5904),H[97]g=Z[tq]tq=nil tq=H[158]Oq=g[tq]g,tq=nil,nil oq,Vq,tq=255,50,150 g=c(Oq,Z,tq,Vq,oq)Oq,tq,Vq,oq=nil,nil,nil,nil Jq[Pq]=g Jq,Pq,g=nil,nil,nil Pq=H[75]Jq=M[eq]Oq=M[xq]Jq[Pq]=Oq Jq,Pq,Oq=nil,nil,nil Oq=H[28]Pq=Z[Oq]Oq=nil Oq=H[186]Jq=Pq[Oq]Pq,Oq=nil,nil Oq=X(-5993)Pq=c(Jq,Z,Oq)Jq,Oq=nil,nil g=M[eq]Oq,Jq=H[75],Pq Jq[Oq]=g Jq,Oq,g=nil,nil,nil Vq,Oq=H[6],X(-5983)tq=Z[Vq]Jq=Pq Vq=nil Vq=H[186]g=tq[Vq]tq,Vq=nil,nil Hq,Vq,A,oq=10,0,0,10 tq=c(g,Z,Vq,oq,A,Hq)g,Vq,oq,A,Hq=nil,nil,nil,nil,nil Jq[Oq]=tq Jq,Oq,tq=nil,nil,nil Vq,Oq=H[6],X(-5936)tq=Z[Vq]Jq=Pq Vq=nil Vq=H[186]g=tq[Vq]tq,Vq=nil,nil Vq,Hq,oq,A=0,105,105,0 tq=c(g,Z,Vq,oq,A,Hq)g,Vq,oq,A,Hq=nil,nil,nil,nil,nil Jq[Oq]=tq Jq,Oq,tq=nil,nil,nil Oq,oq,Jq=H[1],H[117],Pq Vq=Z[oq]oq=nil oq=H[1]tq=Vq[oq]Vq,oq=nil,nil Vq=H[33]g=tq[Vq]tq,Vq=nil,nil Jq[Oq]=g Jq,Oq,g=nil,nil,nil g=H[28]Oq=Z[g]g=nil g=H[186]Jq=Oq[g]Oq,g=nil,nil g=H[5]Oq=c(Jq,Z,g)Jq,g=nil,nil oq,g=H[6],H[185]Vq=Z[oq]Jq=Oq oq=nil oq=H[186]tq=Vq[oq]Vq,oq=nil,nil A,oq,Hq,k=20,0,0,20 Vq=c(tq,Z,oq,A,Hq,k)tq,oq,A,Hq,k=nil,nil,nil,nil,nil Jq[g]=Vq Jq,g,Vq=nil,nil,nil Jq,oq=Oq,H[6]Vq=Z[oq]g=H[90]oq=nil oq=H[186]tq=Vq[oq]Vq,oq=nil,nil oq,A,Hq,k=1,-15,1,-15 Vq=c(tq,Z,oq,A,Hq,k)tq,oq,A,Hq,k=nil,nil,nil,nil,nil Jq[g]=Vq Jq,g,Vq=nil,nil,nil g,tq,Jq=H[87],1,Oq Jq[g]=tq Jq,g,tq=nil,nil,nil Jq,tq,g=Oq,X(-5960),H[176]Jq[g]=tq Jq,g,tq=nil,nil,nil g,oq,Jq=H[161],H[97],Oq Vq=Z[oq]oq=nil oq=H[158]tq=Vq[oq]Vq,oq=nil,nil A,Hq,oq=110,255,180 Vq=c(tq,Z,oq,A,Hq)tq,oq,A,Hq=nil,nil,nil,nil Jq[g]=Vq Jq,g,Vq=nil,nil,nil A=H[117]oq=Z[A]g,Jq=H[120],Oq A=nil A=H[120]Vq=oq[A]oq,A=nil,nil oq=H[168]tq=Vq[oq]Vq,oq=nil,nil Jq[g]=tq Jq,g,tq=nil,nil,nil Jq,g,tq=Oq,H[115],18 Jq[g]=tq Jq,g,tq=nil,nil,nil Jq,tq,g=Oq,10,H[67]Jq[g]=tq Jq,g,tq=nil,nil,nil tq=M[xq]g,Jq=H[75],Oq Jq[g]=tq Jq,g,tq=nil,nil,nil Jq=11779773<=2724240 g=a()M[g]=Jq Jq=nil tq=a()Jq=nil M[tq]=Jq Jq=nil Vq=a()Jq=nil M[Vq]=Jq Jq=nil Jq=M[dq]Hq=H[132]A=Oq[Hq]Hq=nil k=B(13413172,{g;tq,xq;Vq},Z)hq=H[145]hq=A[hq]Hq=K(c(hq,Z,A,k))hq,A,k=nil,nil,nil oq=c(Jq,Z,Q(Hq))Jq,oq,Hq=nil,nil,nil k=H[42]Jq=M[dq]Hq=M[cq]A=Hq[k]Hq,k=nil,nil hq=H[145]k=S(15382625,{g,tq,d,Vq;xq},Z)hq=A[hq]Hq=K(c(hq,Z,A,k))hq,A,k=nil,nil,nil oq=c(Jq,Z,Q(Hq))Jq,oq,Hq=nil,nil,nil k=H[159]Jq=M[dq]Hq=M[cq]A=Hq[k]Hq,k=nil,nil hq=H[145]k=u(15236616,{g},Z)hq=A[hq]Hq=K(c(hq,Z,A,k))hq,A,k=nil,nil,nil oq=c(Jq,Z,Q(Hq))Jq,oq,Hq=nil,nil,nil oq,k=H[142],H[97]Hq=Z[k]k=nil k=H[158]A=Hq[k]Hq,k=nil,nil hq,k,Uq=0,255,0 Hq=c(A,Z,k,hq,Uq)A,k,hq,Uq=nil,nil,nil,nil A,Uq=H[163],H[97]hq=Z[Uq]Uq=nil Uq=H[158]k=hq[Uq]hq,Uq=nil,nil Iq,Uq,Zq=255,0,0 hq=c(k,Z,Uq,Iq,Zq)k,Uq,Iq,Zq=nil,nil,nil,nil Zq,k=H[97],H[110]Iq=Z[Zq]Zq=nil Zq=H[158]Uq=Iq[Zq]Iq,Zq=nil,nil Aq,rq,Zq=255,0,255 Iq=c(Uq,Z,Zq,Aq,rq)Uq,Zq,Aq,rq=nil,nil,nil,nil rq=H[97]Aq=Z[rq]Uq=H[10]rq=nil rq=H[158]Zq=Aq[rq]Aq,rq=nil,nil m,V,rq=255,255,255 Aq=c(Zq,Z,rq,V,m)Zq,rq,V,m=nil,nil,nil,nil m,Zq=H[97],H[104]V=Z[m]m=nil m=H[158]rq=V[m]V,m=nil,nil vq,m,i=0,255,128 V=c(rq,Z,m,i,vq)rq,m,i,vq=nil,nil,nil,nil rq,vq=H[123],H[97]i=Z[vq]vq=nil vq=H[158]m=i[vq]i,vq=nil,nil sq,vq,J=255,170,0 i=c(m,Z,vq,J,sq)m,vq,J,sq=nil,nil,nil,nil m,sq=H[143],H[97]J=Z[sq]sq=nil sq=H[158]vq=J[sq]J,sq=nil,nil r,Fq,sq=255,255,0 J=c(vq,Z,sq,Fq,r)vq,sq,Fq,r=nil,nil,nil,nil Jq={[oq]=Hq,[A]=hq,[k]=Iq,[Uq]=Aq,[Zq]=V;[rq]=i,[m]=J}Hq,oq,hq,A,Iq,k,Aq,Uq,V,Zq,i,rq,J,m=nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil oq=a()M[oq]=Jq Jq=nil Aq,Iq,hq,r,sq,Zq,iq,Dq,L,P,Xf,A,t,w,mq,Nf,m,qq,rq,Hq,Fq,yq,f,I,O,J,Hf,j,V,i,k,n,Yq,Uq,vq,e=X(-5935),X(-5907),X(-6024),H[174],H[147],H[82],X(-5945),H[113],X(-6032),X(-6081),H[17],H[57],H[74],H[35],X(-6033),H[53],H[124],H[165],H[44],X(-5763),X(-6028),H[23],H[133],H[133],X(-6026),H[106],H[17],H[79],X(-5803),H[106],H[12],X(-6072),H[31],H[36],H[89],H[47]Jq={[A]=Hq,[k]=hq,[Uq]=Iq;[Zq]=Aq,[rq]=V;[m]=i,[vq]=J;[sq]=Fq;[r]=Xf;[Yq]=Hf,[Nf]=n,[Dq]=O;[yq]=mq;[j]=I;[e]=f,[w]=P,[t]=iq,[qq]=L}Hq,A,hq,k,Iq,Uq,Aq,Zq,V,rq,i,m,J,vq,Fq,sq,Xf,r,Hf,Yq,n,Nf,O,Dq,mq,yq,I,j,f,e,P,w,iq,t,L,qq=nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil A=a()M[A]=Jq Jq=nil Uq,Hq,Aq=H[76],H[12],H[116]Zq=Z[Aq]Aq=nil Aq=H[186]Iq=Zq[Aq]Zq,Aq=nil,nil rq,V,Aq=81.627243,-74.912277,34.077164 Zq=c(Iq,Z,Aq,rq,V)Iq,Aq,rq,V=nil,nil,nil,nil V=H[116]rq=Z[V]Iq=H[149]V=nil V=H[186]Aq=rq[V]rq,V=nil,nil m,V,i=-0.07399,-0.983126,-0.167298 rq=c(Aq,Z,V,m,i)Aq,V,m,i=nil,nil,nil,nil hq={[Uq]=Zq;[Iq]=rq}Zq,Uq,rq,Iq=nil,nil,nil,nil k={hq}hq=nil hq,V,Zq=H[82],H[116],H[76]rq=Z[V]V=nil V=H[186]Aq=rq[V]rq,V=nil,nil m,V,i=41.927277,47.994766,-50.945976 rq=c(Aq,Z,V,m,i)Aq,V,m,i=nil,nil,nil,nil i,Aq=H[116],H[149]m=Z[i]i=nil i=H[186]V=m[i]m,i=nil,nil vq,J,i=-0.128563,-0.980554,-0.148277 m=c(V,Z,i,vq,J)V,i,vq,J=nil,nil,nil,nil Iq={[Zq]=rq,[Aq]=m}rq,Zq,m,Aq=nil,nil,nil,nil Uq={Iq}Iq=nil rq,Iq,i=H[76],H[147],H[116]m=Z[i]i=nil i=H[186]V=m[i]m,i=nil,nil vq,J,i=41.927277,-76.32328,17.093927 m=c(V,Z,i,vq,J)V,i,vq,J=nil,nil,nil,nil J,V=H[116],H[149]vq=Z[J]J=nil J=H[186]i=vq[J]vq,J=nil,nil sq,Fq,J=-0.568037,-0.700101,-0.432658 vq=c(i,Z,J,sq,Fq)i,J,sq,Fq=nil,nil,nil,nil Aq={[rq]=m,[V]=vq}m,rq,vq,V=nil,nil,nil,nil Zq={Aq}Aq=nil m,Aq,J=H[76],H[44],H[116]vq=Z[J]J=nil J=H[186]i=vq[J]vq,J=nil,nil J,sq,Fq=-1.259485,54.627502,-49.667545 vq=c(i,Z,J,sq,Fq)i,J,sq,Fq=nil,nil,nil,nil i,Fq=H[149],H[116]sq=Z[Fq]Fq=nil Fq=H[186]J=sq[Fq]sq,Fq=nil,nil Fq,Xf,r=-0.989527,-0.043663,-0.137589 sq=c(J,Z,Fq,r,Xf)J,Fq,r,Xf=nil,nil,nil,nil V={[m]=vq;[i]=sq}vq,m,sq,i=nil,nil,nil,nil rq={V}V=nil V,vq,Fq=H[89],H[76],H[116]sq=Z[Fq]Fq=nil Fq=H[186]J=sq[Fq]sq,Fq=nil,nil r,Fq,Xf=52.549984,18.726906,18.495596 sq=c(J,Z,Fq,r,Xf)J,Fq,r,Xf=nil,nil,nil,nil Xf=H[116]r=Z[Xf]J=H[149]Xf=nil Xf=H[186]Fq=r[Xf]r,Xf=nil,nil Yq,Xf,Hf=-0.128517,.991648,.010838 r=c(Fq,Z,Xf,Yq,Hf)Fq,Xf,Yq,Hf=nil,nil,nil,nil i={[vq]=sq;[J]=r}sq,vq,r,J=nil,nil,nil,nil m={i}i=nil i,Xf=H[36],H[116]r=Z[Xf]sq=H[76]Xf=nil Xf=H[186]Fq=r[Xf]r,Xf=nil,nil Hf,Yq,Xf=-10.268335,41.927277,23.984821 r=c(Fq,Z,Xf,Yq,Hf)Fq,Xf,Yq,Hf=nil,nil,nil,nil Fq,Hf=H[149],H[116]Yq=Z[Hf]Hf=nil Hf=H[186]Xf=Yq[Hf]Yq,Hf=nil,nil Hf,n,Nf=-0.994855,-0.001505,-0.101303 Yq=c(Xf,Z,Hf,Nf,n)Xf,Hf,Nf,n=nil,nil,nil,nil J={[sq]=r,[Fq]=Yq}r,sq,Yq,Fq=nil,nil,nil,nil vq={J}J=nil r,Hf,J=H[76],H[116],H[57]Yq=Z[Hf]Hf=nil Hf=H[186]Xf=Yq[Hf]Yq,Hf=nil,nil Nf,Hf,n=54.63229,24.264011,-75.541046 Yq=c(Xf,Z,Hf,Nf,n)Xf,Hf,Nf,n=nil,nil,nil,nil n=H[116]Nf=Z[n]Xf=H[149]n=nil n=H[186]Hf=Nf[n]Nf,n=nil,nil Dq,O,n=-0.245177,-0.967922,.054916 Nf=c(Hf,Z,n,Dq,O)Hf,n,Dq,O=nil,nil,nil,nil Fq={[r]=Yq;[Xf]=Nf}Yq,r,Nf,Xf=nil,nil,nil,nil sq={Fq}Fq=nil Yq,Fq,n=H[76],H[165],H[116]Nf=Z[n]n=nil n=H[186]Hf=Nf[n]Nf,n=nil,nil n,O,Dq=19.045883,18.302172,52.549984 Nf=c(Hf,Z,n,Dq,O)Hf,n,Dq,O=nil,nil,nil,nil Hf,O=H[149],H[116]Dq=Z[O]O=nil O=H[186]n=Dq[O]Dq,O=nil,nil O,mq,yq=-0.96584,-0.020653,-0.258316 Dq=c(n,Z,O,yq,mq)n,O,yq,mq=nil,nil,nil,nil Xf={[Yq]=Nf;[Hf]=Dq}Nf,Yq,Dq,Hf=nil,nil,nil,nil r={Xf}Xf=nil Nf,Xf,O=H[76],H[74],H[116]Dq=Z[O]O=nil O=H[186]n=Dq[O]Dq,O=nil,nil yq,O,mq=52.549984,19.045883,18.302172 Dq=c(n,Z,O,yq,mq)n,O,yq,mq=nil,nil,nil,nil n,mq=H[149],H[116]yq=Z[mq]mq=nil mq=H[186]O=yq[mq]yq,mq=nil,nil mq,j,I=-0.96584,-0.258316,-0.020653 yq=c(O,Z,mq,j,I)O,mq,j,I=nil,nil,nil,nil Hf={[Nf]=Dq,[n]=yq}Dq,Nf,yq,n=nil,nil,nil,nil Yq={Hf}Hf=nil Dq,Hf,mq=H[76],H[53],H[116]yq=Z[mq]mq=nil mq=H[186]O=yq[mq]yq,mq=nil,nil I,j,mq=-49.699253,41.927277,27.536821 yq=c(O,Z,mq,j,I)O,mq,j,I=nil,nil,nil,nil O,I=H[149],H[116]j=Z[I]I=nil I=H[186]mq=j[I]j,I=nil,nil e,I,f=-0.249588,.010628,.968294 j=c(mq,Z,I,e,f)mq,I,e,f=nil,nil,nil,nil n={[Dq]=yq;[O]=j}yq,Dq,j,O=nil,nil,nil,nil O,j=H[76],H[116]mq=Z[j]j=nil j=H[186]yq=mq[j]mq,j=nil,nil j,e,I=21.315493,-78.871101,54.627502 mq=c(yq,Z,j,I,e)yq,j,I,e=nil,nil,nil,nil yq,e=H[149],H[116]I=Z[e]e=nil e=H[186]j=I[e]I,e=nil,nil e,w,f=.009167,-0.990447,-0.137588 I=c(j,Z,e,f,w)j,e,f,w=nil,nil,nil,nil Dq={[O]=mq;[yq]=I}mq,O,I,yq=nil,nil,nil,nil I=H[116]j=Z[I]yq=H[76]I=nil I=H[186]mq=j[I]j,I=nil,nil I,f,e=21.315493,-78.871101,54.627502 j=c(mq,Z,I,e,f)mq,I,e,f=nil,nil,nil,nil f=H[116]e=Z[f]mq=H[149]f=nil f=H[186]I=e[f]e,f=nil,nil w,f,P=.221117,.026386,-0.97489 e=c(I,Z,f,w,P)I,f,w,P=nil,nil,nil,nil O={[yq]=j;[mq]=e}j,yq,e,mq=nil,nil,nil,nil Nf={n,Dq;O}n,Dq,O=nil,nil,nil n,I,yq=H[174],H[116],H[76]j=Z[I]I=nil I=H[186]mq=j[I]j,I=nil,nil e,f,I=81.627487,-71.763634,14.16681 j=c(mq,Z,I,e,f)mq,I,e,f=nil,nil,nil,nil f=H[116]e=Z[f]mq=H[149]f=nil f=H[186]I=e[f]e,f=nil,nil f,P,w=-0.010893,.855232,-0.518132 e=c(I,Z,f,w,P)I,f,w,P=nil,nil,nil,nil O={[yq]=j,[mq]=e}j,yq,e,mq=nil,nil,nil,nil Dq={O}O=nil O,j,f=H[113],H[76],H[116]e=Z[f]f=nil f=H[186]I=e[f]e,f=nil,nil f,P,w=-5.850616,-60.373707,81.627243 e=c(I,Z,f,w,P)I,f,w,P=nil,nil,nil,nil I,P=H[149],H[116]w=Z[P]P=nil P=H[186]f=w[P]w,P=nil,nil t,P,iq=-0.051132,.00436,-0.998682 w=c(f,Z,P,t,iq)f,P,t,iq=nil,nil,nil,nil mq={[j]=e,[I]=w}e,j,w,I=nil,nil,nil,nil w=H[116]f=Z[w]I=H[76]w=nil w=H[186]e=f[w]f,w=nil,nil w,P,t=16.252321,54.627502,-78.942581 f=c(e,Z,w,P,t)e,w,P,t=nil,nil,nil,nil t,e=H[116],H[149]P=Z[t]t=nil t=H[186]w=P[t]P,t=nil,nil t,qq,iq=.131719,-0.971137,.198854 P=c(w,Z,t,iq,qq)w,t,iq,qq=nil,nil,nil,nil j={[I]=f,[e]=P}f,I,P,e=nil,nil,nil,nil yq={mq,j}mq,j=nil,nil mq,e,P=H[23],H[76],H[116]w=Z[P]P=nil P=H[186]f=w[P]w,P=nil,nil iq,t,P=-79.881477,54.627502,31.000446 w=c(f,Z,P,t,iq)f,P,t,iq=nil,nil,nil,nil iq=H[116]t=Z[iq]f=H[149]iq=nil iq=H[186]P=t[iq]t,iq=nil,nil qq,L,iq=.212264,-0.975903,.050571 t=c(P,Z,iq,qq,L)P,iq,qq,L=nil,nil,nil,nil I={[e]=w;[f]=t}w,e,t,f=nil,nil,nil,nil j={I}I=nil Jq={[Hq]=k,[hq]=Uq;[Iq]=Zq;[Aq]=rq,[V]=m,[i]=vq,[J]=sq;[Fq]=r;[Xf]=Yq,[Hf]=Nf,[n]=Dq,[O]=yq,[mq]=j}k,Hq,Uq,hq,Zq,Iq,rq,Aq,m,V,vq,i,sq,J,r,Fq,Yq,Xf,Nf,Hf,Dq,n,yq,O,j,mq=nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil Hq=a()M[Hq]=Jq Jq=nil k=a()Jq=11183410<=3485572 M[k]=Jq Jq=nil hq=a()Jq=2584085>7059588 M[hq]=Jq Jq=nil Uq=u(16002784,{},Z)Jq=a()M[Jq]=Uq Uq=nil Uq=a()Iq=u(1465781,{Jq},Z)M[Uq]=Iq Iq=nil Zq=u(6585931,{Jq,oq},Z)Iq=a()M[Iq]=Zq Zq=nil Zq=a()Aq=v(12590297,{Jq,A},Z)M[Zq]=Aq Aq=nil Aq=a()rq=u(4982527,{},Z)M[Aq]=rq rq=nil rq=a()V=B(12999049,{Kq},Z)M[rq]=V V=nil m=v(9543740,{gq},Z)V=a()M[V]=m m=nil m=a()i=S(14901236,{k,Iq;Zq,d,Kq},Z)M[m]=i i=nil i=a()vq=l(1589793,{hq;Ef;Y;cq;pq;fq,Hq},Z)M[i]=vq vq=nil vq=a()J=F(4877875,{rq,eq;Y,Aq;m;Uq;Zq,Iq;hq,i;wq,xq;vq},Z)M[vq]=J J=nil Fq=H[109]sq=M[Rq]J=sq[Fq]sq,Fq=nil,nil sq=H[145]sq=J[sq]Fq=F(9053447,{k,Rq,vq;rq},Z)sq=c(sq,Z,J,Fq)sq,J,Fq=nil,nil,nil sq=H[109]J=Bq[sq]sq=nil sq=H[145]Fq=M[vq]sq=J[sq]sq=c(sq,Z,J,Fq)sq,J,Fq=nil,nil,nil J=2175178>8868532 sq=a()M[sq]=J J=nil Nf,Fq=X(-5789),H[39]J=M[o]r=M[dq]Hf=M[Xq]Yq=Hf[Nf]Hf,Nf=nil,nil n=H[145]n=Yq[n]Nf=F(11534621,{pf},Z)Hf=K(c(n,Z,Yq,Nf))n,Yq,Nf=nil,nil,nil Xf=c(r,Z,Q(Hf))r,Hf=nil,nil J[Fq]=Xf J,Fq,Xf=nil,nil,nil J=a()Fq=S(885421,{h,jq,wq,xq,vq},Z)M[J]=Fq Fq=nil Nf=X(-6030)Fq=M[o]Xf=M[dq]r=H[50]Hf=z[Nf]Nf=nil n=S(683282,{sq,J},Z)Dq=H[145]Dq=Hf[Dq]Nf=K(c(Dq,Z,Hf,n))Dq,Hf,n=nil,nil,nil Yq=c(Xf,Z,Q(Nf))Xf,Nf=nil,nil Fq[r]=Yq Fq,r,Yq=nil,nil,nil Fq=a()r=l(2347459,{Gq,Sq;gq;Tq;Y;o;V,xq,Wq,vq;k,Rq,rq,Xq;Ef},Z)M[Fq]=r r=nil Xf=l(6424795,{Gq;k,o;Wf,rq;V},Z)r=a()M[r]=Xf Xf=nil Yq=H[107]Xf=Z[Yq]Yq=nil W=Xf and 9989816 or 7114274 Xf=nil elseif 15062921>W then Tq,Y=H[128],9984166<=4457988 x=M[N[1]]x[Tq]=Y x,Tq,Y=nil,nil,nil Eq=K()W=nil else jq=H[126]h=x==jq jq=nil W=h and 13975782 or 6622325 h=nil end else if W<15086221.5 then z=X(-5901)cq=Tq==z z=nil W=cq and 10090776 or 13636624 cq=nil else Tq=M[N[3]]Y=H[86]x=Tq[Y]Tq,Y=nil,nil W=x and 1892345 or 1529399 x=nil end end else if W>14885918.5 then if 14919788.5>W then x,Tq=s[1],s[2]h=M[N[1]]Y=not h h=nil W=Y and 13724488 or 3478976 Y=nil else Tq=M[N[1]]x,W=Tq,Tq and 751019 or 2151892 Tq=nil end else if 14839685.5>W then W=z z=nil W=cq and 4723589 or 9005586 cq=nil elseif 14866770.5>W then x=M[N[1]]Y=M[N[2]]h=M[N[3]]cq=H[178]jq=Z[cq]cq=nil Tq=X(-5938)Tq=x[Tq]Tq=c(Tq,Z,x,Y,h,jq)Tq,x,Y,h,jq=nil,nil,nil,nil,nil Eq=K()W=nil else jq=H[95]h=Z[jq]jq=nil jq=X(-6089)Y=h[jq]h,jq=nil,nil z=H[63]cq=Tq[z]z=nil z=M[N[3]]jq=cq/z z,cq=nil,nil fq=H[3]z=Tq[fq]fq=nil fq=M[N[4]]cq=z/fq fq,z=nil,nil h=c(Y,Z,jq,cq)Y,jq,cq=nil,nil,nil cq=H[95]jq=Z[cq]cq=nil cq=X(-5876)Y=jq[cq]jq,cq=nil,nil z=M[N[5]]cq=h*z z=nil z,fq=.28,1.35 jq=K(c(Y,Z,cq,z,fq))Y,cq,z,fq=nil,nil,nil,nil Eq=K(Q(jq))jq=nil W=nil end end end end else if 15407440.5>W then if W<15336623 then if W>15317995.5 then if W<15322110.5 then Kq=H[72]Wf=Z[Kq]Kq=nil pq=H[30]Nq=Z[pq]pq=nil pq=H[80]gq=Nq[pq]Nq,pq=nil,nil Kq=c(Wf,Z,gq)Wf,gq=nil,nil Wf=H[129]dq=Kq==Wf Wf,Kq=nil,nil W=dq and 13964641 or 395340 dq=nil else cq=H[3]jq=Tq[cq]cq=nil cq=0 h=jq<=cq cq,jq=nil,nil Y=h h=nil W=15315052 end else if 15294632.5>W then Wf=H[99]Wf=Ef[Wf]Kq=H[54]Wf=c(Wf,Z,Ef,Kq)Kq=nil dq=Wf Wf=nil W=11924704 elseif W<15306105.5 then Ef,Xq=H[34],W Cq=Z[Ef]Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=H[166]Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil fq,W=Cq,Cq and 7644569 or 2836563 Cq=nil else W=Y and 16476283 or 14870601 Y=nil end end else if W<15365049 then if 15353316.5>W then fq=H[119]cq=Z[fq]fq=nil Xq=F(9070979,{z},Z)fq=c(cq,Z,Xq)cq,fq,Xq=nil,nil,nil W=6233329 elseif W<15360299 then h=nil h=nil fq=nil fq=nil W=3278876 else W=h h=nil Tq=Y Y=nil W=8134922 end else if W<15374397 then cq=H[2]cq=jq[cq]cq=c(cq,Z,jq)cq=nil W=16279034 else Y=M[N[1]]W,x,Tq=Y and 4024765 or 2461810,s[1],Y Y=nil end end end else if 15574081.5>W then if W<15515542.5 then if 15446989.5>W then h=6643682>=15283484 M[N[11]]=h h=nil fq,jq=H[97],H[29]h=M[N[12]]z=Z[fq]fq=nil fq=H[158]cq=z[fq]z,fq=nil,nil pf,fq,Xq=50,35,20 z=c(cq,Z,fq,Xq,pf)cq,fq,Xq,pf=nil,nil,nil,nil h[jq]=z h,jq,z=nil,nil,nil h=M[N[12]]jq,fq=H[161],H[97]z=Z[fq]fq=nil fq=H[158]cq=z[fq]z,fq=nil,nil pf,fq,Xq=255,200,150 z=c(cq,Z,fq,Xq,pf)cq,fq,Xq,pf=nil,nil,nil,nil h[jq]=z h,jq,z=nil,nil,nil cq,jq=H[140],H[176]h=M[N[12]]h[jq]=cq h,jq,cq=nil,nil,nil h=M[N[13]]jq=c(h,Z)h,jq=nil,nil W=2162101 elseif 15476110.5>W then cq=H[108]jq=M[N[6]]h=jq[cq]jq,cq=nil,nil W=h and 4522742 or 4303220 h=nil else Tq=4 Eq=K(Tq)Tq=nil W=nil end else if W<15554188 then Y,jq,h,x=nil,nil,nil,nil W=nil Eq=K()else cq=jq Y=cq cq=nil cq=M[N[3]]fq,z=X(-5946),H[99]z=cq[z]z=c(z,Z,cq,fq)cq,fq=nil,nil W=z and 7379174 or 1179074 end end else if 15599868>W then Xq=H[34]fq=Z[Xq]cq=W Xq=nil Xq=H[43]z=fq[Xq]fq,Xq=nil,nil pf=H[66]Xq=h[pf]pf=nil pf=H[188]fq=c(z,Z,Xq,pf)z,Xq,pf=nil,nil,nil z=H[84]jq=fq or z cq,fq,z=nil,nil,nil Tq=jq jq=nil W=7253586 elseif W<15647046 then Tq=2866638>1020091 M[N[1]]=Tq Tq=nil Y=H[90]Tq=x[Y]Y=nil M[N[2]]=Tq Tq=nil h=H[179]Y=Z[h]h=nil h=H[186]Tq=Y[h]Y,h=nil,nil fq=H[185]z=M[N[3]]cq=z[fq]z,fq=nil,nil z=H[63]jq=cq[z]cq,z=nil,nil cq=H[83]h=jq[cq]jq,cq=nil,nil Xq=H[185]fq=M[N[3]]z=fq[Xq]fq,Xq=nil,nil fq=H[3]cq=z[fq]z,fq=nil,nil z=H[83]jq=cq[z]cq,z=nil,nil Y=c(Tq,Z,h,jq)Tq,h,jq=nil,nil,nil M[N[4]]=Y Y=nil W=4489984 elseif 15695686>W then W=nil Eq=K()else W=Kq Kq=nil Ef=Wf Wf=nil W=5500552 end end end end else if 16197992.5>W then if W>15915624 then if W>16022923 then if W<16075799 then cq=H[57]h=cq cq=nil cq=X(-5853)jq=cq cq=nil W=8790501 elseif 16123034>W then pf,z=H[34],W Xq=Z[pf]pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil pf=X(-5868)Xq=c(fq,Z,Y,pf)fq,pf=nil,nil W,cq=Xq and 149655 or 8951492,Xq Xq=nil elseif 16163257.5>W then jq=H[97]h=Z[jq]jq=nil jq=H[158]Tq=h[jq]h,jq=nil,nil z,cq,jq=30,70,120 h=K(c(Tq,Z,jq,cq,z))Tq,jq,cq,z=nil,nil,nil,nil Eq=K(Q(h))h=nil W=nil else z=X(-5875)cq=Tq==z z=nil W=cq and 7716192 or 15084591 cq=nil end else if W<15963658 then if W<15936961.5 then z=H[90]cq=M[N[5]]jq=cq[z]cq,z=nil,nil fq=H[162]z=Tq[fq]fq=nil fq=1.5 cq=z*fq fq,z=nil,nil h=jq+cq cq,jq=nil,nil cq=H[121]jq=M[N[2]]Xq=H[121]fq=Z[Xq]Xq=nil Xq=H[175]z=fq[Xq]fq,Xq=nil,nil fq=c(z,Z,h,x)z=nil jq[cq]=fq jq,cq,fq=nil,nil,nil h=nil h=nil W=1270147 elseif 15955581>W then Tq=99 Eq=K(Tq)Tq=nil W=nil else W=h and 13626953 or 2188771 end else if W<15987042 then Cq,dq,Ef,Xq=nil,nil,nil,nil Cq,Xq=H[56],{}pf=Z[Cq]Cq=nil Wf={c(pf,Z,cq)}Ef,Cq,dq=Wf[2],Wf[1],Wf[3]Wf,pf=nil,nil W=13498014 else h,x=H[34],s[1]Y=Z[h]h=nil h=X(-6071)Tq=Y[h]Y,h=nil,nil cq=H[34]jq=Z[cq]cq=nil cq=H[22]h=jq[cq]jq,cq=nil,nil jq=c(h,Z,x)h=nil cq,h=H[84],X(-5838)Y=K(c(Tq,Z,jq,h,cq))Tq,jq,h,cq=nil,nil,nil,nil Eq=K(Q(Y))Y=nil W=nil end end end else if W<15860675.5 then if W>15813297 then if W<15848792 then Mq=H[107]U=Z[Mq]Mq=nil Mq=c(U,Z)U=nil U=H[138]Nq=Mq[U]Mq,U=nil,nil M[pq]=Nq Nq=nil W=10673956 else W=Tq and 12077793 or 3063278 Tq=nil end else if 15758964.5>W then Cq=M[jq]Ef=c(Cq,Z,pf)Cq,Ef=nil,nil W=11732818 elseif 15786348.5>W then Y=nil Y=nil z=nil z=nil W=5463201 else W=fq fq=nil cq=z z=nil W=8780880 end end else if 15898253.5>W then if 15877863.5>W then Cq,Ef=Xq(pf,Cq)W=Cq and 8145342 or 14493341 elseif 15894330.5>W then W=z z=nil W=cq and 16043062 or 11096083 cq=nil else z=M[N[1]]Xq,fq=nil,x z[fq]=Xq z,fq,Xq=nil,nil,nil W=8868821 end else if 15906861.5>W then cq=H[23]h=cq cq=nil cq=X(-5883)jq=cq cq=nil W=5930888 else fq=H[75]z=x[fq]fq=nil cq=z z=nil W=13590310 end end end end else if W>16446717 then if 16601274>W then if 16531485.5>W then if 16474242>W then Cq=pf h=Cq Cq=nil pf,jq,W=nil,nil,8003930 elseif W<16499948.5 then Y=1 Eq=K(Y)Y=nil W=nil else jq,cq=H[18],Tq h=M[N[8]]h[jq]=cq h,jq,cq=nil,nil,nil h=M[N[9]]W=h and 8989474 or 10046761 h=nil end else if W<16550722 then fq=H[34]z=Z[fq]fq=nil fq=H[22]cq=z[fq]z,fq=nil,nil Xq=M[jq]pf=H[16]fq=Xq[pf]Xq,pf=nil,nil z=c(cq,Z,fq)cq,fq=nil,nil Cq=H[34]pf=Z[Cq]Cq=nil Cq=H[98]Xq=pf[Cq]pf,Cq=nil,nil Cq=X(-5963)pf=c(Xq,Z,z,Cq)Xq,Cq=nil,nil W,fq=pf and 8658953 or 6662769,pf pf=nil else cq=H[82]h=cq cq=nil cq=X(-5866)jq=cq cq=nil W=8790501 end end else if 16655231>W then W=Tq and 8676831 or 15461723 elseif 16716887>W then fq,pf=W,H[75]Xq=h[pf]pf=nil W,z=Xq and 5912490 or 15788040,Xq Xq=nil elseif 16768627.5>W then Tq=H[24]x=M[N[1]]Y=M[N[2]]x[Tq]=Y x,Tq,Y=nil,nil,nil Eq=K()W=nil else W=818335 end end else if 16300552>W then if W>16260038.5 then if 16286955.5>W then x=nil x=nil jq=nil jq=nil W=7059636 else Xq=H[21]fq=Z[Xq]Xq=nil Xq=X(-5812)z=fq[Xq]fq,Xq=nil,nil Xq=M[N[3]]fq=c(z,Z,Xq,Tq)z,fq,Xq=nil,nil,nil W=14680552 end else if W<16223255.5 then cq,W=h,h and 16670001 or 8780880 elseif W<16240276 then z=M[N[4]]Tq=x cq=z[Tq]z=nil z=a()M[z]=cq cq=nil cq=M[z]W=cq and 15349964 or 6233329 cq=nil else h=M[N[4]]jq=H[75]Y=h[jq]h,jq=nil,nil Tq=Y Y=nil W=4995669 end end else if W>16360206 then if W<16402293 then Tq,Y=H[58],100000 x=M[N[1]]x[Tq]=Y x,Tq,Y=nil,nil,nil W=13138796 else h=H[84]Eq=K(h)h=nil W=nil end else if 16315935>W then z=H[2]z=cq[z]z=c(z,Z,cq)z=nil W=9275580 elseif W<16331351 then Tq=15 Eq=K(Tq)Tq=nil W=nil else W=cq cq=nil W=jq and 15580374 or 7253586 jq=nil end end end end end end end else if 10068768.5>W then if W>8970483 then if 9568212.5>W then if 9253912>W then if W<9085191.5 then if W>9034135 then if W<9062213 then Tq=M[N[1]]x=not Tq Tq=nil M[N[1]]=x x=nil x=M[N[1]]W=x and 3402477 or 9878346 x=nil else Tq=H[45]x=M[N[1]]Tq=x[Tq]Tq=c(Tq,Z,x)Tq,x=nil,nil Eq=K()W=nil end else if 8997530>W then cq=1327745>=8188425 h=M[N[9]]jq=H[18]h[jq]=cq h,jq,cq=nil,nil,nil W=10046761 elseif W<9010204.5 then fq=H[34]z=Z[fq]fq=nil fq=H[98]cq=z[fq]z,fq=nil,nil fq=H[104]z=c(cq,Z,Y,fq)cq,fq=nil,nil W=z and 16562087 or 5750868 z=nil else jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[35]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 2190451 or 5338511 h=nil end end else if W<9183851.5 then if 9107653.5>W then x=M[N[3]]Y=M[N[1]]Tq=c(x,Z,Y)x,Tq,Y=nil,nil,nil W=1121132 elseif 9120265>W then Wf=H[119]dq=Z[Wf]Wf=nil Nq=H[107]gq=Z[Nq]Nq=nil Nq=c(gq,Z)gq=nil gq=H[80]Kq=Nq[gq]Nq,gq=nil,nil Wf=c(dq,Z,Kq)dq,Wf,Kq=nil,nil,nil W=395340 else pf=H[34]Xq=Z[pf]pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil pf=H[166]Xq=c(fq,Z,Y,pf)fq,pf=nil,nil cq=Xq Xq=nil W=10046107 end else if 9247344>W then jq,h=H[127],H[122]h=x[h]h=c(h,Z,x,jq)jq=nil Y=not h h=nil W,Tq=Y and 8097391 or 2967380,Y Y=nil else Ef=M[N[14]]dq=c(Ef,Z,pf,Cq)Ef,dq=nil,nil cq=nil cq=nil pf=nil pf=nil Cq=nil Cq=nil W=6962057 end end end else if W>9309709.5 then if W<9317689 then cq=H[2]cq=jq[cq]cq=c(cq,Z,jq)cq=nil W=10834224 elseif W<9384847 then Tq=M[N[2]]x=Tq Tq=nil W=4921852 elseif W<9494492.5 then h,Y=H[73],H[100]Tq=M[x]Y=Tq[Y]Y=c(Y,Z,Tq,h)Tq,h=nil,nil W=Y and 9308490 or 1400611 Y=nil else Tq=M[N[1]]x=#Tq Tq=nil Tq=x x=nil x=1 Y=x x=nil x=-1 h=x x=nil Tq=p(Tq)or q(H[37])x=0 Y=p(Y)or q(H[4])h=p(h)or q(H[157])jq=h<x x=nil x=Tq-h Tq=nil W=3829525 end else if W<9292844.5 then if W<9265896 then x=M[N[3]]Tq=c(x,Z)x,Tq=nil,nil W=12496361 elseif 9279509>W then fq,Xq=Tq,nil z=M[N[1]]z[fq]=Xq z,fq,Xq=nil,nil,nil Tq=nil Tq=nil cq=nil cq=nil W=3936079 else Cq=W dq=M[x]Ef=not dq dq=nil pf,W=Ef,Ef and 2135157 or 5591906 Ef=nil end else if W<9305370.5 then dq,Mq=gq,H[16]U=Nq[Mq]Mq=nil Mq=H[141]pq=U==Mq Mq,U=nil,nil W=pq and 12492314 or 3434234 pq=nil else W=nil Eq=K()end end end end else if W>9858069 then if W<9978636 then if 9949582.5>W then if 9869196>W then x=nil x=nil Eq=K()W=nil elseif W<9912333.5 then x=M[N[2]]Tq,jq=H[29],H[97]h=Z[jq]jq=nil jq=H[158]Y=h[jq]h,jq=nil,nil jq,z,cq=35,50,20 h=c(Y,Z,jq,cq,z)Y,jq,cq,z=nil,nil,nil,nil x[Tq]=h x,Tq,h=nil,nil,nil x=M[N[2]]jq,Tq=H[97],H[161]h=Z[jq]jq=nil jq=H[158]Y=h[jq]h,jq=nil,nil jq,z,cq=200,255,150 h=c(Y,Z,jq,cq,z)Y,jq,cq,z=nil,nil,nil,nil x[Tq]=h x,Tq,h=nil,nil,nil x=M[N[2]]Tq,Y=H[176],H[140]x[Tq]=Y x,Tq,Y=nil,nil,nil x=M[N[4]]Tq=c(x,Z)x,Tq=nil,nil W=10380674 else h,Y=H[172],H[99]Y=x[Y]Y=c(Y,Z,x,h)h=nil W=Y and 8709692 or 14000653 end else if 9961603.5>W then Xq=H[34]fq=Z[Xq]Xq=nil Xq=H[98]z=fq[Xq]fq,Xq=nil,nil Xq=H[163]fq=c(z,Z,Y,Xq)z,Xq=nil,nil cq=not fq fq=nil h=cq cq=nil W=7693013 else W=Xq Xq=nil cq=fq fq=nil W=15893406 end end else if W<9988362.5 then W=nil Eq=K()elseif 10017961.5>W then Yq=H[107]Xf=Z[Yq]Yq=nil Yq=c(Xf,Z)Xf=nil Hf=M[r]Xf=H[80]Yq[Xf]=Hf Yq,Xf,Hf=nil,nil,nil W=7114274 elseif 10046434>W then W=z z=nil W=cq and 2004249 or 5945461 cq=nil else W=Tq and 2173617 or 15432256 end end else if W<9653943 then if 9629327.5>W then if W<9595605.5 then W=jq jq=nil Tq=h h=nil W=13254564 elseif 9613730.5>W then W=z z=nil W=cq and 2606036 or 5361089 cq=nil else Xq=H[75]fq=cq[Xq]Xq=nil z=fq fq=nil W=8669564 end else if 9636244.5>W then W=Tq and 7720022 or 2027470 Tq=nil else Xq,fq=nil,Tq z=M[N[1]]z[fq]=Xq z,fq,Xq=nil,nil,nil Tq=nil Tq=nil cq=nil cq=nil W=3829525 end end else if W<9818492 then if 9677620.5>W then W=nil Eq=K()elseif W<9737425.5 then Ef,Xq=H[34],W Cq=Z[Ef]Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=X(-5850)Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil fq,W=Cq,Cq and 14672652 or 2126610 Cq=nil else z=H[66]cq=x[z]z=nil z=H[84]jq=cq~=z z,cq=nil,nil h=jq jq=nil W=3234478 end else if W<9854174.5 then Tq=M[N[3]]Y=H[108]x=Tq[Y]Tq,Y=nil,nil Tq=H[45]Tq=x[Tq]Tq=c(Tq,Z,x)Tq,x=nil,nil Tq,Y=H[108],nil x=M[N[3]]x[Tq]=Y x,Tq,Y=nil,nil,nil W=15087852 else Tq,Y,h=nil,nil,nil Y=H[183]Tq=Z[Y]Y=nil Y=H[85]x=Tq[Y]Tq,Y=nil,nil Y=1 Tq=c(x,Z,Y)x,Tq,Y=nil,nil,nil Tq=H[119]x=Z[Tq]Tq=nil h=F(15185979,{},Z)jq={c(x,Z,h)}Tq,Y=jq[1],jq[2]jq,x,h=nil,nil,nil x,W=Tq,Tq and 8411410 or 6903335 end end end end end else if W>8500398.5 then if 8785690.5>W then if W<8672031.5 then if W<8594200.5 then if 8516509>W then jq,h=H[127],H[122]Y=M[N[2]]h=Y[h]h=c(h,Z,Y,jq)Y,jq=nil,nil Tq,W=h,h and 10963618 or 7514821 h=nil elseif 8527542.5>W then Tq=M[N[1]]x=not Tq Tq=nil W=x and 2342 or 510619 x=nil else Eq=K()W=nil end else if 8664258.5>W then cq=not fq fq=nil W=cq and 7995037 or 1137948 cq=nil else W=z and 185583 or 9642769 z=nil end end else if W<8732639.5 then if W<8675665 then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[31]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq=jq jq=nil W=11818865 elseif W<8693261.5 then h=a()jq=S(4861209,{N[3]},Z)M[h]=jq jq=nil cq=F(14062507,{N[4],h},Z)jq=a()M[jq]=cq cq=nil z=H[56]cq=Z[z]z=nil Ef=H[180]pf=M[N[5]]Ef=pf[Ef]Cq=K(c(Ef,Z,pf))Ef,pf=nil,nil pf={c(cq,Z,Q(Cq))}Xq,fq,z=pf[3],pf[2],pf[1]pf,cq,Cq=nil,nil,nil W=7988642 else h=H[2]h=Y[h]h=c(h,Z,Y)h=nil W=14000653 end else if 8768233.5>W then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[165]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq,W=jq,jq and 10296862 or 7463033 jq=nil else jq=not cq cq=nil W=jq and 5660572 or 15956016 jq=nil end end end else if W<8858979.5 then if W<8804384.5 then if W<8791432.5 then W=11406529 elseif 8793773>W then Tq=5 Eq=K(Tq)Tq=nil W=nil else fq=H[34]z=Z[fq]fq=nil fq=H[98]cq=z[fq]z,fq=nil,nil fq=H[163]z=c(cq,Z,Y,fq)cq,fq=nil,nil h=z z=nil W=9592685 end else if 8831362.5>W then x=nil x=nil Eq=K()W=nil else x=nil x=nil W=nil Eq=K()end end else if W<8883209.5 then cq=nil cq=nil W=6706719 elseif 8918836.5>W then pf=nil pf=nil Wf=nil Wf=nil W=13498014 elseif W<8945783.5 then Xq,Wf=Xq+Ef,not dq pf=Xq<=Cq pf=Wf and pf Wf=Xq>=Cq Wf=dq and Wf pf=Wf or pf Wf=nil Wf=14324592 W=pf and Wf Wf,pf=nil,nil pf=15971300 W=W or pf pf=nil else Xq,Ef=W,H[34]Cq=Z[Ef]Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=H[143]Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil W,fq=Cq and 3904650 or 15136555,Cq Cq=nil end end end else if 8150292.5>W then if 8033517>W then if 8004788>W then if 7991839.5>W then Xq,pf=z(fq,Xq)W=Xq and 13109867 or 6319304 elseif W<7999483.5 then fq=H[119]cq=Z[fq]fq=nil Xq=F(13257175,{jq},Z)fq=c(cq,Z,Xq)cq,fq,Xq=nil,nil,nil W=1137948 else z,fq,Xq=nil,nil,nil W=4772544 end else if W<8011383 then pf=W Ef=M[z]dq=M[N[1]]Cq=Ef~=dq dq,Ef=nil,nil Xq,W=Cq,Cq and 5900345 or 11544029 Cq=nil else W=1599284 end end else if W>8140132 then if W<8147624.5 then Wf=H[122]Wf=Ef[Wf]Kq,fq=H[127],Cq Wf=c(Wf,Z,Ef,Kq)Kq=nil W,dq=Wf and 15292106 or 11924704,Wf Wf=nil else pf=M[N[4]]dq={c(pf,Z,fq)}Cq,Ef=dq[1],dq[2]dq,pf=nil,nil pf=a()M[pf]=Cq Cq=nil dq=1 Cq=x+dq dq=nil x=Cq Cq=nil Cq,dq,Nq=Tq,Ef,0 gq=Tq[Ef]Kq=gq or Nq gq,Nq=nil,nil gq=1 Wf=Kq+gq gq,Kq=nil,nil Cq[dq]=Wf Cq,dq,Wf=nil,nil,nil Kq=1 Wf=Tq[Ef]dq=Wf>Kq Cq=Ef Kq,Wf=nil,nil W=dq and 10211529 or 12472978 dq=nil end else if 8073652.5>W then W,jq=h and 11854496 or 4189597,h elseif 8116156.5>W then W=Tq and 5090820 or 2448174 Tq=nil else W=Tq and 905357 or 206844 Tq=nil end end end else if 8339459.5>W then if W<8253321.5 then if 8166622.5>W then jq=H[48]h=Z[jq]jq=nil fq=M[N[2]]Xq={c(h,Z,fq)}jq,z,cq=Xq[1],Xq[3],Xq[2]Xq,h,fq=nil,nil,nil W=3278876 elseif 8197478.5>W then Tq,Y,h=nil,nil,nil Y=H[183]Tq=Z[Y]Y=nil Y=H[103]x=Tq[Y]Tq,Y=nil,nil Y=G(271267,{N[2],N[1],N[3];N[4];N[5]},Z)Tq=c(x,Z,Y)x,Tq,Y=nil,nil,nil W=nil Eq=K()else Eq=K()W=nil end else if 8304883.5>W then Tq=1 Eq=K(Tq)Tq=nil W=nil else jq=H[119]h=Z[jq]jq=nil cq=G(11113339,{N[3];Tq,Y},Z)jq=c(h,Z,cq)h,jq,cq=nil,nil,nil cq=H[183]jq=Z[cq]cq=nil cq=H[85]h=jq[cq]jq,cq=nil,nil cq=.12 jq=c(h,Z,cq)h,jq,cq=nil,nil,nil jq=H[119]h=Z[jq]jq=nil cq=S(5277633,{N[3];Tq;Y},Z)jq=c(h,Z,cq)h,jq,cq=nil,nil,nil x=nil x=nil Tq=R(Tq)Tq=nil Y=R(Y)Y=nil W=nil Eq=K()end end else if 8450644.5>W then if 8387407.5>W then Tq,Y=H[18],4769247<4958775 x=M[N[2]]x[Tq]=Y x,Tq,Y=nil,nil,nil W=1121132 elseif W<8412975.5 then x,W=Y,6903335 else z=M[N[3]]Tq=x cq=z[Tq]z=nil z,W=cq,cq and 4852012 or 5293901 end else if 8490082>W then Tq=cq fq=a()M[fq]=z z=fq fq=nil pf,Cq=H[122],H[25]Xq=M[z]pf=Xq[pf]pf=c(pf,Z,Xq,Cq)Xq,Cq=nil,nil W,fq=pf and 8005646 or 14641413,pf pf=nil else h=H[21]Y=Z[h]h=nil h=H[92]Tq=Y[h]Y,h=nil,nil h=M[N[1]]Y=c(Tq,Z,h,x)Tq,Y,h=nil,nil,nil W=14283080 end end end end end end else if W>11424696.5 then if W<11938689.5 then if 11731596>W then if 11540519.5>W then if W<11535165.5 then if 11445816.5>W then d=H[107]lq=Z[d]d=nil d=c(lq,Z)lq=nil lq=H[68]Mq=d[lq]d,lq=nil,nil lq=nil U=Mq~=lq lq,Mq=nil,nil Nq=U U=nil W=7012699 elseif 11491695>W then x=nil x=nil W=nil Eq=K()else h=H[58]Y=M[N[1]]Tq=Y[h]Y,h=nil,nil Y=100000 x=Tq~=Y Y,Tq=nil,nil W=x and 16383353 or 13138796 x=nil end else if 11536360>W then jq=H[118]h=x[jq]jq=nil fq=H[117]z=Z[fq]fq=nil fq=H[118]cq=z[fq]z,fq=nil,nil z=H[114]jq=cq[z]cq,z=nil,nil Y=h==jq jq,h=nil,nil Tq=Y Y=nil W=2310151 else fq=nil fq=nil Ef=nil Ef=nil W=15862321 end end else if 11597968>W then if W<11556608 then W=pf pf=nil fq=Xq Xq=nil W=14641413 elseif 11569285>W then Tq=H[144]x=M[N[1]]Y=M[N[2]]x[Tq]=Y x,Tq,Y=nil,nil,nil Eq=K()W=nil else Tq=50 Eq=K(Tq)Tq=nil W=nil end else if 11678463.5>W then Nq,Kq,gq=Tq,Xq,Wf Kq[gq]=Nq Kq,gq,Nq=nil,nil,nil W=8897598 else cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[163]jq=c(h,Z,Y,cq)h,cq=nil,nil W=jq and 1539089 or 5841737 jq=nil end end end else if 11832776>W then if W<11770870.5 then if 11740184.5>W then cq=nil cq=nil pf=nil pf=nil W=7988642 elseif 11747764>W then z,h=H[6],H[90]Y=M[N[4]]cq=Z[z]z=nil z=H[186]jq=cq[z]cq,z=nil,nil Xq=M[N[5]]pf=H[63]fq=Xq[pf]Xq,pf=nil,nil Xq=H[77]z=fq[Xq]fq,Xq=nil,nil Ef=H[63]Cq=M[N[5]]pf=Cq[Ef]Cq,Ef=nil,nil Cq=H[83]Xq=pf[Cq]pf,Cq=nil,nil Cq=H[63]pf=Tq[Cq]Cq=nil fq=Xq+pf pf,Xq=nil,nil Ef=H[3]Cq=M[N[5]]pf=Cq[Ef]Cq,Ef=nil,nil Cq=H[77]Xq=pf[Cq]pf,Cq=nil,nil dq=M[N[5]]Wf=H[3]Ef=dq[Wf]dq,Wf=nil,nil dq=H[83]Cq=Ef[dq]Ef,dq=nil,nil dq=H[3]Ef=Tq[dq]dq=nil pf=Cq+Ef Ef,Cq=nil,nil cq=c(jq,Z,z,fq,Xq,pf)jq,z,fq,Xq,pf=nil,nil,nil,nil,nil Y[h]=cq Y,h,cq=nil,nil,nil W=7598785 else Mq=H[119]pq=Z[Mq]Mq=nil lq=l(1561989,{z;dq},Z)Mq=c(pq,Z,lq)pq,Mq,lq=nil,nil,nil W=4963733 end else if 11806314.5>W then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[74]jq=c(h,Z,Y,cq)h,cq=nil,nil W,Tq=jq and 13254564 or 1390755,jq jq=nil else W=Tq and 16137532 or 9014823 Tq=nil end end else if 11850591.5>W then h,jq,cq=nil,nil,nil jq=H[97]h=Z[jq]jq=nil jq=H[158]Tq=h[jq]h,jq=nil,nil z,jq,cq=150,150,150 h=K(c(Tq,Z,jq,cq,z))Tq,jq,cq,z=nil,nil,nil,nil Eq=K(Q(h))h=nil W=nil elseif 11863932>W then fq=H[72]z=Z[fq]fq=nil pf=H[69]Xq=Z[pf]pf=nil fq=c(z,Z,Xq)z,Xq=nil,nil z=H[129]cq=fq==z z,fq=nil,nil jq=cq cq=nil W=4189597 elseif 11899036>W then Tq=M[N[3]]h=M[N[4]]jq=M[N[2]]Y=c(Tq,Z,x,h,jq)Tq,Y,h,jq=nil,nil,nil,nil h=H[183]Y=Z[h]h=nil h=H[103]Tq=Y[h]Y,h=nil,nil h=B(15257419,{N[5],N[6],N[7]},Z)Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil W=3845287 else W=dq and 15184891 or 11537010 dq=nil end end end else if W<12266840 then if W>12160082.5 then if 12202819>W then if W<12182065.5 then W=cq and 7493467 or 1394370 cq=nil elseif W<12191287 then Y,x=H[178],s Tq=Z[Y]Y=nil h,Y=X(-5916),H[55]Y=Tq[Y]Y=c(Y,Z,Tq,h)Tq,h=nil,nil Tq=a()M[Tq]=Y Y=nil h=H[178]Y=Z[h]h=nil h,jq=H[55],X(-5847)h=Y[h]h=c(h,Z,Y,jq)Y,jq=nil,nil Y=a()M[Y]=h h=nil jq=H[178]h=Z[jq]jq=nil jq=H[55]jq=h[jq]cq=X(-6049)jq=c(jq,Z,h,cq)h,cq=nil,nil h=a()M[h]=jq jq=nil cq=H[178]jq=Z[cq]cq=nil cq=H[55]cq=jq[cq]z=H[19]cq=c(cq,Z,jq,z)jq,z=nil,nil jq=a()M[jq]=cq cq=nil z=H[178]cq=Z[z]z=nil z,fq=H[55],X(-6037)z=cq[z]z=c(z,Z,cq,fq)cq,fq=nil,nil fq=H[178]cq=Z[fq]fq=nil fq,Xq=H[55],X(-5900)fq=cq[fq]fq=c(fq,Z,cq,Xq)cq,Xq=nil,nil cq=a()M[cq]=fq fq=nil Xq=H[178]fq=Z[Xq]Xq=nil pf,Xq=X(-5980),H[55]Xq=fq[Xq]Xq=c(Xq,Z,fq,pf)fq,pf=nil,nil fq=a()M[fq]=Xq Xq=nil pf=H[178]Xq=Z[pf]pf=nil Cq,pf=X(-5800),H[55]pf=Xq[pf]pf=c(pf,Z,Xq,Cq)Xq,Cq=nil,nil Xq=a()M[Xq]=pf pf=nil Cq=H[178]pf=Z[Cq]Cq=nil Cq=H[55]Cq=pf[Cq]Ef=X(-5871)Cq=c(Cq,Z,pf,Ef)pf,Ef=nil,nil pf=a()M[pf]=Cq Cq=nil dq=M[Tq]Wf=X(-6029)Ef=dq[Wf]dq,Wf=nil,nil W,Cq=Ef and 12143364 or 2346220,Ef Ef=nil else cq=H[69]jq=Z[cq]cq=nil cq=c(jq,Z,h)jq,cq=nil,nil W=4485593 end else if 12233940.5>W then h=H[155]h=x[h]jq=X(-5808)h=c(h,Z,x,jq)jq=nil cq,jq=W,h W=h and 1600227 or 16337059 else h,jq,cq=nil,nil,nil jq=H[183]h=Z[jq]jq=nil jq=H[85]Tq=h[jq]h,jq=nil,nil jq=.35 h=c(Tq,Z,jq)Tq,h,jq=nil,nil,nil jq=M[N[5]]cq=H[90]h=jq[cq]jq,cq=nil,nil Tq=x-h h=nil cq=H[139]jq=Tq[cq]cq=nil cq=.001 h=jq>cq cq,jq=nil,nil W=h and 15918777 or 1270147 h=nil end end else if W>12105671 then if W<12138456.5 then dq,jq,Ef=H[187],Xq,H[122]Ef=pf[Ef]Ef=c(Ef,Z,pf,dq)dq=nil W,Cq=Ef and 151819 or 13761867,Ef Ef=nil else Ef=a()M[Ef]=Cq Cq=nil Wf,dq=H[137],X(-5975)Cq=M[Ef]dq=Cq[dq]dq=c(dq,Z,Cq,Wf)Cq,Wf=nil,nil Cq=a()M[Cq]=dq dq=nil Kq=H[107]Wf=Z[Kq]Kq=nil W,dq=Wf and 3073012 or 14450727,Wf Wf=nil end else if 12000638>W then h=H[48]Tq=Z[h]h=nil z=M[N[2]]fq={c(Tq,Z,z)}cq,jq,h=fq[3],fq[2],fq[1]fq,Tq,z=nil,nil,nil W=6824413 elseif W<12063197 then x,cq=x+h,not jq Tq=x<=Y Tq=cq and Tq cq=x>=Y cq=jq and cq Tq=cq or Tq cq=nil cq=8414541 W=Tq and cq cq,Tq=nil,nil Tq=4538337 W=W or Tq Tq=nil else jq=H[97]h=Z[jq]jq=nil jq=H[158]Tq=h[jq]h,jq=nil,nil z,cq,jq=255,255,0 h=K(c(Tq,Z,jq,cq,z))Tq,jq,cq,z=nil,nil,nil,nil Eq=K(Q(h))h=nil W=nil end end end else if W<12494337.5 then if W>12445807.5 then if 12482646>W then dq=M[N[5]]Kq=M[pf]Wf=c(dq,Z,fq,Kq)dq,Wf,Kq=nil,nil,nil Kq=H[28]Wf=Z[Kq]Kq=nil Kq=H[186]dq=Wf[Kq]Wf,Kq=nil,nil Kq=H[5]Wf=c(dq,Z,Kq)dq,Kq=nil,nil dq,Kq,pq=Wf,H[29],H[97]Nq=Z[pq]pq=nil pq=H[158]gq=Nq[pq]Nq,pq=nil,nil U,Mq,pq=20,50,35 Nq=c(gq,Z,pq,U,Mq)gq,pq,U,Mq=nil,nil,nil,nil dq[Kq]=Nq dq,Kq,Nq=nil,nil,nil Kq,dq,gq=H[181],Wf,0 dq[Kq]=gq dq,Kq,gq=nil,nil,nil gq,Kq,dq=H[84],H[176],Wf dq[Kq]=gq dq,Kq,gq=nil,nil,nil Kq,dq=H[33],Wf gq=M[N[6]]pq=M[pf]Nq=c(gq,Z,pq)gq,pq=nil,nil dq[Kq]=Nq dq,Kq,Nq=nil,nil,nil Kq=H[75]gq=M[N[2]]dq=Wf dq[Kq]=gq dq,Kq,gq=nil,nil,nil gq=H[28]Kq=Z[gq]gq=nil gq=H[186]dq=Kq[gq]Kq,gq=nil,nil gq=H[146]Kq=c(dq,Z,gq)dq,gq=nil,nil gq,U=H[40],H[8]dq=Kq pq=Z[U]U=nil U=H[186]Nq=pq[U]pq,U=nil,nil Mq,U=8,0 pq=c(Nq,Z,U,Mq)Nq,U,Mq=nil,nil,nil dq[gq]=pq dq,gq,pq=nil,nil,nil dq,gq,Nq=Kq,H[75],Wf dq[gq]=Nq dq,gq,Nq=nil,nil,nil Nq=H[28]gq=Z[Nq]Nq=nil Nq=H[186]dq=gq[Nq]gq,Nq=nil,nil Nq=H[111]gq=c(dq,Z,Nq)dq,Nq=nil,nil Nq,Mq,dq=H[185],H[6],gq U=Z[Mq]Mq=nil Mq=H[186]pq=U[Mq]U,Mq=nil,nil d,lq,Mq,Qq=0,60,0,60 U=c(pq,Z,Mq,lq,d,Qq)pq,Mq,lq,d,Qq=nil,nil,nil,nil,nil dq[Nq]=U dq,Nq,U=nil,nil,nil Mq,Nq,dq=H[6],H[90],gq U=Z[Mq]Mq=nil Mq=H[186]pq=U[Mq]U,Mq=nil,nil Qq,Mq,lq,d=12,.5,-30,0 U=c(pq,Z,Mq,lq,d,Qq)pq,Mq,lq,d,Qq=nil,nil,nil,nil,nil dq[Nq]=U dq,Nq,U=nil,nil,nil dq,Mq,Nq=gq,H[97],H[29]U=Z[Mq]Mq=nil Mq=H[158]pq=U[Mq]U,Mq=nil,nil d,lq,Mq=25,5,15 U=c(pq,Z,Mq,lq,d)pq,Mq,lq,d=nil,nil,nil,nil dq[Nq]=U dq,Nq,U=nil,nil,nil pq,dq,Nq=0,gq,H[181]dq[Nq]=pq dq,Nq,pq=nil,nil,nil dq,Nq,pq=gq,H[75],Wf dq[Nq]=pq dq,Nq,pq=nil,nil,nil pq=H[28]Nq=Z[pq]pq=nil pq=H[186]dq=Nq[pq]Nq,pq=nil,nil pq=H[146]Nq=c(dq,Z,pq)dq,pq=nil,nil lq=H[8]Mq=Z[lq]pq,dq=H[40],Nq lq=nil lq=H[186]U=Mq[lq]Mq,lq=nil,nil lq,d=0,6 Mq=c(U,Z,lq,d)U,lq,d=nil,nil,nil dq[pq]=Mq dq,pq,Mq=nil,nil,nil dq,pq,U=Nq,H[75],gq dq[pq]=U dq,pq,U=nil,nil,nil U=H[28]pq=Z[U]U=nil U=H[186]dq=pq[U]pq,U=nil,nil U=H[26]pq=c(dq,Z,U)dq,U=nil,nil U,d,dq=H[185],H[6],pq lq=Z[d]d=nil d=H[186]Mq=lq[d]lq,d=nil,nil d,kq,D,Qq=1,-6,1,-6 lq=c(Mq,Z,d,Qq,D,kq)Mq,d,Qq,D,kq=nil,nil,nil,nil,nil dq[U]=lq dq,U,lq=nil,nil,nil d,dq,U=H[6],pq,H[90]lq=Z[d]d=nil d=H[186]Mq=lq[d]lq,d=nil,nil D,d,Qq,kq=0,0,3,3 lq=c(Mq,Z,d,Qq,D,kq)Mq,d,Qq,D,kq=nil,nil,nil,nil,nil dq[U]=lq dq,U,lq=nil,nil,nil U,Mq,dq=H[87],1,pq dq[U]=Mq dq,U,Mq=nil,nil,nil dq=pq Mq=M[N[7]]U=H[62]d=M[pf]lq=c(Mq,Z,d)Mq,d=nil,nil dq[U]=lq dq,U,lq=nil,nil,nil dq,U,Qq=pq,H[51],H[117]d=Z[Qq]Qq=nil Qq=H[51]lq=d[Qq]d,Qq=nil,nil d=H[190]Mq=lq[d]lq,d=nil,nil dq[U]=Mq dq,U,Mq=nil,nil,nil U,dq,Mq=H[75],pq,gq dq[U]=Mq dq,U,Mq=nil,nil,nil Mq=H[28]U=Z[Mq]Mq=nil Mq=H[186]dq=U[Mq]U,Mq=nil,nil Mq=H[187]U=c(dq,Z,Mq)dq,Mq=nil,nil Qq,dq=H[6],U d=Z[Qq]Mq=H[185]Qq=nil Qq=H[186]lq=d[Qq]d,Qq=nil,nil D,sf,kq,Qq=0,25,0,1 d=c(lq,Z,Qq,D,kq,sf)lq,Qq,D,kq,sf=nil,nil,nil,nil,nil dq[Mq]=d dq,Mq,d=nil,nil,nil Mq,dq,Qq=H[90],U,H[6]d=Z[Qq]Qq=nil Qq=H[186]lq=d[Qq]d,Qq=nil,nil D,sf,Qq,kq=0,75,0,0 d=c(lq,Z,Qq,D,kq,sf)lq,Qq,D,kq,sf=nil,nil,nil,nil,nil dq[Mq]=d dq,Mq,d=nil,nil,nil lq,dq,Mq=1,U,H[87]dq[Mq]=lq dq,Mq,lq=nil,nil,nil Mq,lq,dq=H[176],Cq,U dq[Mq]=lq dq,Mq,lq=nil,nil,nil Mq=H[161]lq=M[N[8]]Qq=M[pf]d=c(lq,Z,Qq)dq=U lq,Qq=nil,nil dq[Mq]=d dq,Mq,d=nil,nil,nil D=H[117]Qq=Z[D]Mq,dq=H[120],U D=nil D=H[120]d=Qq[D]Qq,D=nil,nil Qq=H[168]lq=d[Qq]d,Qq=nil,nil dq[Mq]=lq dq,Mq,lq=nil,nil,nil lq,Mq,dq=13,H[115],U dq[Mq]=lq dq,Mq,lq=nil,nil,nil Mq,lq,dq=H[75],Wf,U dq[Mq]=lq dq,Mq,lq=nil,nil,nil Mq=H[109]dq=Wf[Mq]Mq=nil Mq=H[145]Mq=dq[Mq]lq=l(10628064,{N[9],Xq;N[10],pf,N[11],N[12],N[13]},Z)Mq=c(Mq,Z,dq,lq)Mq,dq,lq=nil,nil,nil fq=nil fq=nil pf=R(pf)pf=nil Ef=nil Ef=nil Cq=nil Cq=nil Wf=nil Wf=nil Kq=nil Kq=nil gq=nil gq=nil Nq=nil Nq=nil pq=nil pq=nil U=nil U=nil W=7960273 else pq=H[2]pq=Nq[pq]pq=c(pq,Z,Nq)pq=nil W=3434234 end else if W<12291396.5 then Tq=6 Eq=K(Tq)Tq=nil W=nil elseif W<12362618.5 then fq,z=H[77],cq Xq=M[N[2]]z[fq]=Xq z,fq,Xq=nil,nil,nil W=14680552 else Mq=H[107]U=Z[Mq]Mq=nil Nq,W=U,U and 11442864 or 7012699 U=nil end end else if 12532628>W then Eq=K()W=nil elseif 12578270>W then cq,x=not jq,h+x Tq=x<=Y Tq=cq and Tq cq=Y<=x cq=jq and cq Tq=cq or Tq cq=nil cq=16239509 W=Tq and cq cq,Tq=nil,nil Tq=6081 W=W or Tq Tq=nil elseif W<12588971 then dq,gq=W,H[34]Kq=Z[gq]gq=nil gq=H[98]Wf=Kq[gq]Kq,gq=nil,nil gq=X(-5888)Kq=c(Wf,Z,Y,gq)Wf,gq=nil,nil Ef,W=Kq,Kq and 5500552 or 13590031 Kq=nil else Tq=M[N[1]]x=s[1]Y=c(Tq,Z,x)Tq=nil z=H[34]Tq=H[84]cq=Z[z]z=nil z=H[98]jq=cq[z]cq,z=nil,nil z=H[15]cq=c(jq,Z,Y,z)jq,z=nil,nil h,W=cq,cq and 160991 or 5958597 cq=nil end end end end else if 10753937.5>W then if W<10402893.5 then if W<10221855.5 then if 10126564>W then if 10099481>W then cq=H[113]h=cq cq=nil cq=X(-6078)jq=cq cq=nil W=11406529 elseif 10108448>W then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[124]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq,W=jq,jq and 5456829 or 462516 jq=nil else Cq,Ef,dq=nil,nil,nil pf=Xq M[N[4]]=pf pf=nil cq=nil cq=nil fq=nil fq=nil Xq=nil Xq=nil W=1179074 end else if 10177973.5>W then z=H[118]cq=x[z]z=nil pf=H[117]Xq=Z[pf]pf=nil pf=H[118]fq=Xq[pf]Xq,pf=nil,nil Xq=H[114]z=fq[Xq]fq,Xq=nil,nil jq=cq==z z,cq=nil,nil Y=jq jq=nil W=14074261 else gq=Tq[Ef]Kq=X(-5908)Wf=Kq..gq gq,Kq=nil,nil dq=Ef..Wf Wf=nil Cq=dq dq=nil W=12472978 end end else if W<10338768 then if W<10250163 then gq,pf=5,dq Kq=pf<=gq gq=nil W=Kq and 824960 or 11626553 Kq=nil elseif 10282503>W then pq=13088187<=9683042 Eq=K(pq)pq=nil W=nil else W=Tq and 235215 or 12880946 Tq=nil end else if 10383193.5>W then Eq=K()W=nil else pf=H[14]Xq=M[jq]fq=Xq[pf]Xq,pf=nil,nil Xq=H[75]z=fq[Xq]fq,Xq=nil,nil cq=z z=nil W=2394061 end end end else if W<10607710.5 then if 10541015.5>W then if 10423504.5>W then jq=H[90]h=M[N[1]]Y=h[jq]h,jq=nil,nil cq=H[116]jq=Z[cq]cq=nil cq=H[186]h=jq[cq]jq,cq=nil,nil fq,z,cq=0,1.5,0 jq=c(h,Z,cq,z,fq)h,cq,z,fq=nil,nil,nil,nil Tq=Y+jq jq,Y=nil,nil h=H[121]z=H[121]Y=M[N[2]]cq=Z[z]z=nil z=H[175]jq=cq[z]cq,z=nil,nil Xq=H[162]fq=x[Xq]Xq=nil z=Tq+fq fq=nil cq=c(jq,Z,Tq,z)jq,z=nil,nil Y[h]=cq Y,h,cq=nil,nil,nil x=nil x=nil Tq=nil Tq=nil Eq=K()W=nil elseif W<10468684.5 then pf=H[75]Xq=z[pf]pf=nil fq=Xq Xq=nil W=6041765 else Tq=12 Eq=K(Tq)Tq=nil W=nil end else if W<10579477 then Tq=7331369>4749653 M[N[1]]=Tq Tq=nil Tq=x M[N[2]]=Tq Tq=nil Y=H[90]Tq=x[Y]Y=nil M[N[3]]=Tq Tq=nil h=H[90]Y=M[N[4]]Tq=Y[h]Y,h=nil,nil M[N[5]]=Tq Tq=nil Tq=4076704>9119326 M[N[6]]=Tq Tq=nil W=8849138 else Y=H[14]Tq=M[N[1]]x=Tq[Y]Tq,Y=nil,nil jq,Tq=H[46],H[32]h=M[N[1]]Y=h[jq]h,jq=nil,nil x[Tq]=Y x,Tq,Y=nil,nil,nil Eq=K()W=nil end end else if 10651010>W then x=M[N[1]]W=x and 15674730 or 11061930 x=nil elseif 10683398.5>W then Nq=1920 U=a()M[U]=Nq Nq=nil Mq=a()Nq=1080 M[Mq]=Nq Nq=nil Nq=1.15 lq=a()M[lq]=Nq Nq=nil Nq=1 d=a()M[d]=Nq Nq=nil Nq={}Qq=a()M[Qq]=Nq Nq=nil Nq=a()D=F(8525637,{pq,Y;U,Mq,lq},Z)M[Nq]=D D=nil sf=M[Nq]D=u(4028805,{d,Qq},Z)wq=c(sf,Z)kq=v(639164,{Nq;d;Qq},Z)sf=nil M[d]=wq wq=nil y=H[182]wq=M[Y]sf=wq[y]wq,y=nil,nil W=sf and 673855 or 5697077 sf=nil elseif W<10719154 then x=s[1]W=x and 8493416 or 14283080 else W=Tq and 921142 or 3998920 Tq=nil end end end else if W>11091447.5 then if W>11191016.5 then if W<11219661 then Tq=11957786<=14536091 M[N[1]]=Tq Tq=nil Tq=M[N[2]]Y=c(Tq,Z)Tq,Y=nil,nil h=H[183]Y=Z[h]h=nil h=H[85]Tq=Y[h]Y,h=nil,nil h=10 Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil Tq=2883633>=12606476 M[N[1]]=Tq Tq=nil W=3691481 elseif 11307758.5>W then jq,h=10866230>=15981019,H[153]Y=M[N[1]]Y[h]=jq Y,h,jq=nil,nil,nil jq=H[183]h=Z[jq]jq=nil jq=H[85]Y=h[jq]h,jq=nil,nil jq=.05 h=c(Y,Z,jq)Y,h,jq=nil,nil,nil h,jq=H[153],2404528<5250298 Y=M[N[1]]Y[h]=jq Y,h,jq=nil,nil,nil h,z=H[121],H[121]Y=M[N[1]]cq=Z[z]z=nil z=H[186]jq=cq[z]cq,z=nil,nil fq=H[76]z=x[fq]fq=nil cq=c(jq,Z,z)jq,z=nil,nil Y[h]=cq Y,h,cq=nil,nil,nil jq=H[183]h=Z[jq]jq=nil jq=H[85]Y=h[jq]h,jq=nil,nil jq=.1 h=c(Y,Z,jq)Y,h,jq=nil,nil,nil W=3788214 elseif 11389112.5>W then Tq=3 Eq=K(Tq)Tq=nil W=nil else Eq=K(h,jq)W=nil end else if W>11136533 then if W<11166676 then W=aq aq=nil W,uq=b and 4083611 or 4255895,b b=nil else Tq=x z=M[N[1]]cq=z[Tq]z=nil W,z=cq and 9628935 or 8669564,cq end else if W<11104711 then cq=H[57]h=cq cq=nil Xq=H[94]fq=Y..Xq z=X(-5851)Xq=nil cq=z..fq fq,z=nil,nil jq=cq cq=nil W=8790501 elseif 11119792.5>W then jq=0 x=M[N[1]]cq=2956893<8072532 Y=M[N[2]]h=M[N[3]]fq=H[178]z=Z[fq]fq=nil fq,Tq=1,H[105]Tq=x[Tq]Tq=c(Tq,Z,x,Y,h,jq,cq,z,fq)Tq,x,Y,h,jq,cq,z,fq=nil,nil,nil,nil,nil,nil,nil,nil W=nil Eq=K()else fq=pf pf=nil W=8149907 end end end else if 10892057>W then if W>10798625 then if W<10825831.5 then x=nil x=nil W=nil Eq=K()else x=nil x=nil jq=nil jq=nil W=4554177 end else if W<10766491 then Eq=K()W=nil elseif W<10775192.5 then jq=H[75]h=x[jq]jq=nil Y=not h h=nil Tq=Y Y=nil W=5524018 else jq=H[118]h=x[jq]jq=nil fq=H[117]z=Z[fq]fq=nil fq=H[118]cq=z[fq]z,fq=nil,nil z=H[114]jq=cq[z]cq,z=nil,nil Y=h==jq jq,h=nil,nil Tq=Y Y=nil W=362420 end end else if W>11066467.5 then if W<11078908.5 then Y,Cq=cq,H[16]pf=z[Cq]Cq=nil Cq=X(-6039)Xq=pf==Cq Cq,pf=nil,nil W,fq=Xq and 10426935 or 6041765,Xq Xq=nil else Y=H[7]Tq=M[N[1]]x=Tq==Y Y,Tq=nil,nil W=x and 8363405 or 9099404 x=nil end else if 10956754>W then jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[57]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 4104681 or 11793764 h=nil elseif 11012774>W then h=M[N[2]]jq=H[11]Y=h[jq]h,jq=nil,nil Tq=Y Y=nil W=7514821 else x=nil Tq=M[N[2]]h,Y=H[25],H[122]Y=Tq[Y]Y=c(Y,Z,Tq,h)Tq,h=nil,nil W=Y and 9324449 or 8507381 Y=nil end end end end end end end end else if 3707227.5>W then if W<1599755.5 then if W>824944 then if W<1316822.5 then if 1106183.5>W then if 924106>W then if W>905658.5 then if 913551>W then Tq=1 Eq=K(Tq)Tq=nil W=nil else Tq=M[N[5]]Y=c(Tq,Z)Tq,Y=nil,nil W=3998920 end else if 855190.5>W then gq=Wf Nq=fq[pf]Kq=Xq Kq[gq]=Nq Kq,gq,Nq=nil,nil,nil W=8897598 elseif 895389>W then Tq=H[48]x=Z[Tq]Tq=nil z=H[180]jq=M[N[1]]z=jq[z]cq=K(c(z,Z,jq))z,jq=nil,nil jq={c(x,Z,Q(cq))}Y,Tq,h=jq[2],jq[1],jq[3]jq,x,cq=nil,nil,nil W=3722974 else h=H[90]Y=x[h]h=nil h=M[N[2]]Tq=Y-h h,Y=nil,nil jq=H[139]h=Tq[jq]jq=nil jq=8 Y=h>jq jq,h=nil,nil W=Y and 7538213 or 1496873 Y=nil end end else if W<1058984.5 then if W<972970 then x=X(-5811)x=Tq[x]Y=H[9]x=c(x,Z,Tq,Y)x,Y=nil,nil W=4680078 elseif 1023074.5>W then Ef=H[34]Cq=Z[Ef]Xq=W Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=X(-6022)Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil W,fq=Cq and 9970363 or 12736744,Cq Cq=nil else fq=H[34]z=Z[fq]fq=nil fq=H[98]cq=z[fq]z,fq=nil,nil fq=H[142]z=c(cq,Z,Y,fq)cq,fq=nil,nil W=z and 6985876 or 16108536 z=nil end else if 1090962.5>W then h=H[75]Y=M[N[2]]Tq=Y[h]Y,h=nil,nil x=Tq Tq=nil W=3246059 else W=Y and 6584412 or 9946321 Y=nil end end end else if W>1222801.5 then if W<1253822.5 then cq=a()M[cq]=h h=nil fq=H[182]z=M[N[3]]h=z[fq]z,fq=nil,nil z=a()M[z]=h h=nil Xq=M[cq]fq=not Xq Xq=nil h,W=fq,fq and 2091414 or 1309297 fq=nil elseif W<1289722 then cq=H[183]jq=Z[cq]cq=nil cq=H[85]h=jq[cq]jq,cq=nil,nil cq=.4 jq=c(h,Z,cq)h,jq,cq=nil,nil,nil jq=M[N[9]]W,h=jq and 14508991 or 8049914,jq jq=nil elseif W<1310556 then Xq=W Cq=M[z]pf=not Cq Cq=nil W,fq=pf and 5066844 or 9283438,pf pf=nil else W=Tq and 2482230 or 741295 Tq=nil end else if W>1166037.5 then if W<1193589.5 then z=nil z=nil W=14474742 else x=M[N[2]]Y=M[N[3]]Tq=c(x,Z,Y)x,Tq,Y=nil,nil,nil W=85118 end else if W<1129540 then W=nil Eq=K()elseif 1145474.5>W then z=nil z=nil W=7568262 else gq,Nq=Wf(Kq,gq)W=gq and 9302251 or 5935421 end end end end else if W>1497688 then if W<1572492.5 then if W>1534244 then if 1550539>W then cq=H[74]jq=M[N[2]]h=jq[cq]jq,cq=nil,nil Tq=h h=nil W=16773482 else Tq=H[121]x=M[N[1]]Y=M[N[2]]x[Tq]=Y x,Tq,Y=nil,nil,nil W=nil Eq=K()end else if W<1508859.5 then Tq=nil Tq=nil Y=nil Y=nil Eq=K()W=nil elseif W<1524307.5 then lq=H[107]Mq=Z[lq]lq=nil lq=c(Mq,Z)Mq=nil Mq=H[68]U=lq[Mq]lq,Mq=nil,nil Mq=X(-5817)Nq=U==Mq Mq,U=nil,nil M[pq]=Nq Nq=nil W=10673956 else Tq=M[N[4]]x=#Tq Tq=nil Tq=x x=nil x=1 Y=x x=nil x=-1 h=x x=nil x=0 Tq=p(Tq)or q(H[37])Y=p(Y)or q(H[4])h=p(h)or q(H[157])jq=h<x x=nil x=Tq-h Tq=nil W=12568895 end end else if W<1586394.5 then Xq,Ef=W,H[34]Cq=Z[Ef]Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=X(-6095)Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil W,fq=Cq and 7333864 or 6142277,Cq Cq=nil elseif 1592258>W then x=a()Y=a()M[x]=s[1]Tq=a()M[Tq]=s[2]M[Y]=s[3]h=M[N[1]]W=h and 691658 or 3357843 h=nil elseif W<1597003.5 then Gq=H[28]aq=Z[Gq]Gq=nil Gq=H[186]xq=aq[Gq]aq,Gq=nil,nil Gq=X(-6036)aq=c(xq,Z,Gq)xq,Gq=nil,nil xq,Gq=aq,H[75]Sq=M[b]xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil bq,Gq,xq=H[117],H[1],aq Rq=Z[bq]bq=nil bq=H[1]o=Rq[bq]Rq,bq=nil,nil Rq=H[33]Sq=o[Rq]o,Rq=nil,nil xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil xq,bq=aq,H[117]Rq=Z[bq]Gq=H[38]bq=nil bq=H[38]o=Rq[bq]Rq,bq=nil,nil Rq=H[96]Sq=o[Rq]o,Rq=nil,nil xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil xq,Gq,bq=aq,H[78],H[117]Rq=Z[bq]bq=nil bq=H[78]o=Rq[bq]Rq,bq=nil,nil Rq=H[96]Sq=o[Rq]o,Rq=nil,nil xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil Rq,Gq,xq=H[8],X(-5961),aq o=Z[Rq]Rq=nil Rq=H[186]Sq=o[Rq]o,Rq=nil,nil C=W Wq=M[pq]Rq,eq=0,12 nq=Wq and eq C,Wq,eq=nil,nil,nil C=14 bq=nq or C nq,C=nil,nil o=c(Sq,Z,Rq,bq)Sq,Rq,bq=nil,nil,nil xq[Gq]=o xq,Gq,o=nil,nil,nil Gq,bq,nq,Rq,o,Sq=H[108],H[126],9873428>=12091743,9564655<=7297746,H[102],16692515<13017481 xq={[Gq]=Sq;[o]=Rq,[bq]=nq}Sq,Gq,Rq,o,nq,bq=nil,nil,nil,nil,nil,nil Gq=a()M[Gq]=xq xq=nil xq={}Sq=a()M[Sq]=xq xq=nil bq,o,Bq,C,Pq,zq,Rq,nq,Lq,eq,Jq,Wq=H[50],H[108],H[125],H[39],nil,9688621>10503753,nil,nil,{},H[102],H[86],nil xq={[o]=Rq,[bq]=nq;[C]=Wq;[eq]=Lq;[Bq]=zq;[Jq]=Pq}Rq,o,nq,bq,Wq,C,Lq,eq,zq,Bq,Pq,Jq=nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil,nil o=a()M[o]=xq xq=nil bq=H[28]Rq=Z[bq]bq=nil bq=H[186]xq=Rq[bq]Rq,bq=nil,nil bq=H[111]Rq=c(xq,Z,bq)xq,bq=nil,nil xq=a()M[xq]=Rq Rq=nil bq,nq=H[16],X(-5769)Rq=M[xq]Rq[bq]=nq Rq,bq,nq=nil,nil,nil Rq=M[xq]bq=H[75]nq=M[wq]Rq[bq]=nq Rq,bq,nq=nil,nil,nil Rq=M[xq]Wq=H[97]C=Z[Wq]bq=H[29]Wq=nil Wq=H[158]nq=C[Wq]C,Wq=nil,nil Wq,Lq,eq=15,25,5 C=c(nq,Z,Wq,eq,Lq)nq,Wq,eq,Lq=nil,nil,nil,nil Rq[bq]=C Rq,bq,C=nil,nil,nil Rq=M[xq]bq,nq=H[87],.3 Rq[bq]=nq Rq,bq,nq=nil,nil,nil bq,nq=H[181],0 Rq=M[xq]Rq[bq]=nq Rq,bq,nq=nil,nil,nil bq=H[177]Rq=M[xq]Wq=H[179]C=Z[Wq]Wq=nil Wq=H[186]nq=C[Wq]C,Wq=nil,nil Wq,eq=0,1 C=c(nq,Z,Wq,eq)nq,Wq,eq=nil,nil,nil Rq[bq]=C Rq,bq,C=nil,nil,nil bq=H[90]Rq=M[xq]Wq=H[6]C=Z[Wq]Wq=nil Wq=H[186]nq=C[Wq]C,Wq=nil,nil Wq,Bq=0,H[95]Lq=Z[Bq]Bq=nil Bq=H[135]eq=Lq[Bq]Lq,Bq=nil,nil Jq=M[d]zq=15 Bq=zq*Jq Jq,zq=nil,nil Lq=c(eq,Z,Bq)eq,Bq=nil,nil eq,Jq=1,H[95]zq=Z[Jq]Jq=nil Jq=H[135]Bq=zq[Jq]zq,Jq=nil,nil Oq=M[d]Pq=-15 Jq=Pq*Oq Oq,Pq=nil,nil zq=K(c(Bq,Z,Jq))Bq,Jq=nil,nil C=c(nq,Z,Wq,Lq,eq,Q(zq))nq,Wq,Lq,eq,zq=nil,nil,nil,nil,nil Rq[bq]=C Rq,bq,C=nil,nil,nil Wq,bq=H[6],H[185]Rq=M[xq]C=Z[Wq]Wq=nil Wq=H[186]nq=C[Wq]C,Wq=nil,nil Lq,Bq,Wq,eq=0,305,0,840 C=c(nq,Z,Wq,eq,Lq,Bq)nq,Wq,eq,Lq,Bq=nil,nil,nil,nil,nil Rq[bq]=C Rq,bq,C=nil,nil,nil nq,bq=9142878>=8824328,H[160]Rq=M[xq]Rq[bq]=nq Rq,bq,nq=nil,nil,nil Rq=M[xq]nq,bq=11643069~=1527065,H[101]Rq[bq]=nq Rq,bq,nq=nil,nil,nil bq=H[18]Rq=M[xq]nq=15859759<=10324195 Rq[bq]=nq Rq,bq,nq=nil,nil,nil bq=M[xq]Rq=c(D,Z,bq)Rq,bq=nil,nil nq=H[28]bq=Z[nq]nq=nil nq=H[186]Rq=bq[nq]bq,nq=nil,nil nq=H[61]bq=c(Rq,Z,nq)Rq,nq=nil,nil Rq,eq=bq,H[97]Wq=Z[eq]nq=H[112]eq=nil eq=H[158]C=Wq[eq]Wq,eq=nil,nil Bq,Lq,eq=180,40,100 Wq=c(C,Z,eq,Lq,Bq)C,eq,Lq,Bq=nil,nil,nil,nil Rq[nq]=Wq Rq,nq,Wq=nil,nil,nil nq,C,Rq=H[93],1,bq Rq[nq]=C Rq,nq,C=nil,nil,nil Rq,C,nq=bq,.5,H[32]Rq[nq]=C Rq,nq,C=nil,nil,nil C=M[xq]nq,Rq=H[75],bq Rq[nq]=C Rq,nq,C=nil,nil,nil C=H[28]nq=Z[C]C=nil C=H[186]Rq=nq[C]nq,C=nil,nil C=H[146]nq=c(Rq,Z,C)Rq,C=nil,nil Lq,C=H[8],H[40]eq=Z[Lq]Rq=nq Lq=nil Lq=H[186]Wq=eq[Lq]eq,Lq=nil,nil Lq,Bq=0,15 eq=c(Wq,Z,Lq,Bq)Wq,Lq,Bq=nil,nil,nil Rq[C]=eq Rq,C,eq=nil,nil,nil Wq=M[xq]Rq,C=nq,H[75]Rq[C]=Wq Rq,C,Wq=nil,nil,nil Wq=H[28]C=Z[Wq]Wq=nil Wq=H[186]Rq=C[Wq]C,Wq=nil,nil Wq=H[187]C=c(Rq,Z,Wq)Rq,Wq=nil,nil Rq,Bq=C,H[6]Lq=Z[Bq]Wq=H[185]Bq=nil Bq=H[186]eq=Lq[Bq]Lq,Bq=nil,nil zq,Bq,Jq,Pq=0,1,0,40 Lq=c(eq,Z,Bq,zq,Jq,Pq)eq,Bq,zq,Jq,Pq=nil,nil,nil,nil,nil Rq[Wq]=Lq Rq,Wq,Lq=nil,nil,nil Rq,eq,Wq=C,1,H[87]Rq[Wq]=eq Rq,Wq,eq=nil,nil,nil Wq,eq,Rq=H[181],0,C Rq[Wq]=eq Rq,Wq,eq=nil,nil,nil eq,Rq,Wq=H[84],C,H[176]Rq[Wq]=eq Rq,Wq,eq=nil,nil,nil Wq,Bq=H[161],H[97]Lq=Z[Bq]Rq=C Bq=nil Bq=H[158]eq=Lq[Bq]Lq,Bq=nil,nil zq,Jq,Bq=255,255,255 Lq=c(eq,Z,Bq,zq,Jq)eq,Bq,zq,Jq=nil,nil,nil,nil Rq[Wq]=Lq Rq,Wq,Lq=nil,nil,nil zq,Rq=H[117],C Bq=Z[zq]Wq=H[120]zq=nil zq=H[120]Lq=Bq[zq]Bq,zq=nil,nil Bq=H[168]eq=Lq[Bq]Lq,Bq=nil,nil Rq[Wq]=eq Rq,Wq,eq=nil,nil,nil Rq,eq,Wq=C,14,H[115]Rq[Wq]=eq Rq,Wq,eq=nil,nil,nil eq=M[xq]Rq,Wq=C,H[75]Rq[Wq]=eq Rq,Wq,eq=nil,nil,nil Rq=nil Wq=a()M[Wq]=Rq Rq=nil Rq=M[pq]W=Rq and 6619216 or 14965847 Rq=nil else W=6622325 end end else if W<1397490.5 then if 1379087.5>W then if 1340541>W then pf=H[34]Xq=Z[pf]pf=nil pf=H[130]fq=Xq[pf]Xq,pf=nil,nil pf=-3 Xq=c(fq,Z,jq,pf)fq,pf=nil,nil fq=X(-5777)z=Xq==fq fq,Xq=nil,nil cq=z z=nil W=12176801 elseif W<1363336 then cq,z=h(jq,cq)W=cq and 8486748 or 12257487 else W=nil Eq=K()end else if W<1392562.5 then jq,fq=W,H[34]z=Z[fq]fq=nil fq=H[98]cq=z[fq]z,fq=nil,nil fq=H[15]z=c(cq,Z,Y,fq)cq,fq=nil,nil h,W=z,z and 8795182 or 9592685 z=nil else jq=nil jq=nil W=2188771 end end else if 1454011>W then if W<1406451 then h=H[183]Y=Z[h]h=nil h=X(-6017)Tq=Y[h]Y,h=nil,nil h=.5 jq=S(6990672,{N[1],N[2];x},Z)Y=c(Tq,Z,h,jq)Tq,Y,h,jq=nil,nil,nil,nil x=R(x)x=nil W=nil Eq=K()elseif 1427266>W then W=6622325 else W=Tq and 4126664 or 11952675 Tq=nil end else if W<1481327 then x=s[1]Tq=M[N[1]]Y=c(Tq,Z,x)Tq=nil jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[12]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 8294253 or 2711139 h=nil else Y=M[N[3]]W=Y and 11747551 or 7598785 Y=nil end end end end end else if 361094>W then if W>196213.5 then if W>258995 then if 311597.5>W then if 269713>W then cq=H[165]h=cq cq=nil cq=X(-6054)jq=cq cq=nil W=3395988 elseif 273606.5>W then x=G(6860632,{N[1];N[2]},Z)h=H[183]Y=Z[h]h=nil h=H[85]Tq=Y[h]Y,h=nil,nil h=1.5 Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil Tq=c(x,Z)Tq=nil h=H[183]Y=Z[h]h=nil h=H[85]Tq=Y[h]Y,h=nil,nil h=2 Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil Tq=c(x,Z)Tq=nil h=H[183]Y=Z[h]h=nil h=H[85]Tq=Y[h]Y,h=nil,nil h=5 Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil Tq=c(x,Z)Tq=nil h=H[183]Y=Z[h]h=nil h=H[85]Tq=Y[h]Y,h=nil,nil h=26 Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil h=M[N[3]]jq=H[75]Y=h[jq]h,jq=nil,nil W,Tq=Y and 16241043 or 4995669,Y Y=nil else Tq=M[N[5]]Y=c(Tq,Z)Tq,Y=nil,nil h=H[183]Y=Z[h]h=nil h=H[85]Tq=Y[h]Y,h=nil,nil h=2 Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil jq=H[75]h=M[N[3]]Y=h[jq]h,jq=nil,nil W,Tq=Y and 13032371 or 10745467,Y Y=nil end else if 353508.5>W then h,x,Tq=H[121],s[1],s[2]Y=M[N[1]]z=H[121]cq=Z[z]z=nil z=H[186]jq=cq[z]cq,z=nil,nil fq=H[76]z=x[fq]fq=nil cq=c(jq,Z,z)jq,z=nil,nil Y[h]=cq Y,h,cq=nil,nil,nil jq=H[183]h=Z[jq]jq=nil jq=H[85]Y=h[jq]h,jq=nil,nil jq=.1 h=c(Y,Z,jq)Y,h,jq=nil,nil,nil Y=not Tq W=Y and 11243821 or 3788214 Y=nil else W=Nq and 15838554 or 12418637 Nq=nil end end else if W<231888.5 then if W<210866.5 then x=nil x=nil W=nil Eq=K()elseif W<221725.5 then z=H[118]cq=x[z]h=W z=nil pf=H[117]Xq=Z[pf]pf=nil pf=H[118]fq=Xq[pf]Xq,pf=nil,nil Xq=H[64]z=fq[Xq]fq,Xq=nil,nil jq=cq==z z,cq=nil,nil W,Y=jq and 15363929 or 7110977,jq jq=nil else Tq=1042809>10820990 M[N[1]]=Tq Tq=nil W=10817439 end else if W<242523 then Tq=11 Eq=K(Tq)Tq=nil W=nil else Y=H[14]Tq=M[N[1]]x=Tq[Y]Tq,Y=nil,nil h=M[N[1]]Tq,jq=H[167],H[154]Y=h[jq]h,jq=nil,nil x[Tq]=Y x,Tq,Y=nil,nil,nil W=nil Eq=K()end end end else if 147788>W then if W<79735 then if 4211.5>W then x=1 Eq=K(x)x=nil W=nil elseif 40216.5>W then Y,jq,h,x=nil,nil,nil,nil x=M[N[5]]Tq=c(x,Z)x,Tq=nil,nil x=M[N[6]]Tq=c(x,Z)x,Tq=nil,nil W=nil Eq=K()else W=z and 16306227 or 9275580 z=nil end else if 115519.5>W then Eq=K()W=nil else Wf=H[34]dq=Z[Wf]Wf=nil Wf=H[98]Ef=dq[Wf]dq,Wf=nil,nil Wf=X(-5955)dq=c(Ef,Z,Y,Wf)Ef,Wf=nil,nil pf=dq dq=nil W=4201076 end end else if W<169890.5 then if W<150737 then W=z z=nil W=cq and 5443740 or 3424797 cq=nil elseif 156405>W then dq=H[176]Ef=pf[dq]dq=nil Wf,dq=H[52],H[43]dq=Ef[dq]dq=c(dq,Z,Ef,Wf)Ef,Wf=nil,nil Cq=dq dq=nil W=13761867 else W=h and 11730374 or 8150678 h=nil end else if W<182186.5 then dq=M[N[13]]cq,Wf=Xq,H[53]Ef=dq==Wf Wf,dq=nil,nil Cq,W=Ef,Ef and 5517084 or 9251612 Ef=nil else z=H[2]z=cq[z]z=c(z,Z,cq)z=nil W=9642769 end end end end else if 655723.5>W then if 486601.5>W then if 445844>W then if 378880>W then W=Tq and 15619362 or 4489984 Tq=nil elseif W<412256 then Wf=H[48]dq=Z[Wf]Wf=nil U=H[65]Nq=M[Cq]U=Nq[U]pq=K(c(U,Z,Nq))U,Nq=nil,nil Nq={c(dq,Z,Q(pq))}Kq,gq,Wf=Nq[2],Nq[3],Nq[1]Nq,dq,pq=nil,nil,nil W=1153001 else z=H[34]cq=Z[z]z=nil z=H[43]jq=cq[z]cq,z=nil,nil fq=H[66]z=x[fq]fq=nil fq=H[188]cq=c(jq,Z,z,fq)jq,z,fq=nil,nil,nil jq=H[84]h=cq or jq cq,jq=nil,nil Tq=h h=nil W=6424769 end else if 462757.5>W then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[89]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq=jq jq=nil W=5456829 else z,fq=x,nil cq=M[N[1]]cq[z]=fq cq,z,fq=nil,nil,nil W=6706719 end end else if 593768.5>W then if 510411.5>W then h=X(-5957)x=Z[h]h=nil h=c(x,Z,Y)x=nil W=h and 7479932 or 3416542 elseif W<550102 then Tq=M[N[2]]Y=H[182]x=Tq[Y]Tq,Y=nil,nil Tq=not x W=Tq and 905960 or 6199148 Tq=nil else Xq=H[75]fq=cq[Xq]Xq=nil z=fq fq=nil W=74352 end else if 618558>W then cq,jq=9628785>=4291187,H[125]h=M[N[6]]h[jq]=cq h,jq,cq=nil,nil,nil h={}jq=a()M[jq]=h h=nil cq=H[86]h=M[N[6]]fq=M[N[14]]Xq=X(-5816)z=fq[Xq]fq,Xq=nil,nil fq=H[145]fq=z[fq]Xq=F(7383707,{jq},Z)fq=c(fq,Z,z,Xq)z,Xq=nil,nil h[cq]=fq h,cq,fq=nil,nil,nil z=H[183]cq=Z[z]z=nil z=H[103]h=cq[z]cq,z=nil,nil z=F(7114166,{N[6],N[15];N[5],jq},Z)cq=c(h,Z,z)h,cq,z=nil,nil,nil jq=R(jq)jq=nil W=1599284 else x=M[N[1]]Tq=c(x,Z)x=nil M[N[2]]=Tq Tq=nil Tq=M[N[3]]x=#Tq Tq=nil Tq=x x=nil x=1 Y=x x=nil x=-1 h=x x=nil Tq=p(Tq)or q(H[37])x=0 Y=p(Y)or q(H[4])h=p(h)or q(H[157])jq=h<x x=nil x=Tq-h Tq=nil W=12048601 end end end else if W>746157 then if W<781569 then Y=M[N[1]]h=H[75]Tq=Y[h]Y,h=nil,nil x=Tq Tq=nil W=2151892 elseif 815227>W then x=M[N[1]]Tq,Y=H[49],100000 x[Tq]=Y x,Tq,Y=nil,nil,nil W=8212390 elseif W<821631.5 then jq=H[84]h=Tq~=jq jq=nil W=h and 7594276 or 16421233 h=nil else jq=H[108]h=x==jq jq=nil W=h and 16640461 or 14778441 h=nil end else if W>687470 then if 716476.5>W then h=6828184>10235399 Eq=K(h)h=nil W=nil else Tq=nil M[N[1]]=Tq Tq=nil W=14816403 end else if 673069>W then gq=H[21]Kq=Z[gq]pf=Xq gq=nil gq=H[92]Wf=Kq[gq]Kq,gq=nil,nil gq=x[pf]Kq=c(Wf,Z,fq,gq)Wf,Kq,gq=nil,nil,nil pf=nil pf=nil W=3928368 elseif 678568.5>W then sf=M[dq]T=H[182]xq=M[Y]y=xq[T]xq,T=nil,nil xq,T=X(-6073),H[169]xq=y[xq]xq=c(xq,Z,y,T)y,T=nil,nil T=H[145]T=xq[T]y=K(c(T,Z,xq,kq))T,xq=nil,nil wq=c(sf,Z,Q(y))sf,wq,y=nil,nil,nil W=5697077 else x,h=s[1],H[34]Y=Z[h]h=nil h=H[43]Tq=Y[h]Y,h=nil,nil h=X(-5915)Y=c(Tq,Z,x,h)Tq,h=nil,nil W=Y and 3448918 or 8813587 Y=nil end end end end end end else if W>2615593 then if 3240268.5>W then if W<3000960.5 then if W>2763511.5 then if W>2932854.5 then if 2980551>W then h=H[71]h=x[h]jq=X(-6065)h=c(h,Z,x,jq)jq=nil Y=not h h=nil Tq=Y Y=nil W=8097391 else jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[44]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 15490498 or 10108186 h=nil end else if W<2806791 then W=Tq and 2192081 or 5005255 Tq=nil elseif 2867446>W then Cq,Wf=W,H[34]dq=Z[Wf]Wf=nil Wf=H[98]Ef=dq[Wf]dq,Wf=nil,nil Wf=X(-5912)dq=c(Ef,Z,Y,Wf)Ef,Wf=nil,nil pf,W=dq,dq and 4840813 or 12587645 dq=nil else h,jq=Tq(Y,h)W=h and 13280661 or 14209734 end end else if W<2708314.5 then if W<2635868.5 then W=824928 elseif W<2676911 then jq,cq=H[122],H[25]jq=x[jq]jq=c(jq,Z,x,cq)cq=nil h=not jq jq=nil Y=h h=nil W=1091235 else z,fq,Xq=nil,nil,nil W=2349789 end else if W<2730571.5 then jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[82]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 13364952 or 6019025 h=nil else Cq=M[Xq]pf=Cq Cq=nil W=11126246 end end end else if W<3098681 then if W>3070852 then if 3084063.5>W then gq=H[72]Kq=Z[gq]gq=nil U=H[107]pq=Z[U]U=nil U=c(pq,Z)pq=nil pq=H[80]Nq=U[pq]U,pq=nil,nil gq=c(Kq,Z,Nq)Kq,Nq=nil,nil Kq=H[129]Wf=gq==Kq Kq,gq=nil,nil dq=Wf Wf=nil W=14450727 else Eq=K()W=nil end else if W<3035738.5 then dq=H[34]Ef=Z[dq]dq=nil dq=H[98]Cq=Ef[dq]Ef,dq=nil,nil dq=X(-5818)Ef=c(Cq,Z,z,dq)Cq,dq=nil,nil Xq=Ef Ef=nil W=2381913 elseif 3065985>W then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[174]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq,W=jq,jq and 11818865 or 8674499 jq=nil else Cq=H[16]pf=jq[Cq]Cq=nil Cq=X(-5910)Xq=pf==Cq Cq,pf=nil,nil z=Xq Xq=nil W=13101307 end end else if W<3117774 then Tq=nil Tq=nil W=1367420 elseif W<3179782 then jq=H[28]h=Z[jq]jq=nil jq=H[186]Y=h[jq]h,jq=nil,nil jq=H[81]h=c(Y,Z,jq)Y,jq=nil,nil Tq=h h=nil W=3555184 elseif W<3230370.5 then Tq=M[N[1]]Y=H[90]x=Tq[Y]Tq,Y=nil,nil Tq=M[N[2]]Y,z=H[144],H[117]cq=Z[z]z=nil z=H[144]jq=cq[z]cq,z=nil,nil cq=H[156]h=jq[cq]jq,cq=nil,nil Tq[Y]=h Tq,Y,h=nil,nil,nil Tq=M[N[3]]Y,z=H[171],H[117]cq=Z[z]z=nil z=H[171]jq=cq[z]cq,z=nil,nil cq=X(-5874)h=jq[cq]jq,cq=nil,nil Tq[Y]=h Tq,Y,h=nil,nil,nil Y,h=H[24],.5 Tq=M[N[4]]Tq[Y]=h Tq,Y,h=nil,nil,nil h,Y=.5,H[70]Tq=M[N[4]]Tq[Y]=h Tq,Y,h=nil,nil,nil h=H[183]Y=Z[h]h=nil h=H[85]Tq=Y[h]Y,h=nil,nil h=.05 Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil Tq=M[N[5]]h,Y=8063199>=11460790,H[153]Tq[Y]=h Tq,Y,h=nil,nil,nil Y,cq=H[121],H[121]Tq=M[N[5]]jq=Z[cq]cq=nil cq=H[186]h=jq[cq]jq,cq=nil,nil Xq=H[116]fq=Z[Xq]Xq=nil Xq=H[186]z=fq[Xq]fq,Xq=nil,nil pf,Xq,Cq=6,0,0 fq=c(z,Z,Xq,pf,Cq)z,Xq,pf,Cq=nil,nil,nil,nil cq=x+fq fq=nil jq=c(h,Z,cq,x)h,cq=nil,nil Tq[Y]=jq Tq,Y,jq=nil,nil,nil h=H[183]Y=Z[h]h=nil h=H[85]Tq=Y[h]Y,h=nil,nil h=.15 Y=c(Tq,Z,h)Tq,Y,h=nil,nil,nil h=4726147<6952011 Tq=M[N[5]]Y=H[153]Tq[Y]=h Tq,Y,h=nil,nil,nil cq=H[121]Tq=M[N[5]]jq=Z[cq]Y=H[121]cq=nil cq=H[186]h=jq[cq]jq,cq=nil,nil Xq=H[116]fq=Z[Xq]Xq=nil Xq=H[186]z=fq[Xq]fq,Xq=nil,nil pf,Cq,Xq=1.5,3,0 fq=c(z,Z,Xq,pf,Cq)z,Xq,pf,Cq=nil,nil,nil,nil cq=x+fq fq=nil jq=c(h,Z,cq,x)h,cq=nil,nil Tq[Y]=jq Tq,Y,jq=nil,nil,nil Tq=M[N[6]]h,Y=12,X(-5822)Y=Tq[Y]Y=c(Y,Z,Tq,x,h)Tq,h=nil,nil h=H[56]Tq=Z[h]h=nil z={c(Tq,Z,Y)}h,cq,jq=z[1],z[3],z[2]z,Tq=nil,nil W=1359252 else W=h and 429172 or 12210394 h=nil end end end else if W<3429515.5 then if W<3376915.5 then if 3288001>W then if 3262467.5>W then W=x and 9256212 or 12496361 x=nil elseif W<3280743 then z,fq=jq(cq,z)W=z and 4923551 or 4602367 else cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[89]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq=jq jq=nil W=15859030 end else if W<3325617.5 then cq=H[174]h=cq cq=nil cq=X(-5988)jq=cq cq=nil W=5930888 else jq=M[N[2]]cq=X(-5985)h=jq[cq]jq,cq=nil,nil jq=a()M[jq]=h h=nil cq=M[jq]h,W=cq,cq and 4948329 or 1237498 cq=nil end end else if W<3409509.5 then if 3397687>W then W=11406529 elseif W<3400931.5 then x=a()jq=H[127]M[x]=s[1]h=H[122]Y=M[x]h=Y[h]h=c(h,Z,Y,jq)Y,jq=nil,nil Tq=not h h=nil W=Tq and 5578381 or 9445245 Tq=nil else jq,Tq=H[97],H[29]x=M[N[2]]h=Z[jq]jq=nil jq=H[158]Y=h[jq]h,jq=nil,nil cq,z,jq=50,255,150 h=c(Y,Z,jq,cq,z)Y,jq,cq,z=nil,nil,nil,nil x[Tq]=h x,Tq,h=nil,nil,nil jq,Tq=H[97],H[161]x=M[N[2]]h=Z[jq]jq=nil jq=H[158]Y=h[jq]h,jq=nil,nil z,jq,cq=255,255,255 h=c(Y,Z,jq,cq,z)Y,jq,cq,z=nil,nil,nil,nil x[Tq]=h x,Tq,h=nil,nil,nil x=M[N[2]]Tq,Y=H[176],X(-5940)x[Tq]=Y x,Tq,Y=nil,nil,nil x=M[N[3]]Tq=c(x,Z)x,Tq=nil,nil W=10380674 end else if 3420669.5>W then h=nil h=nil W=1498503 else pf,z=H[34],W Xq=Z[pf]pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil pf=H[163]Xq=c(fq,Z,Y,pf)fq,pf=nil,nil W,cq=Xq and 10046107 or 9124627,Xq Xq=nil end end end else if W<3528310.5 then if 3489116>W then if 3441576>W then dq=nil dq=nil Nq=nil Nq=nil W=1153001 elseif W<3463947 then Y=M[N[1]]Tq=not Y Y=nil W=Tq and 11195501 or 3691481 Tq=nil else h=not x Y,W=h,h and 1091235 or 2648332 h=nil end else if W<3508747.5 then x=s[1]Y=M[N[1]]Tq=x==Y Y=nil W=Tq and 14059782 or 14816403 Tq=nil else z=X(-6062)cq=Tq==z z=nil W=cq and 13875014 or 16188983 cq=nil end end else if 3546783>W then Eq=K()W=nil elseif 3614464.5>W then h=H[77]jq=M[N[1]]Y=Tq Y[h]=jq Y,h,jq=nil,nil,nil h,jq,Y=H[75],x,Tq Y[h]=jq Y,h,jq=nil,nil,nil jq=H[21]h=Z[jq]jq=nil jq=H[92]Y=h[jq]h,jq=nil,nil jq=M[N[2]]h=c(Y,Z,jq,Tq)Y,h,jq=nil,nil,nil Eq=K(Tq)W=nil elseif 3682613>W then Y,Tq=X(-6066),H[99]x=M[N[2]]Tq=x[Tq]Tq=c(Tq,Z,x,Y)x,Y=nil,nil W,x=Tq and 13298218 or 6890251,Tq else W=8813587 end end end end else if W>2312326.5 then if W<2436920.5 then if W<2377166 then if W<2348624 then if 2330361>W then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[79]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq,W=jq,jq and 2777019 or 3734474 jq=nil elseif W<2346839.5 then Wf=X(-5849)dq=M[Tq]Ef=dq[Wf]dq,Wf=nil,nil dq=X(-5774)dq=Ef[dq]dq=c(dq,Z,Ef)Ef=nil Cq=dq dq=nil W=12143364 else x=s[1]Tq=M[N[1]]cq=M[N[1]]Y=x jq=cq[x]cq=nil h=not jq jq=nil Tq[Y]=h Tq,Y,h=nil,nil,nil Y=M[N[1]]Tq=Y[x]Y=nil h=M[N[2]]Y=h[x]h=nil W=Y and 3744176 or 824928 end else if W<2362888.5 then x=nil x=nil Y=nil Y=nil Tq=nil Tq=nil h=nil h=nil jq=nil jq=nil W=nil Eq=K()else h=H[28]Y=Z[h]h=nil h=H[186]Tq=Y[h]Y,h=nil,nil h=X(-6050)Y=c(Tq,Z,h)Tq,h=nil,nil h=H[16]Tq,jq=Y,H[189]Tq[h]=jq Tq,h,jq=nil,nil,nil Tq,z,h=Y,H[97],X(-5909)cq=Z[z]z=nil z=H[158]jq=cq[z]cq,z=nil,nil Xq,z,fq=0,255,0 cq=c(jq,Z,z,fq,Xq)jq,z,fq,Xq=nil,nil,nil,nil Tq[h]=cq Tq,h,cq=nil,nil,nil Tq,h,z=Y,X(-5951),H[97]cq=Z[z]z=nil z=H[158]jq=cq[z]cq,z=nil,nil Xq,z,fq=0,255,0 cq=c(jq,Z,z,fq,Xq)jq,z,fq,Xq=nil,nil,nil,nil Tq[h]=cq Tq,h,cq=nil,nil,nil Tq,h,jq=Y,X(-5892),.5 Tq[h]=jq Tq,h,jq=nil,nil,nil h,jq,Tq=X(-5921),0,Y Tq[h]=jq Tq,h,jq=nil,nil,nil Tq,h,jq=Y,H[173],x Tq[h]=jq Tq,h,jq=nil,nil,nil h,Tq,jq=H[75],Y,x Tq[h]=jq Tq,h,jq=nil,nil,nil jq=H[21]h=Z[jq]jq=nil jq=H[92]Tq=h[jq]h,jq=nil,nil jq=M[N[1]]h=c(Tq,Z,jq,Y)Tq,h,jq=nil,nil,nil x=nil x=nil Y=nil Y=nil W=nil Eq=K()end end else if W<2396331.5 then if 2380128.5>W then x=M[N[1]]Tq,Y=H[18],10648494<=4223010 x[Tq]=Y x,Tq,Y=nil,nil,nil Y,Tq=16231473>=15097792,H[18]x=M[N[2]]x[Tq]=Y x,Tq,Y=nil,nil,nil W=nil Eq=K()elseif 2387987>W then W=pf pf=nil fq=Xq Xq=nil W=8658953 else W=cq and 13669205 or 5114597 cq=nil end else if 2412134.5>W then Tq=H[148]x=M[N[1]]Y=M[N[2]]x[Tq]=Y x,Tq,Y=nil,nil,nil Eq=K()W=nil else fq=H[34]z=Z[fq]fq=nil fq=H[98]cq=z[fq]z,fq=nil,nil fq=H[163]z=c(cq,Z,Y,fq)cq,fq=nil,nil h=z z=nil W=13971910 end end end else if 2562593>W then if W<2478174 then if 2454992>W then Tq,Y=H[100],H[73]Tq=x[Tq]Tq=c(Tq,Z,x,Y)Y=nil W=Tq and 9665117 or 7878776 Tq=nil elseif 2467964>W then W=Tq and 4438946 or 11448769 Tq=nil else pq=6483824>2325832 Eq=K(pq)pq=nil W=nil end else if 2511883.5>W then Tq=M[N[4]]Y=c(Tq,Z)Tq,Y=nil,nil W=741295 else W=z z=nil W=cq and 4300514 or 268159 cq=nil end end else if W<2594842.5 then x=M[N[1]]Y=M[N[2]]Tq=H[171]x[Tq]=Y x,Tq,Y=nil,nil,nil W=nil Eq=K()elseif W<2606627.5 then cq=H[147]h=cq cq=nil cq=X(-5845)jq=cq cq=nil W=8790501 elseif 2607500>W then Xq,pf=z(fq,Xq)W=Xq and 12133549 or 8003930 else Gq=H[28]aq=Z[Gq]Gq=nil Gq=H[186]xq=aq[Gq]aq,Gq=nil,nil Gq=H[5]aq=c(xq,Z,Gq)xq,Gq=nil,nil Gq,xq,Sq=H[16],aq,X(-5885)xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil xq,Gq,Rq=aq,H[185],H[6]o=Z[Rq]Rq=nil Rq=H[186]Sq=o[Rq]o,Rq=nil,nil Rq,bq,C,nq=0,26,22,0 o=c(Sq,Z,Rq,bq,nq,C)Sq,Rq,bq,nq,C=nil,nil,nil,nil,nil xq[Gq]=o xq,Gq,o=nil,nil,nil xq,Rq=aq,H[6]o=Z[Rq]Gq=H[90]Rq=nil Rq=H[186]Sq=o[Rq]o,Rq=nil,nil C,bq,Rq,nq=7,-10,1,0 o=c(Sq,Z,Rq,bq,nq,C)Sq,Rq,bq,nq,C=nil,nil,nil,nil,nil xq[Gq]=o xq,Gq,o=nil,nil,nil xq,Gq,Rq=aq,H[177],H[179]o=Z[Rq]Rq=nil Rq=H[186]Sq=o[Rq]o,Rq=nil,nil bq,Rq=0,1 o=c(Sq,Z,Rq,bq)Sq,Rq,bq=nil,nil,nil xq[Gq]=o xq,Gq,o=nil,nil,nil xq,Rq=aq,H[97]o=Z[Rq]Gq=H[29]Rq=nil Rq=H[158]Sq=o[Rq]o,Rq=nil,nil Rq,bq,nq=35,20,50 o=c(Sq,Z,Rq,bq,nq)Sq,Rq,bq,nq=nil,nil,nil,nil xq[Gq]=o xq,Gq,o=nil,nil,nil Gq,xq,Rq=H[161],aq,H[97]o=Z[Rq]Rq=nil Rq=H[158]Sq=o[Rq]o,Rq=nil,nil bq,Rq,nq=150,200,255 o=c(Sq,Z,Rq,bq,nq)Sq,Rq,bq,nq=nil,nil,nil,nil xq[Gq]=o xq,Gq,o=nil,nil,nil Gq,Sq,xq=H[176],H[134],aq xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil xq,bq,Gq=aq,H[117],H[120]Rq=Z[bq]bq=nil bq=H[120]o=Rq[bq]Rq,bq=nil,nil Rq=H[168]Sq=o[Rq]o,Rq=nil,nil xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil Sq,xq,Gq=13,aq,H[115]xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil Sq,Gq,xq=9649357>=11057482,H[184],aq xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil Gq,Sq,xq=H[67],5,aq xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil Sq=M[y]Gq,xq=H[75],aq xq[Gq]=Sq xq,Gq,Sq=nil,nil,nil Sq=H[28]Gq=Z[Sq]Sq=nil Sq=H[186]xq=Gq[Sq]Gq,Sq=nil,nil Sq=H[146]Gq=c(xq,Z,Sq)xq,Sq=nil,nil xq,bq,Sq=Gq,H[8],H[40]Rq=Z[bq]bq=nil bq=H[186]o=Rq[bq]Rq,bq=nil,nil nq,bq=6,0 Rq=c(o,Z,bq,nq)o,bq,nq=nil,nil,nil xq[Sq]=Rq xq,Sq,Rq=nil,nil,nil xq,o,Sq=Gq,aq,H[75]xq[Sq]=o xq,Sq,o=nil,nil,nil o=H[28]Sq=Z[o]o=nil o=H[186]xq=Sq[o]Sq,o=nil,nil o=H[61]Sq=c(xq,Z,o)xq,o=nil,nil o,nq=H[112],H[97]bq=Z[nq]xq=Sq nq=nil nq=H[158]Rq=bq[nq]bq,nq=nil,nil Wq,nq,C=180,100,40 bq=c(Rq,Z,nq,C,Wq)Rq,nq,C,Wq=nil,nil,nil,nil xq[o]=bq xq,o,bq=nil,nil,nil Rq,xq,o=1,Sq,H[93]xq[o]=Rq xq,o,Rq=nil,nil,nil Rq,xq,o=.4,Sq,H[32]xq[o]=Rq xq,o,Rq=nil,nil,nil o,Rq,xq=H[75],aq,Sq xq[o]=Rq xq,o,Rq=nil,nil,nil Rq=H[28]o=Z[Rq]Rq=nil Rq=H[186]xq=o[Rq]o,Rq=nil,nil Rq=H[111]o=c(xq,Z,Rq)xq,Rq=nil,nil Rq,xq,bq=H[16],o,X(-6057)xq[Rq]=bq xq,Rq,bq=nil,nil,nil C,xq,Rq=H[6],o,H[185]nq=Z[C]C=nil C=H[186]bq=nq[C]nq,C=nil,nil Wq,Lq,eq,C=0,-28,1,1 nq=c(bq,Z,C,Wq,eq,Lq)bq,C,Wq,eq,Lq=nil,nil,nil,nil,nil xq[Rq]=nq xq,Rq,nq=nil,nil,nil Rq,C,xq=H[90],H[6],o nq=Z[C]C=nil C=H[186]bq=nq[C]nq,C=nil,nil eq,Lq,C,Wq=0,28,0,0 nq=c(bq,Z,C,Wq,eq,Lq)bq,C,Wq,eq,Lq=nil,nil,nil,nil,nil xq[Rq]=nq xq,Rq,nq=nil,nil,nil Rq,xq,bq=H[87],o,1 xq[Rq]=bq xq,Rq,bq=nil,nil,nil xq=o bq=M[y]Rq=H[75]xq[Rq]=bq xq,Rq,bq=nil,nil,nil xq=o M[b]=xq xq=nil bq=H[28]Rq=Z[bq]bq=nil bq=H[186]xq=Rq[bq]Rq,bq=nil,nil bq=H[111]Rq=c(xq,Z,bq)xq,bq=nil,nil xq=a()M[xq]=Rq Rq=nil nq,bq=X(-5878),H[16]Rq=M[xq]Rq[bq]=nq Rq,bq,nq=nil,nil,nil bq=H[185]Rq=M[xq]Wq=H[6]C=Z[Wq]Wq=nil Wq=H[186]nq=C[Wq]C,Wq=nil,nil Lq,Wq,Bq,eq=0,0,62,62 C=c(nq,Z,Wq,eq,Lq,Bq)nq,Wq,eq,Lq,Bq=nil,nil,nil,nil,nil Rq[bq]=C Rq,bq,C=nil,nil,nil bq,Wq=H[177],H[179]Rq=M[xq]C=Z[Wq]Wq=nil Wq=H[186]nq=C[Wq]C,Wq=nil,nil eq,Wq=1,1 C=c(nq,Z,Wq,eq)nq,Wq,eq=nil,nil,nil Rq[bq]=C Rq,bq,C=nil,nil,nil Wq=H[6]Rq=M[xq]bq=H[90]C=Z[Wq]Wq=nil Wq=H[186]nq=C[Wq]C,Wq=nil,nil Bq=H[95]Lq=Z[Bq]Wq=1 Bq=nil Bq=H[135]eq=Lq[Bq]Lq,Bq=nil,nil zq=-15 Jq=M[d]Bq=zq*Jq Jq,zq=nil,nil Lq=c(eq,Z,Bq)eq,Bq=nil,nil eq,Jq=1,H[95]zq=Z[Jq]Jq=nil Jq=H[135]Bq=zq[Jq]zq,Jq=nil,nil Pq=-15 Oq=M[d]Jq=Pq*Oq Oq,Pq=nil,nil zq=K(c(Bq,Z,Jq))Bq,Jq=nil,nil C=c(nq,Z,Wq,Lq,eq,Q(zq))nq,Wq,Lq,eq,zq=nil,nil,nil,nil,nil Rq[bq]=C Rq,bq,C=nil,nil,nil bq=H[87]Rq=M[xq]nq=1 Rq[bq]=nq Rq,bq,nq=nil,nil,nil bq,nq=H[18],1668070>=5212197 Rq=M[xq]Rq[bq]=nq Rq,bq,nq=nil,nil,nil Rq=M[xq]nq=M[wq]bq=H[75]Rq[bq]=nq Rq,bq,nq=nil,nil,nil bq=M[xq]Rq=c(D,Z,bq)Rq,bq=nil,nil nq=H[28]bq=Z[nq]nq=nil nq=H[186]Rq=bq[nq]bq,nq=nil,nil nq=H[5]bq=c(Rq,Z,nq)Rq,nq=nil,nil C,nq,Rq=X(-6001),H[16],bq Rq[nq]=C Rq,nq,C=nil,nil,nil Rq,eq,nq=bq,H[6],H[185]Wq=Z[eq]eq=nil eq=H[186]C=Wq[eq]Wq,eq=nil,nil Lq,zq,Bq,eq=0,0,1,1 Wq=c(C,Z,eq,Lq,Bq,zq)C,eq,Lq,Bq,zq=nil,nil,nil,nil,nil Rq[nq]=Wq Rq,nq,Wq=nil,nil,nil nq,Rq,eq=H[29],bq,H[97]Wq=Z[eq]eq=nil eq=H[158]C=Wq[eq]Wq,eq=nil,nil Lq,Bq,eq=5,25,15 Wq=c(C,Z,eq,Lq,Bq)C,eq,Lq,Bq=nil,nil,nil,nil Rq[nq]=Wq Rq,nq,Wq=nil,nil,nil C,nq,Rq=.15,H[87],bq Rq[nq]=C Rq,nq,C=nil,nil,nil nq,C,Rq=X(-5761),15417920<16359017,bq Rq[nq]=C Rq,nq,C=nil,nil,nil nq,Rq,C=H[176],bq,X(-5848)Rq[nq]=C Rq,nq,C=nil,nil,nil Rq,eq=bq,H[97]Wq=Z[eq]nq=H[161]eq=nil eq=H[158]C=Wq[eq]Wq,eq=nil,nil eq,Lq,Bq=255,255,255 Wq=c(C,Z,eq,Lq,Bq)C,eq,Lq,Bq=nil,nil,nil,nil Rq[nq]=Wq Rq,nq,Wq=nil,nil,nil nq,Lq,Rq=H[120],H[117],bq eq=Z[Lq]Lq=nil Lq=H[120]Wq=eq[Lq]eq,Lq=nil,nil eq=H[168]C=Wq[eq]Wq,eq=nil,nil Rq[nq]=C Rq,nq,C=nil,nil,nil Rq,nq,C=bq,H[115],15 Rq[nq]=C Rq,nq,C=nil,nil,nil nq,Rq,C=H[184],bq,2724315>=9315334 Rq[nq]=C Rq,nq,C=nil,nil,nil nq,Rq=H[75],bq C=M[xq]Rq[nq]=C Rq,nq,C=nil,nil,nil C=H[28]nq=Z[C]C=nil C=H[186]Rq=nq[C]nq,C=nil,nil C=H[146]nq=c(Rq,Z,C)Rq,C=nil,nil Lq=H[8]eq=Z[Lq]Rq,C=nq,H[40]Lq=nil Lq=H[186]Wq=eq[Lq]eq,Lq=nil,nil Lq,Bq=0,12 eq=c(Wq,Z,Lq,Bq)Wq,Lq,Bq=nil,nil,nil Rq[C]=eq Rq,C,eq=nil,nil,nil Wq,Rq,C=bq,nq,H[75]Rq[C]=Wq Rq,C,Wq=nil,nil,nil Wq=H[28]C=Z[Wq]Wq=nil Wq=H[186]Rq=C[Wq]C,Wq=nil,nil Wq=H[61]C=c(Rq,Z,Wq)Rq,Wq=nil,nil Rq,Wq,Bq=C,H[112],H[97]Lq=Z[Bq]Bq=nil Bq=H[158]eq=Lq[Bq]Lq,Bq=nil,nil zq,Bq,Jq=40,100,180 Lq=c(eq,Z,Bq,zq,Jq)eq,Bq,zq,Jq=nil,nil,nil,nil Rq[Wq]=Lq Rq,Wq,Lq=nil,nil,nil eq,Rq,Wq=1.5,C,H[93]Rq[Wq]=eq Rq,Wq,eq=nil,nil,nil eq,Rq,Wq=bq,C,H[75]Rq[Wq]=eq Rq,Wq,eq=nil,nil,nil Wq=H[109]Rq=aq[Wq]Wq=nil Wq=H[145]eq=l(13361036,{y,xq},Z)Wq=Rq[Wq]Wq=c(Wq,Z,Rq,eq)Wq,Rq,eq=nil,nil,nil eq=l(2378344,{xq,y},Z)Wq=M[xq]Rq=c(sf,Z,Wq,bq,eq)Rq,Wq,eq=nil,nil,nil aq=nil aq=nil Gq=nil Gq=nil Sq=nil Sq=nil o=nil o=nil xq=R(xq)xq=nil bq=nil bq=nil nq=nil nq=nil C=nil C=nil W=1594723 end end end else if W>2130883.5 then if W>2181194 then if 2208101.5>W then if 2189611>W then z=H[183]cq=Z[z]z=nil z=H[85]jq=cq[z]cq,z=nil,nil z=.5 cq=c(jq,Z,z)jq,cq,z=nil,nil,nil W=13820886 elseif 2191266>W then jq=H[97]h=Z[jq]jq=nil jq=H[158]Tq=h[jq]h,jq=nil,nil cq,jq,z=175,212,55 h=K(c(Tq,Z,jq,cq,z))Tq,jq,cq,z=nil,nil,nil,nil Eq=K(Q(h))h=nil W=nil else Tq=98 Eq=K(Tq)Tq=nil W=nil end else if W<2267136.5 then W=nil Eq=K(z)else W=Tq and 228562 or 10817439 Tq=nil end end else if W<2159578 then if 2143524.5>W then W=Cq Cq=nil fq=pf pf=nil W=5066844 elseif 2154473.5>W then W=x and 14277942 or 9986909 x=nil else jq=H[118]h=x[jq]jq=nil fq=H[117]z=Z[fq]fq=nil fq=H[118]cq=z[fq]z,fq=nil,nil z=H[114]jq=cq[z]cq,z=nil,nil Y=h==jq jq,h=nil,nil Tq=Y Y=nil W=15149040 end else if W<2167859 then W=6622325 else h=M[N[10]]jq=c(h,Z)h,jq=nil,nil W=2162101 end end end else if W<1919394.5 then if 1688509>W then if 1609849>W then Xq=H[66]fq=h[Xq]Xq=nil Xq=H[84]z=fq~=Xq Xq,fq=nil,nil jq=z z=nil W=16337059 elseif 1647746>W then x=a()M[x]=s[1]Y,Tq,cq=s[3],s[2],H[28]jq=Z[cq]cq=nil cq=H[186]h=jq[cq]jq,cq=nil,nil cq=H[5]jq=c(h,Z,cq)h,cq=nil,nil Xq,cq=H[6],H[185]fq=Z[Xq]h=jq Xq=nil Xq=H[186]z=fq[Xq]fq,Xq=nil,nil Cq,pf,Xq,Ef=0,190,0,40 fq=c(z,Z,Xq,pf,Cq,Ef)z,Xq,pf,Cq,Ef=nil,nil,nil,nil,nil h[cq]=fq h,cq,fq=nil,nil,nil h,cq,Xq=jq,H[29],H[97]fq=Z[Xq]Xq=nil Xq=H[158]z=fq[Xq]fq,Xq=nil,nil pf,Cq,Xq=20,50,35 fq=c(z,Z,Xq,pf,Cq)z,Xq,pf,Cq=nil,nil,nil,nil h[cq]=fq h,cq,fq=nil,nil,nil h,cq,z=jq,H[87],0 h[cq]=z h,cq,z=nil,nil,nil h,cq,z=jq,H[176],Tq h[cq]=z h,cq,z=nil,nil,nil h,cq,Xq=jq,H[161],H[97]fq=Z[Xq]Xq=nil Xq=H[158]z=fq[Xq]fq,Xq=nil,nil pf,Xq,Cq=150,200,255 fq=c(z,Z,Xq,pf,Cq)z,Xq,pf,Cq=nil,nil,nil,nil h[cq]=fq h,cq,fq=nil,nil,nil cq,pf=H[120],H[117]Xq=Z[pf]h=jq pf=nil pf=H[120]fq=Xq[pf]Xq,pf=nil,nil Xq=H[168]z=fq[Xq]fq,Xq=nil,nil h[cq]=z h,cq,z=nil,nil,nil z,cq,h=16,H[115],jq h[cq]=z h,cq,z=nil,nil,nil h,cq,z=jq,H[33],Y h[cq]=z h,cq,z=nil,nil,nil h=jq z=M[N[1]]cq=H[75]h[cq]=z h,cq,z=nil,nil,nil z=H[28]cq=Z[z]z=nil z=H[186]h=cq[z]cq,z=nil,nil z=H[146]cq=c(h,Z,z)h,z=nil,nil pf=H[8]h=cq Xq=Z[pf]z=H[40]pf=nil pf=H[186]fq=Xq[pf]Xq,pf=nil,nil pf,Cq=0,8 Xq=c(fq,Z,pf,Cq)fq,pf,Cq=nil,nil,nil h[z]=Xq h,z,Xq=nil,nil,nil h,z,fq=cq,H[75],jq h[z]=fq h,z,fq=nil,nil,nil fq=jq h=M[N[2]]z=M[x]h[z]=fq h,z,fq=nil,nil,nil z=H[109]h=jq[z]z=nil fq=v(11086812,{x,N[3];N[4]},Z)z=H[145]z=h[z]z=c(z,Z,h,fq)z,h,fq=nil,nil,nil x=R(x)x=nil Tq=nil Tq=nil Y=nil Y=nil jq=nil jq=nil cq=nil cq=nil Eq=K()W=nil else h,jq=Tq(Y,h)W=h and 5814223 or 4114389 end else if W<1796671 then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[31]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq=jq jq=nil W=9629720 else Y=H[86]Tq=M[N[3]]x=Tq[Y]Tq,Y=nil,nil Tq=H[45]Tq=x[Tq]Tq=c(Tq,Z,x)Tq,x=nil,nil Tq,Y=H[86],nil x=M[N[3]]x[Tq]=Y x,Tq,Y=nil,nil,nil W=1529399 end end else if W<2059442 then if W<1975346.5 then Y=10049496<=8986959 x=M[N[1]]Tq=H[18]x[Tq]=Y x,Tq,Y=nil,nil,nil x=M[N[2]]Y,Tq=4135483<12000030,H[18]x[Tq]=Y x,Tq,Y=nil,nil,nil Eq=K()W=nil elseif W<2015859.5 then cq=H[44]h=cq cq=nil cq=X(-5867)jq=cq cq=nil W=8790501 else jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[113]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 5021192 or 6217456 h=nil end else if 2109012>W then W=h and 15234675 or 13736408 h=nil else Ef=H[34]Cq=Z[Ef]Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=X(-5855)Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil fq=Cq Cq=nil W=14672652 end end end end end end end else if W>5678824.5 then if 6890601.5>W then if W<6171247.5 then if W<5933154.5 then if 5839552>W then if 5802242>W then if 5723972.5>W then xq=H[28]sf=v(13129100,{dq;cq},Z)y=Z[xq]xq=nil xq=H[186]wq=y[xq]y,xq=nil,nil xq=H[88]y=c(wq,Z,xq)wq,xq=nil,nil wq=a()M[wq]=y y=nil T,xq=H[141],H[16]y=M[wq]y[xq]=T y,xq,T=nil,nil,nil y=M[wq]T,xq=10931931>=12898189,X(-6019)y[xq]=T y,xq,T=nil,nil,nil xq=H[75]y=M[wq]T=M[Cq]y[xq]=T y,xq,T=nil,nil,nil T=H[28]xq=Z[T]T=nil T=H[186]y=xq[T]xq,T=nil,nil T=H[111]xq=c(y,Z,T)y,T=nil,nil y=a()M[y]=xq xq=nil uq=X(-5891)xq=M[y]T=H[16]xq[T]=uq xq,T,uq=nil,nil,nil xq=M[y]uq=M[wq]T=H[75]xq[T]=uq xq,T,uq=nil,nil,nil T,aq=H[29],H[97]xq=M[y]b=Z[aq]aq=nil aq=H[158]uq=b[aq]b,aq=nil,nil aq,Sq,Gq=15,25,5 b=c(uq,Z,aq,Gq,Sq)uq,aq,Gq,Sq=nil,nil,nil,nil xq[T]=b xq,T,b=nil,nil,nil xq=M[y]T,uq=H[87],.3 xq[T]=uq xq,T,uq=nil,nil,nil xq=M[y]uq,T=0,H[181]xq[T]=uq xq,T,uq=nil,nil,nil xq=M[y]aq=H[179]b=Z[aq]T=H[177]aq=nil aq=H[186]uq=b[aq]b,aq=nil,nil aq,Gq=1,1 b=c(uq,Z,aq,Gq)uq,aq,Gq=nil,nil,nil xq[T]=b xq,T,b=nil,nil,nil aq=H[6]xq=M[y]b=Z[aq]T=H[90]aq=nil aq=H[186]uq=b[aq]b,aq=nil,nil o=H[95]Sq=Z[o]aq=1 o=nil o=H[135]Gq=Sq[o]Sq,o=nil,nil Rq=-15 bq=M[d]o=Rq*bq bq,Rq=nil,nil Sq=c(Gq,Z,o)Gq,o=nil,nil Gq,bq=1,H[95]Rq=Z[bq]bq=nil bq=H[135]o=Rq[bq]Rq,bq=nil,nil C=M[d]nq=-15 bq=nq*C C,nq=nil,nil Rq=K(c(o,Z,bq))o,bq=nil,nil b=c(uq,Z,aq,Sq,Gq,Q(Rq))uq,aq,Sq,Gq,Rq=nil,nil,nil,nil,nil xq[T]=b xq,T,b=nil,nil,nil xq=M[y]Gq=M[pq]T,b,aq=H[185],Gq,W W=Gq and 13749851 or 11146820 Gq=nil elseif W<5770564.5 then z,pf=W,H[34]Xq=Z[pf]pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil pf=H[10]Xq=c(fq,Z,Y,pf)fq,pf=nil,nil W,cq=Xq and 15893406 or 1018870,Xq Xq=nil else Wf=H[34]dq=Z[Wf]Cq=W Wf=nil Wf=H[98]Ef=dq[Wf]dq,Wf=nil,nil Wf=X(-5939)dq=c(Ef,Z,Y,Wf)Ef,Wf=nil,nil W,pf=dq and 13043847 or 14376273,dq dq=nil end else if W<5825795 then cq=a()M[cq]=jq x,jq=h,cq cq=nil fq=M[jq]Xq=H[14]z=fq[Xq]fq,Xq=nil,nil cq,W=z,z and 10385713 or 2394061 z=nil else z,x=H[122],h z=jq[z]fq=H[88]z=c(z,Z,jq,fq)fq=nil cq,W=z,z and 13454181 or 12951642 z=nil end end else if W<5916460.5 then if W<5871041 then jq=M[N[2]]cq=H[165]h=jq[cq]jq,cq=nil,nil Tq=h h=nil W=16773482 elseif 5906417.5>W then Ef=M[z]Wf=M[N[7]]dq=X(-5947)dq=Ef[dq]dq=c(dq,Z,Ef,Wf)Ef,Wf=nil,nil Cq=not dq dq=nil Xq=Cq Cq=nil W=11544029 else pf=H[176]Xq=h[pf]pf=nil Cq,pf=H[52],H[43]pf=Xq[pf]pf=c(pf,Z,Xq,Cq)Xq,Cq=nil,nil z=pf pf=nil W=15788040 end else if W<5925659.5 then W=Xq Xq=nil cq=fq fq=nil W=14816431 else W=11406529 end end end else if W>6044130 then if W<6094386 then jq=H[119]h=Z[jq]jq=nil cq=G(14862940,{N[3];Tq,Y},Z)jq=c(h,Z,cq)h,jq,cq=nil,nil,nil cq=H[183]jq=Z[cq]cq=nil cq=H[85]h=jq[cq]jq,cq=nil,nil cq=.05 jq=c(h,Z,cq)h,jq,cq=nil,nil,nil W=8315514 elseif 6148470.5>W then Ef=H[34]Cq=Z[Ef]Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=X(-6046)Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil fq=Cq Cq=nil W=7333864 elseif W<6158871 then W=Tq and 3538382 or 10420074 Tq=nil else Y=120968>=10576608 x=M[N[1]]Tq=H[18]x[Tq]=Y x,Tq,Y=nil,nil,nil Eq=K()W=nil end else if 5988811>W then if W<5940441 then Wf,Kq,gq=nil,nil,nil Wf=a()dq={}M[Wf]=dq dq=nil Kq=a()dq={}M[Kq]=dq dq=nil gq=a()dq={}M[gq]=dq dq=nil dq=a()Nq=S(10692841,{Wf},Z)M[dq]=Nq Nq=nil Nq=3210846<2540731 pq=a()M[pq]=Nq Nq=nil Mq=H[107]U=Z[Mq]Mq=nil W,Nq=U and 5114143 or 359768,U U=nil elseif W<5952029 then pf,z=H[34],W Xq=Z[pf]pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil pf=H[110]Xq=c(fq,Z,Y,pf)fq,pf=nil,nil cq,W=Xq,Xq and 9598526 or 9690124 Xq=nil else z=H[34]cq=Z[z]z=nil z=H[98]jq=cq[z]cq,z=nil,nil z=X(-6012)cq=c(jq,Z,Y,z)jq,z=nil,nil h=cq cq=nil W=160991 end else if W<6030395 then jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[147]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 11371696 or 2993722 h=nil else W=fq and 4130536 or 15784657 fq=nil end end end end else if W>6585171.5 then if W>6684744 then if W<6765566 then x=nil x=nil jq=nil jq=nil W=2898329 elseif 6842522.5>W then cq,z=h(jq,cq)W=cq and 13980146 or 11846687 elseif 6875441.5>W then h=H[41]Y=M[N[1]]Tq=Y[h]Y,h=nil,nil cq=H[117]jq=Z[cq]cq=nil cq=H[41]h=jq[cq]jq,cq=nil,nil jq=H[19]Y=h[jq]h,jq=nil,nil x=Tq==Y Y,Tq=nil,nil W=x and 12937068 or 3673745 x=nil else W=x and 5389532 or 3102247 x=nil end else if 6634359.5>W then if W<6602573.5 then Tq=M[N[1]]x=s[1]Y=c(Tq,Z,x)Tq=nil cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[124]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq,W=jq,jq and 15859030 or 3282610 jq=nil elseif 6620770.5>W then Lq=H[28]eq=Z[Lq]Lq=nil Lq=H[186]Rq=eq[Lq]eq,Lq=nil,nil Lq=H[5]eq=c(Rq,Z,Lq)Rq,Lq=nil,nil Bq,Rq,Lq=X(-6111),eq,H[16]Rq[Lq]=Bq Rq,Lq,Bq=nil,nil,nil Jq=H[6]zq=Z[Jq]Rq,Lq=eq,H[185]Jq=nil Jq=H[186]Bq=zq[Jq]zq,Jq=nil,nil Jq,g,Oq,Pq=0,25,0,28 zq=c(Bq,Z,Jq,Pq,Oq,g)Bq,Jq,Pq,Oq,g=nil,nil,nil,nil,nil Rq[Lq]=zq Rq,Lq,zq=nil,nil,nil Rq,Lq,Jq=eq,H[90],H[6]zq=Z[Jq]Jq=nil Jq=H[186]Bq=zq[Jq]zq,Jq=nil,nil Oq,g,Jq,Pq=0,7,0,10 zq=c(Bq,Z,Jq,Pq,Oq,g)Bq,Jq,Pq,Oq,g=nil,nil,nil,nil,nil Rq[Lq]=zq Rq,Lq,zq=nil,nil,nil Rq,Jq=eq,H[97]zq=Z[Jq]Lq=H[29]Jq=nil Jq=H[158]Bq=zq[Jq]zq,Jq=nil,nil Jq,Oq,Pq=35,50,20 zq=c(Bq,Z,Jq,Pq,Oq)Bq,Jq,Pq,Oq=nil,nil,nil,nil Rq[Lq]=zq Rq,Lq,zq=nil,nil,nil Lq,Bq,Rq=H[181],0,eq Rq[Lq]=Bq Rq,Lq,Bq=nil,nil,nil Bq,Lq,Rq=H[134],H[176],eq Rq[Lq]=Bq Rq,Lq,Bq=nil,nil,nil Rq,Jq,Lq=eq,H[97],H[161]zq=Z[Jq]Jq=nil Jq=H[158]Bq=zq[Jq]zq,Jq=nil,nil Pq,Jq,Oq=150,200,255 zq=c(Bq,Z,Jq,Pq,Oq)Bq,Jq,Pq,Oq=nil,nil,nil,nil Rq[Lq]=zq Rq,Lq,zq=nil,nil,nil Pq,Lq=H[117],H[120]Jq=Z[Pq]Rq=eq Pq=nil Pq=H[120]zq=Jq[Pq]Jq,Pq=nil,nil Jq=H[168]Bq=zq[Jq]zq,Jq=nil,nil Rq[Lq]=Bq Rq,Lq,Bq=nil,nil,nil Rq,Bq,Lq=eq,13,H[115]Rq[Lq]=Bq Rq,Lq,Bq=nil,nil,nil Lq,Rq,Bq=H[184],eq,4469374>=8067929 Rq[Lq]=Bq Rq,Lq,Bq=nil,nil,nil Lq,Bq,Rq=H[67],5,eq Rq[Lq]=Bq Rq,Lq,Bq=nil,nil,nil Lq,Rq=H[75],eq Bq=M[xq]Rq[Lq]=Bq Rq,Lq,Bq=nil,nil,nil Bq=H[28]Lq=Z[Bq]Bq=nil Bq=H[186]Rq=Lq[Bq]Lq,Bq=nil,nil Bq=H[146]Lq=c(Rq,Z,Bq)Rq,Bq=nil,nil Rq,Bq,Pq=Lq,H[40],H[8]Jq=Z[Pq]Pq=nil Pq=H[186]zq=Jq[Pq]Jq,Pq=nil,nil Oq,Pq=6,0 Jq=c(zq,Z,Pq,Oq)zq,Pq,Oq=nil,nil,nil Rq[Bq]=Jq Rq,Bq,Jq=nil,nil,nil Rq,zq,Bq=Lq,eq,H[75]Rq[Bq]=zq Rq,Bq,zq=nil,nil,nil zq=H[28]Bq=Z[zq]zq=nil zq=H[186]Rq=Bq[zq]Bq,zq=nil,nil zq=H[61]Bq=c(Rq,Z,zq)Rq,zq=nil,nil zq,Oq=H[112],H[97]Pq=Z[Oq]Rq=Bq Oq=nil Oq=H[158]Jq=Pq[Oq]Pq,Oq=nil,nil tq,Oq,g=180,100,40 Pq=c(Jq,Z,Oq,g,tq)Jq,Oq,g,tq=nil,nil,nil,nil Rq[zq]=Pq Rq,zq,Pq=nil,nil,nil Jq,zq,Rq=1,H[93],Bq Rq[zq]=Jq Rq,zq,Jq=nil,nil,nil Jq,zq,Rq=.4,H[32],Bq Rq[zq]=Jq Rq,zq,Jq=nil,nil,nil Jq,zq,Rq=eq,H[75],Bq Rq[zq]=Jq Rq,zq,Jq=nil,nil,nil Jq=H[28]zq=Z[Jq]Jq=nil Jq=H[186]Rq=zq[Jq]zq,Jq=nil,nil Jq=H[111]zq=c(Rq,Z,Jq)Rq,Jq=nil,nil M[Wq]=zq zq=nil Rq=M[Wq]Jq,zq=X(-5791),H[16]Rq[zq]=Jq Rq,zq,Jq=nil,nil,nil Oq,zq=H[6],H[185]Rq=M[Wq]Pq=Z[Oq]Oq=nil Oq=H[186]Jq=Pq[Oq]Pq,Oq=nil,nil Oq,Vq,tq,g=0,66,0,62 Pq=c(Jq,Z,Oq,g,tq,Vq)Jq,Oq,g,tq,Vq=nil,nil,nil,nil,nil Rq[zq]=Pq Rq,zq,Pq=nil,nil,nil zq=H[177]Rq=M[Wq]Oq=H[179]Pq=Z[Oq]Oq=nil Oq=H[186]Jq=Pq[Oq]Pq,Oq=nil,nil Oq,g=0,1 Pq=c(Jq,Z,Oq,g)Jq,Oq,g=nil,nil,nil Rq[zq]=Pq Rq,zq,Pq=nil,nil,nil Oq,zq=H[6],H[90]Rq=M[Wq]Pq=Z[Oq]Oq=nil Oq=H[186]Jq=Pq[Oq]Pq,Oq=nil,nil Oq,Vq=0,H[95]tq=Z[Vq]Vq=nil Vq=H[135]g=tq[Vq]tq,Vq=nil,nil A=M[d]oq=15 Vq=oq*A A,oq=nil,nil tq=c(g,Z,Vq)g,Vq=nil,nil A,g=H[95],1 oq=Z[A]A=nil A=H[135]Vq=oq[A]oq,A=nil,nil k=M[d]Hq=-15 A=Hq*k k,Hq=nil,nil oq=K(c(Vq,Z,A))Vq,A=nil,nil Pq=c(Jq,Z,Oq,tq,g,Q(oq))Jq,Oq,tq,g,oq=nil,nil,nil,nil,nil Rq[zq]=Pq Rq,zq,Pq=nil,nil,nil zq=H[87]Rq=M[Wq]Jq=1 Rq[zq]=Jq Rq,zq,Jq=nil,nil,nil Jq,zq=7020237<=4558111,H[18]Rq=M[Wq]Rq[zq]=Jq Rq,zq,Jq=nil,nil,nil zq=H[75]Rq=M[Wq]Jq=M[wq]Rq[zq]=Jq Rq,zq,Jq=nil,nil,nil zq=M[Wq]Rq=c(D,Z,zq)Rq,zq=nil,nil Jq=H[28]zq=Z[Jq]Jq=nil Jq=H[186]Rq=zq[Jq]zq,Jq=nil,nil Jq=H[5]zq=c(Rq,Z,Jq)Rq,Jq=nil,nil Pq,Jq,Rq=X(-5815),H[16],zq Rq[Jq]=Pq Rq,Jq,Pq=nil,nil,nil Jq,g,Rq=H[185],H[6],zq Oq=Z[g]g=nil g=H[186]Pq=Oq[g]Oq,g=nil,nil g,Vq,oq,tq=1,1,0,0 Oq=c(Pq,Z,g,tq,Vq,oq)Pq,g,tq,Vq,oq=nil,nil,nil,nil,nil Rq[Jq]=Oq Rq,Jq,Oq=nil,nil,nil Rq,Jq,g=zq,H[29],H[97]Oq=Z[g]g=nil g=H[158]Pq=Oq[g]Oq,g=nil,nil g,Vq,tq=15,25,5 Oq=c(Pq,Z,g,tq,Vq)Pq,g,tq,Vq=nil,nil,nil,nil Rq[Jq]=Oq Rq,Jq,Oq=nil,nil,nil Jq,Pq,Rq=H[87],.15,zq Rq[Jq]=Pq Rq,Jq,Pq=nil,nil,nil Rq,Pq,Jq=zq,H[84],H[176]Rq[Jq]=Pq Rq,Jq,Pq=nil,nil,nil Rq,Pq,Jq=zq,4024813>=14657209,H[184]Rq[Jq]=Pq Rq,Jq,Pq=nil,nil,nil Jq,Rq=H[75],zq Pq=M[Wq]Rq[Jq]=Pq Rq,Jq,Pq=nil,nil,nil Pq=H[28]Jq=Z[Pq]Pq=nil Pq=H[186]Rq=Jq[Pq]Jq,Pq=nil,nil Pq=H[146]Jq=c(Rq,Z,Pq)Rq,Pq=nil,nil Pq=H[40]Rq,tq=Jq,H[8]g=Z[tq]tq=nil tq=H[186]Oq=g[tq]g,tq=nil,nil Vq,tq=12,0 g=c(Oq,Z,tq,Vq)Oq,tq,Vq=nil,nil,nil Rq[Pq]=g Rq,Pq,g=nil,nil,nil Pq,Oq,Rq=H[75],zq,Jq Rq[Pq]=Oq Rq,Pq,Oq=nil,nil,nil Oq=H[28]Pq=Z[Oq]Oq=nil Oq=H[186]Rq=Pq[Oq]Pq,Oq=nil,nil Oq=H[61]Pq=c(Rq,Z,Oq)Rq,Oq=nil,nil Vq,Oq=H[97],H[112]tq=Z[Vq]Rq=Pq Vq=nil Vq=H[158]g=tq[Vq]tq,Vq=nil,nil Vq,A,oq=100,180,40 tq=c(g,Z,Vq,oq,A)g,Vq,oq,A=nil,nil,nil,nil Rq[Oq]=tq Rq,Oq,tq=nil,nil,nil Rq,Oq,g=Pq,H[93],1.5 Rq[Oq]=g Rq,Oq,g=nil,nil,nil Rq,Oq,g=Pq,H[75],zq Rq[Oq]=g Rq,Oq,g=nil,nil,nil g=H[28]Oq=Z[g]g=nil g=H[186]Rq=Oq[g]Oq,g=nil,nil g=H[26]Oq=c(Rq,Z,g)Rq,g=nil,nil oq,Rq=H[6],Oq Vq=Z[oq]g=H[185]oq=nil oq=H[186]tq=Vq[oq]Vq,oq=nil,nil k,A,Hq,oq=38,38,0,0 Vq=c(tq,Z,oq,A,Hq,k)tq,oq,A,Hq,k=nil,nil,nil,nil,nil Rq[g]=Vq Rq,g,Vq=nil,nil,nil Rq,g,oq=Oq,H[90],H[6]Vq=Z[oq]oq=nil oq=H[186]tq=Vq[oq]Vq,oq=nil,nil A,k,oq,Hq=-19,5,.5,0 Vq=c(tq,Z,oq,A,Hq,k)tq,oq,A,Hq,k=nil,nil,nil,nil,nil Rq[g]=Vq Rq,g,Vq=nil,nil,nil g,tq,Rq=H[87],1,Oq Rq[g]=tq Rq,g,tq=nil,nil,nil g,Rq,tq=H[62],Oq,X(-6045)Rq[g]=tq Rq,g,tq=nil,nil,nil A,g=H[117],H[51]oq=Z[A]Rq=Oq A=nil A=H[51]Vq=oq[A]oq,A=nil,nil oq=H[190]tq=Vq[oq]Vq,oq=nil,nil Rq[g]=tq Rq,g,tq=nil,nil,nil Rq,g,tq=Oq,H[160],12146451<11601445 Rq[g]=tq Rq,g,tq=nil,nil,nil Rq,g,tq=Oq,H[75],zq Rq[g]=tq Rq,g,tq=nil,nil,nil tq=H[28]g=Z[tq]tq=nil tq=H[186]Rq=g[tq]g,tq=nil,nil tq=H[187]g=c(Rq,Z,tq)Rq,tq=nil,nil Rq,A,tq=g,H[6],H[185]oq=Z[A]A=nil A=H[186]Vq=oq[A]oq,A=nil,nil k,Hq,hq,A=0,0,18,1 oq=c(Vq,Z,A,Hq,k,hq)Vq,A,Hq,k,hq=nil,nil,nil,nil,nil Rq[tq]=oq Rq,tq,oq=nil,nil,nil Rq,A,tq=g,H[6],H[90]oq=Z[A]A=nil A=H[186]Vq=oq[A]oq,A=nil,nil k,hq,A,Hq=1,-20,0,0 oq=c(Vq,Z,A,Hq,k,hq)Vq,A,Hq,k,hq=nil,nil,nil,nil,nil Rq[tq]=oq Rq,tq,oq=nil,nil,nil Rq,Vq,tq=g,1,H[87]Rq[tq]=Vq Rq,tq,Vq=nil,nil,nil Rq,Vq,tq=g,X(-5772),H[176]Rq[tq]=Vq Rq,tq,Vq=nil,nil,nil tq,Rq,A=H[161],g,H[97]oq=Z[A]A=nil A=H[158]Vq=oq[A]oq,A=nil,nil Hq,k,A=150,255,200 oq=c(Vq,Z,A,Hq,k)Vq,A,Hq,k=nil,nil,nil,nil Rq[tq]=oq Rq,tq,oq=nil,nil,nil tq,Rq,Hq=H[120],g,H[117]A=Z[Hq]Hq=nil Hq=H[120]oq=A[Hq]A,Hq=nil,nil A=H[168]Vq=oq[A]oq,A=nil,nil Rq[tq]=Vq Rq,tq,Vq=nil,nil,nil Vq,tq,Rq=13,H[115],g Rq[tq]=Vq Rq,tq,Vq=nil,nil,nil Rq,tq,Vq=g,H[160],2230505>15800239 Rq[tq]=Vq Rq,tq,Vq=nil,nil,nil Rq,Vq,tq=g,zq,H[75]Rq[tq]=Vq Rq,tq,Vq=nil,nil,nil tq=H[109]Rq=eq[tq]tq=nil tq=H[145]tq=Rq[tq]Vq=B(7044820,{xq,Wq},Z)tq=c(tq,Z,Rq,Vq)tq,Rq,Vq=nil,nil,nil Vq=F(1946444,{Wq,xq},Z)tq=M[Wq]Rq=c(sf,Z,tq,zq,Vq)Rq,tq,Vq=nil,nil,nil eq=nil eq=nil Lq=nil Lq=nil Bq=nil Bq=nil zq=nil zq=nil Jq=nil Jq=nil Pq=nil Pq=nil Oq=nil Oq=nil g=nil g=nil W=14965847 else x=nil x=nil Tq=nil Tq=nil Y=nil Y=nil W=nil Eq=K()end else if 6654581.5>W then jq=H[139]h=x[jq]jq=nil jq=.001 Y=h<jq jq,h=nil,nil Tq=Y Y=nil W=6154664 else pf,dq=W,H[34]Ef=Z[dq]dq=nil dq=H[98]Cq=Ef[dq]Ef,dq=nil,nil dq=X(-5990)Ef=c(Cq,Z,z,dq)Cq,dq=nil,nil Xq,W=Ef,Ef and 2381913 or 3008199 Ef=nil end end end else if W<6283449 then if W<6225392.5 then if W<6189282.5 then lq=X(-5760)Mq=M[cq]U=Mq[lq]Mq,lq=nil,nil Nq,W=U,U and 5144472 or 13706547 U=nil elseif 6208302>W then Y=H[169]Tq=x[Y]Y=nil cq=H[63]jq=Tq[cq]cq=nil cq=0 h=jq<=cq cq,jq=nil,nil Y,W=h,h and 15315052 or 15323282 h=nil else jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[23]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 16325643 or 2314502 h=nil end else if W<6240461.5 then fq,Xq=Tq,nil cq=M[N[4]]cq[fq]=Xq cq,fq,Xq=nil,nil,nil Tq=nil Tq=nil z=R(z)z=nil W=12568895 else pf=H[21]Xq=Z[pf]pf=nil pf=H[92]fq=Xq[pf]Xq,pf=nil,nil pf=M[N[8]]Ef=H[14]dq=M[z]gq=M[z]Wf,Nq=H[46],H[32]Kq=gq[Nq]gq,Nq=nil,nil gq,U=H[154],H[167]pq=M[z]Nq=pq[U]pq,U=nil,nil lq,pq=H[128],H[151]Mq=M[z]U=Mq[lq]Mq,lq=nil,nil Cq={[Ef]=dq,[Wf]=Kq,[gq]=Nq;[pq]=U}dq,Ef,Kq,Wf,Nq,gq,U,pq=nil,nil,nil,nil,nil,nil,nil,nil Xq=c(fq,Z,pf,Cq)fq,Xq,pf,Cq=nil,nil,nil,nil fq=M[z]Xq,pf=H[32],1 fq[Xq]=pf fq,Xq,pf=nil,nil,nil fq=M[z]Xq,pf=H[167],13526922<=4056057 fq[Xq]=pf fq,Xq,pf=nil,nil,nil Xq=H[119]fq=Z[Xq]Xq=nil pf=B(15052047,{z},Z)Xq=c(fq,Z,pf)fq,Xq,pf=nil,nil,nil W=14606217 end end else if W<6424782 then if 6338355.5>W then z,fq,Xq=nil,nil,nil pf=X(-5895)cq=M[N[6]]z=H[108]Xq=M[N[5]]fq=Xq[pf]Xq,pf=nil,nil Xq=H[145]Xq=fq[Xq]pf=B(3399386,{N[1],jq},Z)Xq=c(Xq,Z,fq,pf)fq,pf=nil,nil cq[z]=Xq cq,z,Xq=nil,nil,nil h=R(h)h=nil jq=R(jq)jq=nil W=1412291 elseif 6391088>W then cq=H[79]h=cq cq=nil cq=X(-5852)jq=cq cq=nil W=11406529 else h,jq,z=X(-6038),X(-6063),X(-5917)cq=Tq==z z=nil W=cq and 1027279 or 3518239 cq=nil end else if W<6504603.5 then Y=13455356<=6034336 x=M[N[1]]Tq=H[108]x[Tq]=Y x,Tq,Y=nil,nil,nil Tq=H[102]x=M[N[1]]Y=5618215<3581711 x[Tq]=Y x,Tq,Y=nil,nil,nil Y,Tq=14710109>14890953,H[126]x=M[N[1]]x[Tq]=Y x,Tq,Y=nil,nil,nil x=51266>=3732133 M[N[2]]=x x=nil Tq=H[125]x=M[N[3]]Y=6329703>=12688402 x[Tq]=Y x,Tq,Y=nil,nil,nil Y=H[108]Tq=M[N[3]]x=Tq[Y]Tq,Y=nil,nil W=x and 9852257 or 15087852 x=nil else Eq=K()W=nil end end end end end else if W>7381440.5 then if W>7621677 then if 7837155.5>W then if W<7718107 then if 7668791>W then W=Xq Xq=nil cq=fq fq=nil W=2541537 elseif W<7704602.5 then W=jq jq=nil Tq=h h=nil W=10296862 else cq=H[53]h=cq cq=nil cq=X(-5981)jq=cq cq=nil W=11406529 end else if W<7771609 then Tq=13 Eq=K(Tq)Tq=nil W=nil else Y=H[14]Tq=M[N[1]]x=Tq[Y]Tq,Y=nil,nil h=M[N[1]]Tq,jq=H[128],H[151]Y=h[jq]h,jq=nil,nil x[Tq]=Y x,Tq,Y=nil,nil,nil W=nil Eq=K()end end else if W<7864945.5 then Y,jq,h,x=nil,nil,nil,nil Eq=K()W=nil elseif W<7880824.5 then Y=X(-5865)Tq=M[N[1]]Y=Tq[Y]Y=c(Y,Z,Tq,x)Tq=nil W=Y and 10762408 or 14104511 Y=nil elseif 7921573>W then Y=M[N[4]]Tq=Y Y=nil W=1311815 else Xq=R(Xq)Xq=nil W=15784657 end end else if W<7504144 then if W>7471482.5 then if W<7486699.5 then jq=H[119]x=Z[jq]jq=nil jq=c(x,Z,h)x,jq=nil,nil W=3416542 else cq=Y~=jq W=cq and 15567789 or 14474742 cq=nil end else if W<7422615.5 then Tq=H[48]x=Z[Tq]Tq=nil jq=M[N[1]]cq={c(x,Z,jq)}Tq,h,Y=cq[1],cq[3],cq[2]cq,x,jq=nil,nil,nil W=2898329 elseif W<7462278.5 then Tq,Y,h=nil,nil,nil h,x,Tq=H[56],0,{}Y=Z[h]h=nil z=M[N[3]]Xq=H[180]Xq=z[Xq]fq=K(c(Xq,Z,z))Xq,z=nil,nil z={c(Y,Z,Q(fq))}h,cq,jq=z[1],z[3],z[2]z,Y,fq=nil,nil,nil W=5463201 else fq,jq=H[34],W z=Z[fq]fq=nil fq=H[98]cq=z[fq]z,fq=nil,nil fq=H[15]z=c(cq,Z,Y,fq)cq,fq=nil,nil h,W=z,z and 9952844 or 7693013 z=nil end end else if 7581269>W then if W<7526517 then W=Tq and 13454985 or 4450540 Tq=nil elseif 7553237.5>W then Y=15138842~=1011068 M[N[3]]=Y Y=nil W=1496873 else x=nil x=nil jq=R(jq)jq=nil W=3722974 end else if W<7596530.5 then z=X(-5846)cq=Tq..z jq=X(-5836)z=nil h=jq..cq cq,jq=nil,nil Eq=K(h)h=nil W=nil else Tq=nil Tq=nil W=206844 end end end end else if W>7085306.5 then if W>7275365.5 then if W<7315504.5 then W=Tq and 11873368 or 3845287 Tq=nil elseif W<7334315.5 then W=Xq Xq=nil cq=fq fq=nil W=4912017 elseif 7356970.5>W then jq=M[N[10]]cq=c(jq,Z)jq,cq=nil,nil W=4485593 else Xq,cq=H[48],{}fq=Z[Xq]Xq=nil dq=H[65]dq=z[dq]Ef=K(c(dq,Z,z))dq=nil dq={c(fq,Z,Q(Ef))}pf,Cq,Xq=dq[2],dq[3],dq[1]dq,fq,Ef=nil,nil,nil W=15862321 end else if 7144704.5>W then if W<7112571.5 then z=H[118]cq=x[z]z=nil pf=H[117]Xq=Z[pf]pf=nil pf=H[118]fq=Xq[pf]Xq,pf=nil,nil Xq=H[114]z=fq[Xq]fq,Xq=nil,nil jq=cq==z z,cq=nil,nil Y=jq jq=nil W=15363929 elseif 7114220>W then Y=H[121]Tq=Z[Y]Y=nil Y=H[186]x=Tq[Y]Tq,Y=nil,nil Y,h,jq=55,69,34 Tq=c(x,Z,Y,h,jq)x,Y,h,jq=nil,nil,nil,nil jq=H[121]h=Z[jq]jq=nil jq=H[186]Y=h[jq]h,jq=nil,nil jq,cq,z=64,52.4,11 h=c(Y,Z,jq,cq,z)Y,jq,cq,z=nil,nil,nil,nil cq=H[121]jq=Z[cq]cq=nil cq=H[186]Y=jq[cq]jq,cq=nil,nil fq,cq,z=15,64,52.4 jq=c(Y,Z,cq,z,fq)Y,cq,z,fq=nil,nil,nil,nil z=H[121]cq=Z[z]z=nil z=H[186]Y=cq[z]cq,z=nil,nil fq,z,Xq=52.4,64,19 cq=c(Y,Z,z,fq,Xq)Y,z,fq,Xq=nil,nil,nil,nil fq=H[121]z=Z[fq]fq=nil fq=H[186]Y=z[fq]z,fq=nil,nil pf,fq,Xq=23,64,52.4 z=c(Y,Z,fq,Xq,pf)Y,fq,Xq,pf=nil,nil,nil,nil Xq=H[121]fq=Z[Xq]Xq=nil Xq=H[186]Y=fq[Xq]fq,Xq=nil,nil pf,Cq,Xq=52.4,27,64 fq=K(c(Y,Z,Xq,pf,Cq))Y,Xq,pf,Cq=nil,nil,nil,nil x={h,jq,cq;z,Q(fq)}h,jq,cq,z,fq=nil,nil,nil,nil,nil W,Y,h=13820886,H[84],nil else Yq=H[30]Xf=Z[Yq]Yq=nil Yq=H[80]Hf=M[r]Xf[Yq]=Hf Xf,Yq,Hf=nil,nil,nil Hf=H[28]Yq=Z[Hf]Hf=nil Hf=H[186]Xf=Yq[Hf]Yq,Hf=nil,nil Hf=H[111]Yq=c(Xf,Z,Hf)Xf,Hf=nil,nil Xf=a()M[Xf]=Yq Yq=nil Yq=M[Xf]Dq=H[6]n=Z[Dq]Hf=H[185]Dq=nil Dq=H[186]Nf=n[Dq]n,Dq=nil,nil Dq,O,yq,mq=0,280,0,160 n=c(Nf,Z,Dq,O,yq,mq)Nf,Dq,O,yq,mq=nil,nil,nil,nil,nil Yq[Hf]=n Yq,Hf,n=nil,nil,nil Dq=H[179]Yq=M[Xf]n=Z[Dq]Hf=H[177]Dq=nil Dq=H[186]Nf=n[Dq]n,Dq=nil,nil O,Dq=.5,.5 n=c(Nf,Z,Dq,O)Nf,Dq,O=nil,nil,nil Yq[Hf]=n Yq,Hf,n=nil,nil,nil Yq=M[Xf]Hf,Dq=H[90],H[6]n=Z[Dq]Dq=nil Dq=H[186]Nf=n[Dq]n,Dq=nil,nil yq,O,Dq,mq=.5,0,.5,0 n=c(Nf,Z,Dq,O,yq,mq)Nf,Dq,O,yq,mq=nil,nil,nil,nil,nil Yq[Hf]=n Yq,Hf,n=nil,nil,nil Hf,Dq=H[29],H[97]Yq=M[Xf]n=Z[Dq]Dq=nil Dq=H[158]Nf=n[Dq]n,Dq=nil,nil O,yq,Dq=10,35,20 n=c(Nf,Z,Dq,O,yq)Nf,Dq,O,yq=nil,nil,nil,nil Yq[Hf]=n Yq,Hf,n=nil,nil,nil Hf=H[87]Yq=M[Xf]Nf=.1 Yq[Hf]=Nf Yq,Hf,Nf=nil,nil,nil Hf=H[181]Yq=M[Xf]Nf=0 Yq[Hf]=Nf Yq,Hf,Nf=nil,nil,nil Yq=M[Xf]Nf,Hf=1878235<=1788827,H[18]Yq[Hf]=Nf Yq,Hf,Nf=nil,nil,nil Hf=H[75]Yq=M[Xf]Nf=M[wq]Yq[Hf]=Nf Yq,Hf,Nf=nil,nil,nil Hf=M[Xf]Yq=c(D,Z,Hf)Yq,Hf=nil,nil Nf=H[28]Hf=Z[Nf]Nf=nil Nf=H[186]Yq=Hf[Nf]Hf,Nf=nil,nil Nf=H[61]Hf=c(Yq,Z,Nf)Yq,Nf=nil,nil O,Nf=H[97],H[112]Yq=Hf Dq=Z[O]O=nil O=H[158]n=Dq[O]Dq,O=nil,nil mq,O,yq=180,100,40 Dq=c(n,Z,O,yq,mq)n,O,yq,mq=nil,nil,nil,nil Yq[Nf]=Dq Yq,Nf,Dq=nil,nil,nil Nf,n,Yq=H[93],1,Hf Yq[Nf]=n Yq,Nf,n=nil,nil,nil Yq,Nf=Hf,H[75]n=M[Xf]Yq[Nf]=n Yq,Nf,n=nil,nil,nil n=H[28]Nf=Z[n]n=nil n=H[186]Yq=Nf[n]Nf,n=nil,nil n=H[146]Nf=c(Yq,Z,n)Yq,n=nil,nil Yq,yq,n=Nf,H[8],H[40]O=Z[yq]yq=nil yq=H[186]Dq=O[yq]O,yq=nil,nil mq,yq=12,0 O=c(Dq,Z,yq,mq)Dq,yq,mq=nil,nil,nil Yq[n]=O Yq,n,O=nil,nil,nil Yq,n=Nf,H[75]Dq=M[Xf]Yq[n]=Dq Yq,n,Dq=nil,nil,nil Dq=H[28]n=Z[Dq]Dq=nil Dq=H[186]Yq=n[Dq]n,Dq=nil,nil Dq=H[187]n=c(Yq,Z,Dq)Yq,Dq=nil,nil mq=H[6]yq=Z[mq]Yq,Dq=n,H[185]mq=nil mq=H[186]O=yq[mq]yq,mq=nil,nil e,I,j,mq=0,.5,-20,1 yq=c(O,Z,mq,j,I,e)O,mq,j,I,e=nil,nil,nil,nil,nil Yq[Dq]=yq Yq,Dq,yq=nil,nil,nil Dq,mq=H[90],H[6]yq=Z[mq]Yq=n mq=nil mq=H[186]O=yq[mq]yq,mq=nil,nil I,mq,j,e=.05,0,10,0 yq=c(O,Z,mq,j,I,e)O,mq,j,I,e=nil,nil,nil,nil,nil Yq[Dq]=yq Yq,Dq,yq=nil,nil,nil Dq,Yq,O=H[176],n,X(-5787)Yq[Dq]=O Yq,Dq,O=nil,nil,nil Yq,mq=n,H[97]yq=Z[mq]Dq=H[161]mq=nil mq=H[158]O=yq[mq]yq,mq=nil,nil j,I,mq=255,255,255 yq=c(O,Z,mq,j,I)O,mq,j,I=nil,nil,nil,nil Yq[Dq]=yq Yq,Dq,yq=nil,nil,nil Dq,O,Yq=H[87],1,n Yq[Dq]=O Yq,Dq,O=nil,nil,nil j=H[117]mq=Z[j]Dq,Yq=H[120],n j=nil j=H[120]yq=mq[j]mq,j=nil,nil mq=H[168]O=yq[mq]yq,mq=nil,nil Yq[Dq]=O Yq,Dq,O=nil,nil,nil Dq,Yq,O=H[115],n,16 Yq[Dq]=O Yq,Dq,O=nil,nil,nil Yq,Dq,O=n,X(-5824),11140814>=8876011 Yq[Dq]=O Yq,Dq,O=nil,nil,nil Dq,Yq=H[75],n O=M[Xf]Yq[Dq]=O Yq,Dq,O=nil,nil,nil O=H[28]Dq=Z[O]O=nil O=H[186]Yq=Dq[O]Dq,O=nil,nil O=H[5]Dq=c(Yq,Z,O)Yq,O=nil,nil j=H[6]mq=Z[j]O,Yq=H[185],Dq j=nil j=H[186]yq=mq[j]mq,j=nil,nil e,j,f,I=0,.4,40,0 mq=c(yq,Z,j,I,e,f)yq,j,I,e,f=nil,nil,nil,nil,nil Yq[O]=mq Yq,O,mq=nil,nil,nil O,j=H[90],H[6]mq=Z[j]Yq=Dq j=nil j=H[186]yq=mq[j]mq,j=nil,nil I,j,f,e=0,.07,0,.6 mq=c(yq,Z,j,I,e,f)yq,j,I,e,f=nil,nil,nil,nil,nil Yq[O]=mq Yq,O,mq=nil,nil,nil yq,O,Yq=X(-5972),H[176],Dq Yq[O]=yq Yq,O,yq=nil,nil,nil yq,Yq,O=18,Dq,H[115]Yq[O]=yq Yq,O,yq=nil,nil,nil Yq,O,j=Dq,H[161],H[97]mq=Z[j]j=nil j=H[158]yq=mq[j]mq,j=nil,nil I,e,j=255,255,255 mq=c(yq,Z,j,I,e)yq,j,I,e=nil,nil,nil,nil Yq[O]=mq Yq,O,mq=nil,nil,nil Yq,O,j=Dq,H[29],H[97]mq=Z[j]j=nil j=H[158]yq=mq[j]mq,j=nil,nil I,e,j=150,50,50 mq=c(yq,Z,j,I,e)yq,j,I,e=nil,nil,nil,nil Yq[O]=mq Yq,O,mq=nil,nil,nil Yq,O,I=Dq,H[120],H[117]j=Z[I]I=nil I=H[120]mq=j[I]j,I=nil,nil j=H[168]yq=mq[j]mq,j=nil,nil Yq[O]=yq Yq,O,yq=nil,nil,nil Yq=Dq yq=M[Xf]O=H[75]Yq[O]=yq Yq,O,yq=nil,nil,nil yq=H[28]O=Z[yq]yq=nil yq=H[186]Yq=O[yq]O,yq=nil,nil yq=H[146]O=c(Yq,Z,yq)Yq,yq=nil,nil yq=H[40]Yq,I=O,H[8]j=Z[I]I=nil I=H[186]mq=j[I]j,I=nil,nil e,I=8,0 j=c(mq,Z,I,e)mq,I,e=nil,nil,nil Yq[yq]=j Yq,yq,j=nil,nil,nil Yq,yq,mq=O,H[75],Dq Yq[yq]=mq Yq,yq,mq=nil,nil,nil mq=H[28]yq=Z[mq]mq=nil mq=H[186]Yq=yq[mq]yq,mq=nil,nil mq=H[5]yq=c(Yq,Z,mq)Yq,mq=nil,nil mq=H[185]Yq,e=yq,H[6]I=Z[e]e=nil e=H[186]j=I[e]I,e=nil,nil w,e,P,f=0,.4,40,0 I=c(j,Z,e,f,w,P)j,e,f,w,P=nil,nil,nil,nil,nil Yq[mq]=I Yq,mq,I=nil,nil,nil mq,e,Yq=H[90],H[6],yq I=Z[e]e=nil e=H[186]j=I[e]I,e=nil,nil f,w,e,P=0,.6,.53,0 I=c(j,Z,e,f,w,P)j,e,f,w,P=nil,nil,nil,nil,nil Yq[mq]=I Yq,mq,I=nil,nil,nil mq,j,Yq=H[176],X(-5930),yq Yq[mq]=j Yq,mq,j=nil,nil,nil mq,j,Yq=H[115],18,yq Yq[mq]=j Yq,mq,j=nil,nil,nil e=H[97]I=Z[e]mq,Yq=H[161],yq e=nil e=H[158]j=I[e]I,e=nil,nil w,e,f=255,255,255 I=c(j,Z,e,f,w)j,e,f,w=nil,nil,nil,nil Yq[mq]=I Yq,mq,I=nil,nil,nil Yq,e=yq,H[97]I=Z[e]mq=H[29]e=nil e=H[158]j=I[e]I,e=nil,nil w,f,e=50,50,170 I=c(j,Z,e,f,w)j,e,f,w=nil,nil,nil,nil Yq[mq]=I Yq,mq,I=nil,nil,nil Yq,f=yq,H[117]e=Z[f]mq=H[120]f=nil f=H[120]I=e[f]e,f=nil,nil e=H[168]j=I[e]I,e=nil,nil Yq[mq]=j Yq,mq,j=nil,nil,nil Yq=yq j=M[Xf]mq=H[75]Yq[mq]=j Yq,mq,j=nil,nil,nil j=H[28]mq=Z[j]j=nil j=H[186]Yq=mq[j]mq,j=nil,nil j=H[146]mq=c(Yq,Z,j)Yq,j=nil,nil f=H[8]e=Z[f]Yq,j=mq,H[40]f=nil f=H[186]I=e[f]e,f=nil,nil w,f=8,0 e=c(I,Z,f,w)I,f,w=nil,nil,nil Yq[j]=e Yq,j,e=nil,nil,nil j,Yq,I=H[75],mq,yq Yq[j]=I Yq,j,I=nil,nil,nil j=H[109]Yq=Dq[j]j=nil j=H[145]I=v(13290423,{Xf;r;Cq},Z)j=Yq[j]j=c(j,Z,Yq,I)j,Yq,I=nil,nil,nil j=H[109]Yq=yq[j]j=nil j=H[145]I=v(6163078,{Xf},Z)j=Yq[j]j=c(j,Z,Yq,I)j,Yq,I=nil,nil,nil f,I,e=1,H[108],X(-5805)Yq=l(1619471,{b,Sq;Xf,Fq},Z)j=c(Yq,Z,I,e,f)j,I,e,f=nil,nil,nil,nil f,I,e=2,H[102],X(-5920)j=c(Yq,Z,I,e,f)j,I,e,f=nil,nil,nil,nil e,f,I=X(-5976),3,H[126]j=c(Yq,Z,I,e,f)j,I,e,f=nil,nil,nil,nil I,e,f=H[7],X(-5902),4 j=c(Yq,Z,I,e,f)j,I,e,f=nil,nil,nil,nil Tq=R(Tq)Tq=nil Y=R(Y)Y=nil h=R(h)h=nil jq=R(jq)jq=nil z=nil z=nil cq=R(cq)cq=nil fq=R(fq)fq=nil Xq=R(Xq)Xq=nil pf=R(pf)pf=nil Ef=R(Ef)Ef=nil Cq=R(Cq)Cq=nil Wf=R(Wf)Wf=nil Kq=R(Kq)Kq=nil gq=R(gq)gq=nil dq=R(dq)dq=nil pq=R(pq)pq=nil U=R(U)U=nil Mq=R(Mq)Mq=nil lq=R(lq)lq=nil d=R(d)d=nil Qq=R(Qq)Qq=nil Nq=R(Nq)Nq=nil D=nil D=nil kq=nil kq=nil sf=nil sf=nil wq=R(wq)wq=nil y=R(y)y=nil T=nil T=nil uq=nil uq=nil b=R(b)b=nil aq=nil aq=nil Gq=R(Gq)Gq=nil Sq=R(Sq)Sq=nil o=R(o)o=nil xq=R(xq)xq=nil bq=nil bq=nil nq=nil nq=nil C=nil C=nil Wq=R(Wq)Wq=nil Rq=R(Rq)Rq=nil Lq=nil Lq=nil Bq=nil Bq=nil zq=nil zq=nil eq=R(eq)eq=nil Pq=nil Pq=nil Oq=nil Oq=nil g=R(g)g=nil tq=R(tq)tq=nil Vq=R(Vq)Vq=nil oq=R(oq)oq=nil A=R(A)A=nil Hq=R(Hq)Hq=nil k=R(k)k=nil hq=R(hq)hq=nil Jq=R(Jq)Jq=nil Uq=R(Uq)Uq=nil Iq=R(Iq)Iq=nil Zq=R(Zq)Zq=nil Aq=R(Aq)Aq=nil rq=R(rq)rq=nil V=R(V)V=nil m=R(m)m=nil i=R(i)i=nil vq=R(vq)vq=nil sq=R(sq)sq=nil J=R(J)J=nil Fq=R(Fq)Fq=nil r=R(r)r=nil Xf=R(Xf)Xf=nil Hf=nil Hf=nil Nf=nil Nf=nil n=nil n=nil Dq=nil Dq=nil O=nil O=nil yq=nil yq=nil mq=nil mq=nil Yq=nil Yq=nil Eq=K()W=nil end else if 7214360.5>W then Xq,z,fq=9681649<=294532,cq,H[153]z[fq]=Xq z,fq,Xq=nil,nil,nil z,Xq,fq=cq,jq,H[121]z[fq]=Xq z,fq,Xq=nil,nil,nil z,Cq,fq=cq,H[116],X(-5829)pf=Z[Cq]Cq=nil Cq=H[186]Xq=pf[Cq]pf,Cq=nil,nil dq,Ef,Cq=0,0,0 pf=c(Xq,Z,Cq,Ef,dq)Xq,Cq,Ef,dq=nil,nil,nil,nil z[fq]=pf z,fq,pf=nil,nil,nil Cq,fq,z=H[116],X(-6016),cq pf=Z[Cq]Cq=nil Cq=H[186]Xq=pf[Cq]pf,Cq=nil,nil Ef,Cq,dq=0,0,0 pf=c(Xq,Z,Cq,Ef,dq)Xq,Cq,Ef,dq=nil,nil,nil,nil z[fq]=pf z,fq,pf=nil,nil,nil W=8868821 else h=nil h=nil W=6424769 end end end else if W>6988274 then if W>7049074.5 then if 7056482.5>W then jq,fq=W,H[34]z=Z[fq]fq=nil fq=H[98]cq=z[fq]z,fq=nil,nil fq=H[15]z=c(cq,Z,Y,fq)cq,fq=nil,nil h,W=z,z and 2425667 or 13971910 z=nil else h,jq=Tq(Y,h)W=h and 12967566 or 7461524 end else if 7001685.5>W then Y=H[108]Tq=M[N[1]]x=Tq[Y]Tq,Y=nil,nil W=x and 1208105 or 85118 x=nil elseif 7028759.5>W then W=Nq and 1519216 or 6179417 Nq=nil else Tq=H[18]x=M[N[1]]Y=9784631<2678258 x[Tq]=Y x,Tq,Y=nil,nil,nil x=M[N[2]]Tq,Y=H[18],16493156>12515988 x[Tq]=Y x,Tq,Y=nil,nil,nil Eq=K()W=nil end end else if W<6940319 then if 6897143.5>W then Tq=H[56]x=Z[Tq]Tq=nil jq=M[N[1]]cq={c(x,Z,jq)}Y,h,Tq=cq[2],cq[3],cq[1]cq,x,jq=nil,nil,nil W=1676021 elseif W<6910958 then W=x and 510204 or 1498503 x=nil else cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[174]jq=c(h,Z,Y,cq)h,cq=nil,nil W,Tq=jq and 9629720 or 1700997,jq jq=nil end else if 6973966.5>W then Xq,pf=z(fq,Xq)W=Xq and 178790 or 2705490 else cq=H[12]h=cq cq=nil cq=X(-5998)jq=cq cq=nil W=8790501 end end end end end end else if W>4846412.5 then if 5114370>W then if W<4969835.5 then if W>4916934.5 then if 4951125>W then if 4922701.5>W then W,Tq=x and 13406503 or 7297145,x elseif 4935940>W then Cq=H[34]pf=Z[Cq]h=z Cq=nil Cq=H[98]Xq=pf[Cq]pf,Cq=nil,nil pf=c(Xq,Z,Y,h)Xq=nil W=pf and 13598050 or 15356669 pf=nil else z,fq=H[99],H[54]cq=M[jq]z=cq[z]z=c(z,Z,cq,fq)cq,fq=nil,nil h=z z=nil W=1237498 end else if 4958827>W then Y=M[N[1]]Tq,W,x=Y,Y and 214889 or 8134922,s[1]Y=nil else pq=4060195<1851636 M[N[1]]=pq pq=nil pq=not U W=pq and 10268144 or 2474118 pq=nil end end else if W<4869542 then if W<4856107.5 then Xq=H[75]fq=cq[Xq]Xq=nil z=fq fq=nil W=5293901 elseif W<4860706 then z=H[56]jq=Z[z]z=nil Cq=H[180]Cq=cq[Cq]pf=K(c(Cq,Z,cq))Cq=nil Cq={c(jq,Z,Q(pf))}fq,z,Xq=Cq[2],Cq[1],Cq[3]Cq,jq,pf=nil,nil,nil W=2607219 else x,Tq,Y=s[1],H[99],H[189]Tq=x[Tq]Tq=c(Tq,Z,x,Y)Y=nil W=Tq and 3095115 or 2375988 Tq=nil end else if 4894946>W then x=M[N[1]]Tq=c(x,Z)x,Tq=nil,nil Tq=H[48]x=Z[Tq]Tq=nil z=H[65]jq=M[N[2]]z=jq[z]cq=K(c(z,Z,jq))z,jq=nil,nil jq={c(x,Z,Q(cq))}Y,h,Tq=jq[2],jq[3],jq[1]jq,x,cq=nil,nil,nil W=7059636 else W=z z=nil W=cq and 3293392 or 5258467 cq=nil end end end else if W<5013223.5 then if 4998593.5>W then if W<4979232.5 then W=fq and 14022620 or 7960273 fq=nil elseif 4989098>W then h,x=H[34],s[1]Y=Z[h]h=nil h=H[22]Tq=Y[h]Y,h=nil,nil jq=X(-6097)h=Z[jq]jq=nil z=X(-5813)cq=x[z]z=nil jq=K(c(h,Z,cq))h,cq=nil,nil Y=c(Tq,Z,Q(jq))Tq,jq=nil,nil jq,Tq=H[122],H[84]cq=X(-5827)jq=x[jq]jq=c(jq,Z,x,cq)cq=nil h,W=jq,jq and 9784727 or 3234478 jq=nil else W=Tq and 275946 or 9860046 Tq=nil end else if W<5003386.5 then z,cq=H[54],H[99]cq=x[cq]cq=c(cq,Z,x,z)z=nil W=cq and 7175135 or 15895255 else jq=H[34]h=Z[jq]jq=nil jq=H[98]Tq=h[jq]h,jq=nil,nil jq=H[35]h=c(Tq,Z,Y,jq)Tq,jq=nil,nil W=h and 15955146 or 11569383 h=nil end end else if 5044018>W then Tq=14 Eq=K(Tq)Tq=nil W=nil elseif 5078832>W then W=Xq Xq=nil h=fq fq=nil W=2091414 elseif W<5102481.5 then W=nil Eq=K()else d=H[107]lq=Z[d]d=nil d=c(lq,Z)lq=nil lq=H[138]Mq=d[lq]d,lq=nil,nil lq=nil U=Mq~=lq lq,Mq=nil,nil Nq=U U=nil W=359768 end end end else if W>5416636 then if W<5520551 then if W<5481876.5 then if W<5450284.5 then cq=H[89]h=cq cq=nil cq=X(-5771)jq=cq cq=nil W=8790501 elseif 5460015>W then W=Tq and 8792364 or 15234824 Tq=nil else cq,z=h(jq,cq)W=cq and 11071005 or 14222667 end else if W<5508818 then W=dq dq=nil pf=Ef Ef=nil W=4840813 else dq=3 Ef=cq==dq dq=nil Cq=Ef Ef=nil W=9251612 end end else if W<5551199.5 then W=Tq and 8529448 or 9243076 Tq=nil elseif W<5585143.5 then W=nil Eq=K()elseif 5626239>W then dq=M[x]Kq,Wf=H[25],H[122]Wf=dq[Wf]Wf=c(Wf,Z,dq,Kq)dq,Kq=nil,nil Ef=not Wf Wf=nil pf=Ef Ef=nil W=2135157 else jq=nil h=jq jq=nil cq=H[99]jq=M[N[2]]z=H[137]cq=jq[cq]cq=c(cq,Z,jq,z)jq,z=nil,nil W=cq and 4860203 or 4772544 end end else if W>5295382.5 then if W>5349800 then if W<5375310.5 then pf,z=H[34],W Xq=Z[pf]pf=nil pf=H[98]fq=Xq[pf]Xq,pf=nil,nil pf=H[123]Xq=c(fq,Z,Y,pf)fq,pf=nil,nil W,cq=Xq and 14816431 or 4320204,Xq Xq=nil else Y=H[59]x=Tq[Y]Y=nil Y=H[170]Y=x[Y]jq,h=X(-5886),H[9]Y=c(Y,Z,x,h,jq)Y,x,h,jq=nil,nil,nil,nil W=3102247 end else if 5301170>W then jq=M[N[6]]cq=H[86]h=jq[cq]jq,cq=nil,nil jq=H[45]jq=h[jq]jq=c(jq,Z,h)jq,h=nil,nil cq,jq=nil,H[86]h=M[N[6]]h[jq]=cq h,jq,cq=nil,nil,nil W=8017120 elseif W<5321993.5 then x=s[1]Y=not x W,Tq=Y and 6154664 or 6646394,Y Y=nil else cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[74]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq,W=jq,jq and 1442241 or 7053329 jq=nil end end else if W>5268050 then if 5285767>W then x=M[N[1]]Y=M[N[2]]fq,cq=H[178],14723596<=1191087 h=M[N[3]]z=Z[fq]jq=0 fq=nil Tq=H[105]Tq=x[Tq]fq=1 Tq=c(Tq,Z,x,Y,h,jq,cq,z,fq)Tq,x,Y,h,jq,cq,z,fq=nil,nil,nil,nil,nil,nil,nil,nil W=nil Eq=K()else W=z and 12306600 or 16294877 z=nil end else if 5129534.5>W then x=nil x=nil jq=R(jq)jq=nil W=1676021 elseif W<5201469.5 then lq=M[cq]d=X(-6077)Mq=lq[d]lq,d=nil,nil U=not Mq Mq=nil Nq=U U=nil W=13706547 else fq=H[34]z=Z[fq]fq=nil fq=H[98]cq=z[fq]z,fq=nil,nil fq=H[10]z=c(cq,Z,Y,fq)cq,fq=nil,nil W=z and 15901252 or 4524312 z=nil end end end end end else if W>4228485.5 then if W<4531324.5 then if 4444743>W then if 4311712>W then if W<4278204.5 then Gq=H[6]aq=Z[Gq]Gq=nil Gq=H[186]b=aq[Gq]aq,Gq=nil,nil o,Gq,Sq,Rq=0,0,230,236 aq=c(b,Z,Gq,Sq,o,Rq)b,Gq,Sq,o,Rq=nil,nil,nil,nil,nil uq=aq aq=nil W=4083611 elseif 4301867>W then cq=H[74]h=cq cq=nil cq=X(-5879)jq=cq cq=nil W=3395988 else h=M[N[7]]jq=c(h,Z)h,jq=nil,nil W=1412291 end else if 4379575>W then Xq,Ef=W,H[34]Cq=Z[Ef]Ef=nil Ef=H[98]pf=Cq[Ef]Cq,Ef=nil,nil Ef=X(-5950)Cq=c(pf,Z,Y,Ef)pf,Ef=nil,nil W,fq=Cq and 5920431 or 5790261,Cq Cq=nil else jq=H[90]h=x[jq]jq=nil jq=M[N[2]]Y=h-jq jq,h=nil,nil h=M[N[3]]Tq=Y/h h,Y=nil,nil jq=M[N[4]]cq=H[63]h=jq[cq]jq,cq=nil,nil cq=H[63]jq=Tq[cq]cq=nil Y=h+jq jq,h=nil,nil z=H[3]cq=M[N[4]]jq=cq[z]cq,z=nil,nil z=H[3]cq=Tq[z]z=nil h=jq+cq cq,jq=nil,nil z=H[95]cq=Z[z]z=nil z=H[136]jq=cq[z]cq,z=nil,nil z,pf=1,H[95]Xq=Z[pf]pf=nil pf=H[135]fq=Xq[pf]Xq,pf=nil,nil dq=35 Ef=Y-dq dq=nil dq=115 Cq=Ef/dq dq,Ef=nil,nil Ef=.5 pf=Cq+Ef Ef,Cq=nil,nil Xq=K(c(fq,Z,pf))fq,pf=nil,nil cq=c(jq,Z,z,Q(Xq))jq,z,Xq=nil,nil,nil fq=H[95]z=Z[fq]fq=nil fq=H[136]jq=z[fq]z,fq=nil,nil fq,Cq=1,H[95]pf=Z[Cq]Cq=nil Cq=H[135]Xq=pf[Cq]pf,Cq=nil,nil Wf=75 dq=h-Wf Wf=nil Wf=115 Ef=dq/Wf Wf,dq=nil,nil dq=.5 Cq=Ef+dq dq,Ef=nil,nil pf=K(c(Xq,Z,Cq))Xq,Cq=nil,nil z=c(jq,Z,fq,Q(pf))jq,fq,pf=nil,nil,nil fq=H[185]Cq=H[6]jq=M[N[5]]pf=Z[Cq]Cq=nil Cq=H[186]Xq=pf[Cq]pf,Cq=nil,nil dq,Cq,Kq=35,0,115 Wf=cq*Kq Kq=nil Ef=dq+Wf Wf,dq=nil,nil dq,Kq,Nq=0,75,115 gq=z*Nq Nq=nil Wf=Kq+gq gq,Kq=nil,nil pf=c(Xq,Z,Cq,Ef,dq,Wf)Xq,Cq,Ef,dq,Wf=nil,nil,nil,nil,nil jq[fq]=pf jq,fq,pf=nil,nil,nil Tq=nil Tq=nil Y=nil Y=nil h=nil h=nil cq=nil cq=nil z=nil z=nil W=11448769 end end else if W>4506363 then if 4523527>W then cq=H[108]jq=M[N[6]]h=jq[cq]jq,cq=nil,nil jq=H[45]jq=h[jq]jq=c(jq,Z,h)jq,h=nil,nil cq,jq=nil,H[108]h=M[N[6]]h[jq]=cq h,jq,cq=nil,nil,nil W=4303220 else cq=X(-6090)h=cq cq=nil Xq,z=H[94],X(-5776)fq=Y..Xq Xq=nil cq=z..fq fq,z=nil,nil jq=cq cq=nil W=5930888 end else if 4468066.5>W then Y,h=H[155],H[25]Tq=M[N[2]]Y=Tq[Y]jq=9450248>=2910855 Y=c(Y,Z,Tq,h,jq)Tq,h,jq=nil,nil,nil x=Y Y=nil W=4921852 elseif W<4487788.5 then z=H[183]cq=Z[z]z=nil z=H[85]jq=cq[z]cq,z=nil,nil z=.3 cq=c(jq,Z,z)jq,cq,z=nil,nil,nil jq=M[N[11]]cq=c(jq,Z)jq,cq=nil,nil cq=M[N[12]]z=M[N[13]]jq=cq[z]cq,z=nil,nil W=jq and 13235112 or 2349789 else x=nil x=nil W=nil Eq=K()end end end else if W>4701833.5 then if 4728696.5>W then cq=H[36]h=cq cq=nil cq=X(-5926)jq=cq cq=nil W=8790501 elseif W<4753174 then x=M[N[1]]Tq=H[70]Y=M[N[2]]x[Tq]=Y x,Tq,Y=nil,nil,nil W=nil Eq=K()elseif W<4806678.5 then cq=nil cq=nil W=15956016 else W=Cq Cq=nil fq=pf pf=nil W=7644569 end else if 4634177.5>W then if W<4546257 then Y,jq,h,x=nil,nil,nil,nil W=nil Eq=K()elseif 4578272>W then h,jq=Tq(Y,h)W=h and 5837367 or 9856092 else jq,cq,z=nil,nil,nil W=818335 end else if 4673033>W then cq=a()M[cq]=jq jq,x=cq,h cq=nil fq=X(-5967)cq=M[jq]z=H[122]z=cq[z]z=c(z,Z,cq,fq)cq,fq=nil,nil W=z and 16539357 or 7568262 z=nil else Tq=nil Tq=nil W=1367420 end end end end else if 3967499.5>W then if W>3808869.5 then if W<3916509 then if W<3837406 then cq,x=not jq,h+x Tq=Y>=x Tq=cq and Tq cq=Y<=x cq=jq and cq Tq=cq or Tq cq=nil cq=11186532 W=Tq and cq cq,Tq=nil,nil Tq=7851115 W=W or Tq Tq=nil elseif 3874968.5>W then x=nil x=nil W=nil Eq=K()else W=Xq Xq=nil cq=fq fq=nil W=149655 end else if 3932223.5>W then Xq,Wf=Ef+Xq,not dq pf=Cq>=Xq pf=Wf and pf Wf=Cq<=Xq Wf=dq and Wf pf=Wf or pf Wf=nil Wf=672283 W=pf and Wf Wf,pf=nil,nil pf=14195714 W=W or pf pf=nil else cq,x=not jq,h+x Tq=x<=Y Tq=cq and Tq cq=x>=Y cq=jq and cq Tq=cq or Tq cq=nil cq=12909418 W=Tq and cq cq,Tq=nil,nil Tq=15540587 W=W or Tq Tq=nil end end else if 3761768.5>W then if W<3728724 then h,jq=Tq(Y,h)W=h and 4665988 or 8182567 elseif W<3739325 then cq=H[34]jq=Z[cq]cq=nil cq=H[98]h=jq[cq]jq,cq=nil,nil cq=H[47]jq=c(h,Z,Y,cq)h,cq=nil,nil Tq=jq jq=nil W=2777019 else W=Tq and 14489643 or 13857299 end else if 3783787.5>W then Tq=nil Tq=nil x=nil x=nil Y=nil Y=nil h=nil h=nil Eq=K()W=nil else Y=M[N[2]]cq=H[149]jq=x[cq]cq=nil h=c(Y,Z,jq)Y,h,jq=nil,nil,nil jq=H[183]h=Z[jq]jq=nil jq=H[85]Y=h[jq]h,jq=nil,nil jq=.35 h=c(Y,Z,jq)Y,h,jq=nil,nil,nil Y=M[N[3]]h=c(Y,Z)Y,h=nil,nil jq=H[183]h=Z[jq]jq=nil jq=H[85]Y=h[jq]h,jq=nil,nil jq=.35 h=c(Y,Z,jq)Y,h,jq=nil,nil,nil x=nil x=nil Tq=nil Tq=nil W=nil Eq=K()end end end else if W<4109535 then if W<4056208 then if 4011842.5>W then W=9860046 elseif W<4026785 then z=H[118]cq=x[z]h=W z=nil pf=H[117]Xq=Z[pf]pf=nil pf=H[118]fq=Xq[pf]Xq,pf=nil,nil Xq=H[64]z=fq[Xq]fq,Xq=nil,nil jq=cq==z z,cq=nil,nil Y,W=jq,jq and 14074261 or 10144418 jq=nil else x,h,Y=s[1],H[81],H[71]Y=x[Y]Y=c(Y,Z,x,h)h=nil Tq,W=Y,Y and 3555184 or 3133301 Y=nil end else if W<4094146 then xq[T]=uq xq,T,uq=nil,nil,nil xq=M[y]T,uq=H[160],14456707>5582979 xq[T]=uq xq,T,uq=nil,nil,nil T,uq=H[101],2040954<=6705636 xq=M[y]xq[T]=uq xq,T,uq=nil,nil,nil T=M[y]xq=c(D,Z,T)xq,T=nil,nil uq=H[28]T=Z[uq]uq=nil uq=H[186]xq=T[uq]T,uq=nil,nil uq=H[61]T=c(xq,Z,uq)xq,uq=nil,nil Gq=H[97]uq=H[112]aq=Z[Gq]xq=T Gq=nil Gq=H[158]b=aq[Gq]aq,Gq=nil,nil o,Sq,Gq=180,40,100 aq=c(b,Z,Gq,Sq,o)b,Gq,Sq,o=nil,nil,nil,nil xq[uq]=aq xq,uq,aq=nil,nil,nil xq,b,uq=T,1,H[93]xq[uq]=b xq,uq,b=nil,nil,nil xq,b,uq=T,.5,H[32]xq[uq]=b xq,uq,b=nil,nil,nil b=M[y]uq,xq=H[75],T xq[uq]=b xq,uq,b=nil,nil,nil b=H[28]uq=Z[b]b=nil b=H[186]xq=uq[b]uq,b=nil,nil b=H[146]uq=c(xq,Z,b)xq,b=nil,nil Sq=H[8]b,xq=H[40],uq Gq=Z[Sq]Sq=nil Sq=H[186]aq=Gq[Sq]Gq,Sq=nil,nil Sq,o=0,15 Gq=c(aq,Z,Sq,o)aq,Sq,o=nil,nil,nil xq[b]=Gq xq,b,Gq=nil,nil,nil xq=uq aq=M[y]b=H[75]xq[b]=aq xq,b,aq=nil,nil,nil xq=M[y]b=a()M[b]=xq xq=nil xq=M[pq]W=xq and 2607781 or 1594723 xq=nil else Tq=7 Eq=K(Tq)Tq=nil W=nil end end else if 4160066.5>W then if 4120526.5>W then Tq,Y,h=nil,nil,nil Y=H[21]Tq=Z[Y]Y=nil Y=X(-5906)x=Tq[Y]Tq,Y=nil,nil Y=M[N[1]]Tq=c(x,Z,Y)x,Tq,Y=nil,nil,nil Eq=K()W=nil elseif W<4128600 then jq=H[97]h=Z[jq]jq=nil jq=H[158]Tq=h[jq]h,jq=nil,nil jq,z,cq=0,0,130 h=K(c(Tq,Z,jq,cq,z))Tq,jq,cq,z=nil,nil,nil,nil Eq=K(Q(h))h=nil W=nil else Xq=H[75]fq=z[Xq]Xq=nil Xq=a()M[Xq]=fq fq=nil dq=915744<=12772479 pf=M[Xq]Ef,Cq=X(-6031),H[155]Cq=pf[Cq]Cq=c(Cq,Z,pf,Ef,dq)pf,Ef,dq=nil,nil,nil W,fq=Cq and 4975938 or 15237531,Cq Cq=nil end else if W<4195336.5 then W=jq and 12195244 or 7334767 jq=nil else W=Cq Cq=nil fq=pf pf=nil W=3904650 end end end end end end end end end end W=#E return Q(Eq)end,function(W,X,s)local N=h(X)local p=function(E,p,Z,q,j,L)return Y(W,{E,p;Z;q;j;L,[H[13]]=6},X,N,r and r(1)or s)end if E then E(p,s)end return p end,function(W,X,s)local N=h(X)local p=function(E,p,Z,q,j)return Y(W,{E,p;Z,q;j;[H[13]]=5},X,N,r and r(1)or s)end if E then E(p,s)end return p end,function(X)for W=1,#X,1 do n[X[W]]=n[X[W]]+1 end if s then local N=s(true)local E=W(N)E[H[20]],E[H[91]],E[H[150]]=X,e,function()return 3260191 end return N else return j({},{[H[91]]=e,[H[20]]=X,[H[150]]=function()return 3260191 end})end end,function(W,X,s)local N=h(X)local p=function(E,p,Z,q)return Y(W,{E,p,Z;q;[H[13]]=4},X,N,r and r(1)or s)end if E then E(p,s)end return p end,function(W)n[W]=n[W]-1 if 0==n[W]then n[W],M[W]=nil,nil end end,function(W,X,...)if r and W==r then local W=...if W==nil or W==1 then return X end end return W(...)end,{},function(W,X,s)local N=h(X)local p=function(E,p)return Y(W,{E;p;[H[13]]=2},X,N,r and r(1)or s)end if E then E(p,s)end return p end,function(W,X,H)local s=h(X)local N=function(...)return Y(W,K(...),X,s,r and r(1)or H)end if E then E(N,H)end return N end,function(...)return{[H[13]]=N(H[152],...);...}end,function(W,X,s)local N=h(X)local p=function(E)return Y(W,{E;[H[13]]=1},X,N,r and r(1)or s)end if E then E(p,s)end return p end,function(W,X,s)local N=h(X)local p=function()return Y(W,{[H[13]]=0},X,N,r and r(1)or s)end if E then E(p,s)end return p end,function()y=1+y n[y]=1 return y end,function(W,X,s)local N=h(X)local p=function(E,p,Z)return Y(W,{E,p,Z,[H[13]]=3},X,N,r and r(1)or s)end if E then E(p,s)end return p end,function(W)local X,H=1,W[1]while H do n[H],X=n[H]-1,1+X if 0==n[H]then n[H],M[H]=nil,nil end H=W[X]end end,function(W)return L(W,1,W[H[13]])end,{}return(b(12187330,{},k))(Q(Z))end)(getmetatable,newproxy,select,setfenv,tonumber,{[H[13]]=select(H[152],...),...},error,getfenv,setmetatable,unpack or table[X(-5820)],getfenv and getfenv()or _ENV)end)(...)
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TextChatService = game:GetService("TextChatService")
+local LogService = game:GetService("LogService")
+local UserInputService = game:GetService("UserInputService")
+local VirtualInputManager = game:GetService("VirtualInputManager")
+local RunService = game:GetService("RunService")
+local Lighting = game:GetService("Lighting")
+
+local LocalPlayer = Players.LocalPlayer or Players.PlayerAdded:Wait()
+local pGui = LocalPlayer:WaitForChild("PlayerGui")
+
+if getgenv and type(getgenv().EPiggyCleanup) == "function" then
+	pcall(getgenv().EPiggyCleanup)
+elseif type(_G.EPiggyCleanup) == "function" then
+	pcall(_G.EPiggyCleanup)
+end
+
+for _, gui in pairs(pGui:GetChildren()) do
+	if gui.Name == "MiniHub_Hender" then
+		gui:Destroy()
+	end
+end
+
+local GlobalConnections = {}
+local activeItemESPs = {}
+local activeBotHighlights = {}
+
+local function trackConn(conn)
+	if conn then
+		table.insert(GlobalConnections, conn)
+	end
+	return conn
+end
+
+local isMobileMode = false
+if getgenv and getgenv().DevHubIsMobile ~= nil then
+	isMobileMode = getgenv().DevHubIsMobile
+elseif getgenv and getgenv().DevHubDeviceMode ~= nil then
+	isMobileMode = (getgenv().DevHubDeviceMode == "Mobile")
+else
+	isMobileMode = UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled
+end
+
+local PC_BASE_WIDTH = 1920
+local PC_BASE_HEIGHT = 1080
+local SCALE_MULTIPLIER = 1.15
+local currentScale = 1
+local registeredScales = {}
+
+local function getScreenScale()
+	if not isMobileMode then
+		return 1
+	end
+	local cam = Workspace.CurrentCamera
+	if not cam then return 1 end
+	local vp = cam.ViewportSize
+	if vp.X <= 0 or vp.Y <= 0 then return 1 end
+	local baseScale = math.min(vp.X / PC_BASE_WIDTH, vp.Y / PC_BASE_HEIGHT)
+	return math.clamp(baseScale * SCALE_MULTIPLIER, 0.28, 1.35)
+end
+
+local function applyScale(uiElement)
+	local uiScale = uiElement:FindFirstChildOfClass("UIScale") or Instance.new("UIScale")
+	uiScale.Scale = currentScale
+	uiScale.Parent = uiElement
+	table.insert(registeredScales, uiScale)
+	return uiScale
+end
+
+local function updateAllScales()
+	currentScale = getScreenScale()
+	for i = #registeredScales, 1, -1 do
+		local s = registeredScales[i]
+		if s and s.Parent then
+			s.Scale = currentScale
+		else
+			table.remove(registeredScales, i)
+		end
+	end
+end
+
+currentScale = getScreenScale()
+if Workspace.CurrentCamera then
+	trackConn(Workspace.CurrentCamera:GetPropertyChangedSignal("ViewportSize"):Connect(updateAllScales))
+end
+
+local function attachDragAndClick(containerFrame, clickButton, onClickCallback)
+	local dragging = false
+	local dragInput = nil
+	local dragStart = nil
+	local startPos = nil
+	local moved = false
+
+	trackConn(clickButton.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragInput = input
+			dragStart = input.Position
+			startPos = containerFrame.Position
+			moved = false
+		end
+	end))
+
+	trackConn(clickButton.InputEnded:Connect(function(input)
+		if input == dragInput then
+			dragging = false
+			if not moved and onClickCallback then
+				onClickCallback()
+			end
+			dragInput = nil
+		end
+	end))
+
+	trackConn(UserInputService.InputChanged:Connect(function(input)
+		if dragging and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+			local delta = input.Position - dragStart
+			if delta.Magnitude > 8 then
+				moved = true
+			end
+			if moved then
+				containerFrame.Position = UDim2.new(
+					startPos.X.Scale,
+					startPos.X.Offset + delta.X,
+					startPos.Y.Scale,
+					startPos.Y.Offset + delta.Y
+				)
+			end
+		end
+	end))
+end
+
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "MiniHub_Hender"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.Parent = pGui
+
+local MainFrame = Instance.new("Frame")
+MainFrame.Name = "MainFrame"
+MainFrame.Parent = ScreenGui
+MainFrame.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
+MainFrame.BackgroundTransparency = 0.3
+MainFrame.BorderSizePixel = 0
+MainFrame.AnchorPoint = Vector2.new(1, 1)
+MainFrame.Position = UDim2.new(1, math.floor(-15 * currentScale), 1, math.floor(-15 * currentScale))
+MainFrame.Size = isMobileMode and UDim2.new(0, 230, 0, 265) or UDim2.new(0, 230, 0, 236)
+MainFrame.Active = true
+MainFrame.Draggable = true
+applyScale(MainFrame)
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Color = Color3.fromRGB(100, 40, 180)
+UIStroke.Thickness = 1
+UIStroke.Transparency = 0.5
+UIStroke.Parent = MainFrame
+
+local UICorner = Instance.new("UICorner")
+UICorner.CornerRadius = UDim.new(0, 15)
+UICorner.Parent = MainFrame
+
+local ButtonsParent = MainFrame
+
+if isMobileMode then
+	local MainMinBtn = Instance.new("TextButton")
+	MainMinBtn.Name = "Btn_MinimizeMain"
+	MainMinBtn.Size = UDim2.new(0, 26, 0, 22)
+	MainMinBtn.Position = UDim2.new(1, -10, 0, 7)
+	MainMinBtn.AnchorPoint = Vector2.new(1, 0)
+	MainMinBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+	MainMinBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
+	MainMinBtn.Text = "—"
+	MainMinBtn.Font = Enum.Font.GothamBold
+	MainMinBtn.TextSize = 13
+	MainMinBtn.AutoButtonColor = false
+	MainMinBtn.ZIndex = 5
+	MainMinBtn.Parent = MainFrame
+
+	local MainMinCorner = Instance.new("UICorner")
+	MainMinCorner.CornerRadius = UDim.new(0, 6)
+	MainMinCorner.Parent = MainMinBtn
+
+	local MainMinStroke = Instance.new("UIStroke")
+	MainMinStroke.Color = Color3.fromRGB(100, 40, 180)
+	MainMinStroke.Thickness = 1
+	MainMinStroke.Transparency = 0.4
+	MainMinStroke.Parent = MainMinBtn
+
+	local ButtonsContainer = Instance.new("Frame")
+	ButtonsContainer.Name = "ButtonsContainer"
+	ButtonsContainer.Size = UDim2.new(1, 0, 1, -28)
+	ButtonsContainer.Position = UDim2.new(0, 0, 0, 28)
+	ButtonsContainer.BackgroundTransparency = 1
+	ButtonsContainer.Parent = MainFrame
+	ButtonsParent = ButtonsContainer
+
+	local MiniMainContainer = Instance.new("Frame")
+	MiniMainContainer.Name = "MiniMainContainer"
+	MiniMainContainer.Size = UDim2.new(0, 62, 0, 62)
+	MiniMainContainer.AnchorPoint = Vector2.new(1, 1)
+	MiniMainContainer.Position = UDim2.new(1, math.floor(-15 * currentScale), 1, math.floor(-15 * currentScale))
+	MiniMainContainer.BackgroundTransparency = 1
+	MiniMainContainer.Visible = false
+	MiniMainContainer.Parent = ScreenGui
+	applyScale(MiniMainContainer)
+
+	local MiniMainBtn = Instance.new("TextButton")
+	MiniMainBtn.Name = "MiniMainBtn"
+	MiniMainBtn.Size = UDim2.new(1, 0, 1, 0)
+	MiniMainBtn.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
+	MiniMainBtn.BackgroundTransparency = 0.15
+	MiniMainBtn.RichText = true
+	MiniMainBtn.Text = "<font color='rgb(160, 60, 255)'>E</font><font color='rgb(255, 105, 180)'>Piggy</font>"
+	MiniMainBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+	MiniMainBtn.Font = Enum.Font.GothamBold
+	MiniMainBtn.TextSize = 15
+	MiniMainBtn.AutoButtonColor = false
+	MiniMainBtn.Parent = MiniMainContainer
+
+	local MiniMainCorner = Instance.new("UICorner")
+	MiniMainCorner.CornerRadius = UDim.new(0, 12)
+	MiniMainCorner.Parent = MiniMainBtn
+
+	local MiniMainStroke = Instance.new("UIStroke")
+	MiniMainStroke.Color = Color3.fromRGB(100, 40, 180)
+	MiniMainStroke.Thickness = 1.5
+	MiniMainStroke.Parent = MiniMainBtn
+
+	MainMinBtn.MouseButton1Click:Connect(function()
+		MainFrame.Visible = false
+		MiniMainContainer.Visible = true
+	end)
+
+	attachDragAndClick(MiniMainContainer, MiniMainBtn, function()
+		MiniMainContainer.Visible = false
+		MainFrame.Visible = true
+	end)
+end
+
+local UIListLayout = Instance.new("UIListLayout")
+UIListLayout.Parent = ButtonsParent
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+UIListLayout.Padding = UDim.new(0, isMobileMode and 12 or 14)
+
+local states = {BotESP = false, ItemAutoTP = false, BotTP = false}
+local buttons = {}
+local ActiveConnections = {BotESP = nil, AutoStart = nil, AutoStartFog = nil, ItemAutoTP = {}, BotTPLoop = false, BotTPFreeze = nil}
+
+local ItemMainFrame = Instance.new("Frame")
+ItemMainFrame.Name = "ItemAutoTPPanel"
+ItemMainFrame.Parent = ScreenGui
+ItemMainFrame.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
+ItemMainFrame.BackgroundTransparency = 0.3
+ItemMainFrame.BorderSizePixel = 0
+ItemMainFrame.AnchorPoint = Vector2.new(0, 1)
+ItemMainFrame.Position = UDim2.new(0, math.floor(15 * currentScale), 1, math.floor(-15 * currentScale))
+ItemMainFrame.Size = UDim2.new(0, 840, 0, 305)
+ItemMainFrame.Active = true
+ItemMainFrame.Draggable = true
+ItemMainFrame.Visible = false
+applyScale(ItemMainFrame)
+
+local ItemMainStroke = Instance.new("UIStroke")
+ItemMainStroke.Color = Color3.fromRGB(100, 40, 180)
+ItemMainStroke.Thickness = 1
+ItemMainStroke.Transparency = 0.5
+ItemMainStroke.Parent = ItemMainFrame
+
+local ItemMainCorner = Instance.new("UICorner")
+ItemMainCorner.CornerRadius = UDim.new(0, 15)
+ItemMainCorner.Parent = ItemMainFrame
+
+local ItemTitle = Instance.new("TextLabel")
+ItemTitle.Size = UDim2.new(1, 0, 0, 40)
+ItemTitle.BackgroundTransparency = 1
+ItemTitle.BorderSizePixel = 0
+ItemTitle.Text = ""
+ItemTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+ItemTitle.Font = Enum.Font.GothamBold
+ItemTitle.TextSize = 14
+ItemTitle.Parent = ItemMainFrame
+
+local MiniItemContainer = nil
+if isMobileMode then
+	local ItemMinBtn = Instance.new("TextButton")
+	ItemMinBtn.Name = "ItemMinBtn"
+	ItemMinBtn.Size = UDim2.new(0, 28, 0, 25)
+	ItemMinBtn.Position = UDim2.new(0, 10, 0, 7)
+	ItemMinBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+	ItemMinBtn.BorderSizePixel = 0
+	ItemMinBtn.Text = "—"
+	ItemMinBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
+	ItemMinBtn.Font = Enum.Font.GothamBold
+	ItemMinBtn.TextSize = 13
+	ItemMinBtn.AutoButtonColor = false
+	ItemMinBtn.ZIndex = 5
+	ItemMinBtn.Parent = ItemMainFrame
+
+	local ItemMinBtnCorner = Instance.new("UICorner")
+	ItemMinBtnCorner.CornerRadius = UDim.new(0, 6)
+	ItemMinBtnCorner.Parent = ItemMinBtn
+
+	local ItemMinBtnStroke = Instance.new("UIStroke")
+	ItemMinBtnStroke.Color = Color3.fromRGB(100, 40, 180)
+	ItemMinBtnStroke.Thickness = 1
+	ItemMinBtnStroke.Transparency = 0.4
+	ItemMinBtnStroke.Parent = ItemMinBtn
+
+	MiniItemContainer = Instance.new("Frame")
+	MiniItemContainer.Name = "MiniItemContainer"
+	MiniItemContainer.Size = UDim2.new(0, 62, 0, 66)
+	MiniItemContainer.AnchorPoint = Vector2.new(0, 1)
+	MiniItemContainer.Position = UDim2.new(0, math.floor(15 * currentScale), 1, math.floor(-15 * currentScale))
+	MiniItemContainer.BackgroundTransparency = 1
+	MiniItemContainer.Visible = false
+	MiniItemContainer.Parent = ScreenGui
+	applyScale(MiniItemContainer)
+
+	local MiniItemBtn = Instance.new("TextButton")
+	MiniItemBtn.Name = "MiniItemBtn"
+	MiniItemBtn.Size = UDim2.new(1, 0, 1, 0)
+	MiniItemBtn.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
+	MiniItemBtn.BackgroundTransparency = 0.15
+	MiniItemBtn.Text = ""
+	MiniItemBtn.AutoButtonColor = false
+	MiniItemBtn.Parent = MiniItemContainer
+
+	local MiniItemCorner = Instance.new("UICorner")
+	MiniItemCorner.CornerRadius = UDim.new(0, 12)
+	MiniItemCorner.Parent = MiniItemBtn
+
+	local MiniItemStroke = Instance.new("UIStroke")
+	MiniItemStroke.Color = Color3.fromRGB(100, 40, 180)
+	MiniItemStroke.Thickness = 1.5
+	MiniItemStroke.Parent = MiniItemBtn
+
+	local MiniItemIcon = Instance.new("ImageLabel")
+	MiniItemIcon.Size = UDim2.new(0, 38, 0, 38)
+	MiniItemIcon.Position = UDim2.new(0.5, -19, 0, 5)
+	MiniItemIcon.BackgroundTransparency = 1
+	MiniItemIcon.Image = "rbxthumb://type=Asset&id=87878569899584&w=150&h=150"
+	MiniItemIcon.ScaleType = Enum.ScaleType.Fit
+	MiniItemIcon.Active = false
+	MiniItemIcon.Parent = MiniItemBtn
+
+	local MiniItemLabel = Instance.new("TextLabel")
+	MiniItemLabel.Size = UDim2.new(1, 0, 0, 18)
+	MiniItemLabel.Position = UDim2.new(0, 0, 1, -20)
+	MiniItemLabel.BackgroundTransparency = 1
+	MiniItemLabel.Text = "Itens"
+	MiniItemLabel.TextColor3 = Color3.fromRGB(200, 150, 255)
+	MiniItemLabel.Font = Enum.Font.GothamBold
+	MiniItemLabel.TextSize = 13
+	MiniItemLabel.Active = false
+	MiniItemLabel.Parent = MiniItemBtn
+
+	ItemMinBtn.MouseButton1Click:Connect(function()
+		ItemMainFrame.Visible = false
+		MiniItemContainer.Visible = true
+	end)
+
+	attachDragAndClick(MiniItemContainer, MiniItemBtn, function()
+		MiniItemContainer.Visible = false
+		ItemMainFrame.Visible = true
+	end)
+end
+
+local ItemESPBtn = Instance.new("TextButton")
+ItemESPBtn.Size = UDim2.new(0, 65, 0, 25)
+ItemESPBtn.Position = UDim2.new(1, -150, 0, 7)
+ItemESPBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+ItemESPBtn.BorderSizePixel = 0
+ItemESPBtn.Text = "ESP: OFF"
+ItemESPBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
+ItemESPBtn.Font = Enum.Font.GothamBold
+ItemESPBtn.TextSize = 10
+ItemESPBtn.Parent = ItemMainFrame
+
+local ItemESPBtnCorner = Instance.new("UICorner")
+ItemESPBtnCorner.CornerRadius = UDim.new(0, 6)
+ItemESPBtnCorner.Parent = ItemESPBtn
+
+local ItemRefreshBtn = Instance.new("TextButton")
+ItemRefreshBtn.Size = UDim2.new(0, 70, 0, 25)
+ItemRefreshBtn.Position = UDim2.new(1, -75, 0, 7)
+ItemRefreshBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+ItemRefreshBtn.BorderSizePixel = 0
+ItemRefreshBtn.Text = "Atualizar"
+ItemRefreshBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
+ItemRefreshBtn.Font = Enum.Font.Gotham
+ItemRefreshBtn.TextSize = 11
+ItemRefreshBtn.Parent = ItemMainFrame
+
+local ItemRefreshBtnCorner = Instance.new("UICorner")
+ItemRefreshBtnCorner.CornerRadius = UDim.new(0, 6)
+ItemRefreshBtnCorner.Parent = ItemRefreshBtn
+
+local ItemScrollFrame = Instance.new("ScrollingFrame")
+ItemScrollFrame.Size = UDim2.new(1, -16, 1, -60)
+ItemScrollFrame.Position = UDim2.new(0, 8, 0, 50)
+ItemScrollFrame.BackgroundTransparency = 1
+ItemScrollFrame.ScrollBarThickness = 4
+ItemScrollFrame.ScrollBarImageColor3 = Color3.fromRGB(150, 50, 255)
+ItemScrollFrame.Parent = ItemMainFrame
+
+local ItemUIGridLayout = Instance.new("UIGridLayout")
+ItemUIGridLayout.Parent = ItemScrollFrame
+ItemUIGridLayout.CellPadding = UDim2.new(0, 10, 0, 10)
+ItemUIGridLayout.CellSize = UDim2.new(0, 105, 0, 105)
+ItemUIGridLayout.SortOrder = Enum.SortOrder.LayoutOrder
+
+local ItemResizeBtn = Instance.new("TextButton")
+ItemResizeBtn.Size = UDim2.new(0, 20, 0, 20)
+ItemResizeBtn.Position = UDim2.new(1, -15, 1, -15)
+ItemResizeBtn.BackgroundTransparency = 1
+ItemResizeBtn.Text = "↘"
+ItemResizeBtn.TextColor3 = Color3.fromRGB(180, 110, 255)
+ItemResizeBtn.Font = Enum.Font.GothamBold
+ItemResizeBtn.TextSize = 18
+ItemResizeBtn.ZIndex = 10
+ItemResizeBtn.Parent = ItemMainFrame
+
+local itemIsDraggingResize = false
+local itemDragStartPos
+local itemStartSize
+trackConn(ItemResizeBtn.InputBegan:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+		itemIsDraggingResize = true
+		itemDragStartPos = input.Position
+		itemStartSize = Vector2.new(ItemMainFrame.Size.X.Offset, ItemMainFrame.Size.Y.Offset)
+	end
+end))
+
+trackConn(UserInputService.InputChanged:Connect(function(input)
+	if itemIsDraggingResize and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+		local delta = (input.Position - itemDragStartPos) / currentScale
+		local rawWidth = itemStartSize.X + delta.X
+		local rawHeight = itemStartSize.Y + delta.Y
+		local cols = math.max(1, math.floor((rawWidth - 35) / 115 + 0.5))
+		local rows = math.max(1, math.floor((rawHeight - 75) / 115 + 0.5))
+		ItemMainFrame.Size = UDim2.new(0, 35 + (cols * 115), 0, 75 + (rows * 115))
+	end
+end))
+
+trackConn(UserInputService.InputEnded:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+		itemIsDraggingResize = false
+	end
+end))
+
+local itemColors = {
+	["red"] = Color3.fromRGB(255, 0, 0), ["green"] = Color3.fromRGB(0, 255, 0),
+	["yellow"] = Color3.fromRGB(255, 255, 0), ["white"] = Color3.fromRGB(255, 255, 255),
+	["orange"] = Color3.fromRGB(255, 128, 0), ["purple"] = Color3.fromRGB(170, 0, 255),
+	["cyan"] = Color3.fromRGB(0, 255, 255)
+}
+
+local itemImages = {
+	["whitekey"] = "87878569899584", ["redkey"] = "103223305333900",
+	["purplekey"] = "116970325245382", ["orangekey"] = "72917115511475",
+	["greenkey"] = "97417819286241", ["bluekey"] = "71767128258149",
+	["cyankey"] = "71767128258149", ["yellowkey"] = "89356948785596",
+	["plank"] = "102705605684854", ["board"] = "102705605684854",
+	["hammer"] = "106934444257255", ["wrench"] = "119938542741789",
+	["code"] = "75067846705377", ["gun"] = "77538124384956",
+	["pistol"] = "77538124384956", ["ammo"] = "120104796031618",
+	["geargreen"] = "96493960851982", ["gearred"] = "89367638414204"
+}
+
+local itemUseCoordinates = {
+	["redkey"] = { { pos = Vector3.new(34.077164, 81.627243, -74.912277), look = Vector3.new(-0.983126, -0.073990, -0.167298) } },
+	["orangekey"] = { { pos = Vector3.new(47.994766, 41.927277, -50.945976), look = Vector3.new(-0.148277, -0.128563, -0.980554) } },
+	["yellowkey"] = { { pos = Vector3.new(17.093927, 41.927277, -76.323280), look = Vector3.new(-0.432658, -0.568037, -0.700101) } },
+	["greenkey"] = { { pos = Vector3.new(-1.259485, 54.627502, -49.667545), look = Vector3.new(-0.989527, -0.137589, -0.043663) } },
+	["cyankey"] = { { pos = Vector3.new(18.726906, 52.549984, 18.495596), look = Vector3.new(0.991648, -0.128517, 0.010838) } },
+	["purplekey"] = { { pos = Vector3.new(23.984821, 41.927277, -10.268335), look = Vector3.new(-0.994855, -0.101303, -0.001505) } },
+	["whitekey"] = { { pos = Vector3.new(24.264011, 54.632290, -75.541046), look = Vector3.new(0.054916, -0.245177, -0.967922) } },
+	["gearred"] = { { pos = Vector3.new(19.045883, 52.549984, 18.302172), look = Vector3.new(-0.965840, -0.258316, -0.020653) } },
+	["geargreen"] = { { pos = Vector3.new(19.045883, 52.549984, 18.302172), look = Vector3.new(-0.965840, -0.258316, -0.020653) } },
+	["hammer"] = {
+		{ pos = Vector3.new(27.536821, 41.927277, -49.699253), look = Vector3.new(0.010628, -0.249588, 0.968294) },
+		{ pos = Vector3.new(21.315493, 54.627502, -78.871101), look = Vector3.new(0.009167, -0.137588, -0.990447) },
+		{ pos = Vector3.new(21.315493, 54.627502, -78.871101), look = Vector3.new(0.026386, 0.221117, -0.974890) }
+	},
+	["plank"] = { { pos = Vector3.new(14.166810, 81.627487, -71.763634), look = Vector3.new(-0.010893, -0.518132, 0.855232) } },
+	["wrench"] = {
+		{ pos = Vector3.new(-5.850616, 81.627243, -60.373707), look = Vector3.new(0.004360, -0.051132, -0.998682) },
+		{ pos = Vector3.new(16.252321, 54.627502, -78.942581), look = Vector3.new(0.131719, 0.198854, -0.971137) }
+	},
+	["code"] = { { pos = Vector3.new(31.000446, 54.627502, -79.881477), look = Vector3.new(0.050571, 0.212264, -0.975903) } }
+}
+
+local espEnabled = false
+local isCollectingItem = false
+
+local function cleanString(str) return string.gsub(string.lower(str), "[%s_]", "") end
+
+local function getItemSortOrder(name)
+	local cleanName = cleanString(name)
+	if string.find(cleanName, "redkey") then return 1 end
+	if string.find(cleanName, "orangekey") then return 2 end
+	if string.find(cleanName, "yellowkey") then return 3 end
+	if string.find(cleanName, "greenkey") then return 4 end
+	if string.find(cleanName, "bluekey") or string.find(cleanName, "cyankey") then return 5 end
+	if string.find(cleanName, "purplekey") then return 6 end
+	if string.find(cleanName, "whitekey") then return 7 end
+	if string.find(cleanName, "geargreen") or (string.find(cleanName, "gear") and string.find(cleanName, "green")) then return 10 end
+	if string.find(cleanName, "gearred") or (string.find(cleanName, "gear") and not string.find(cleanName, "green")) then return 11 end
+	if string.find(cleanName, "hammer") then return 12 end
+	if string.find(cleanName, "plank") or string.find(cleanName, "board") then return 13 end
+	if string.find(cleanName, "wrench") then return 14 end
+	if string.find(cleanName, "code") then return 15 end
+	if string.find(cleanName, "gun") or string.find(cleanName, "pistol") then return 98 end
+	if string.find(cleanName, "ammo") then return 99 end
+	return 50
+end
+
+local function getColorFromName(name)
+	local cleanName = cleanString(name)
+	if string.find(cleanName, "bluekey") or string.find(cleanName, "cyankey") then return Color3.fromRGB(0, 255, 255) end
+	if string.find(cleanName, "plank") or string.find(cleanName, "board") then return Color3.fromRGB(120, 70, 30) end
+	if string.find(cleanName, "ammo") then return Color3.fromRGB(212, 175, 55) end
+	if string.find(cleanName, "geargreen") or (string.find(cleanName, "gear") and string.find(cleanName, "green")) then return Color3.fromRGB(0, 130, 0) end
+	for colorName, colorValue in pairs(itemColors) do
+		if string.find(cleanName, colorName) then return colorValue end
+	end
+	return Color3.fromRGB(150, 150, 150)
+end
+
+local function getImageFromName(name)
+	local cleanName = cleanString(name)
+	local id = ""
+	if string.find(cleanName, "gear") or string.find(cleanName, "cog") then
+		if string.find(cleanName, "green") then id = itemImages["geargreen"] else id = itemImages["gearred"] end
+	else
+		for key, imgId in pairs(itemImages) do
+			if string.find(cleanName, key) then id = imgId break end
+		end
+	end
+	if id ~= "" then return "rbxthumb://type=Asset&id=" .. id .. "&w=150&h=150" end
+	return ""
+end
+
+local function identifyItem(part)
+	local color = string.lower(tostring(part.BrickColor))
+	local meshId = ""
+	if part:IsA("MeshPart") and part.MeshId ~= "" then
+		meshId = string.match(part.MeshId, "%d+") or ""
+	else
+		local specialMesh = part:FindFirstChildWhichIsA("SpecialMesh")
+		if specialMesh and specialMesh.MeshId ~= "" then
+			meshId = string.match(specialMesh.MeshId, "%d+") or ""
+		end
+	end
+
+	local name, display = "unknown", "Desconhecido"
+	if meshId == "456878024" then
+		if string.find(color, "red") then name = "redkey"; display = "Red Key"
+		elseif string.find(color, "blue") or string.find(color, "cyan") or string.find(color, "teal") or string.find(color, "toothpaste") then name = "cyankey"; display = "Cyan Key"
+		elseif string.find(color, "green") or string.find(color, "lime") then name = "greenkey"; display = "Green Key"
+		elseif string.find(color, "yellow") or string.find(color, "yeller") or string.find(color, "gold") then name = "yellowkey"; display = "Yellow Key"
+		elseif string.find(color, "purple") or string.find(color, "magenta") or string.find(color, "plum") or string.find(color, "alder") then name = "purplekey"; display = "Purple Key"
+		elseif string.find(color, "orange") then name = "orangekey"; display = "Orange Key"
+		elseif string.find(color, "white") or string.find(color, "pearl") or string.find(color, "institutional") then name = "whitekey"; display = "White Key"
+		else name = "whitekey"; display = "Key (" .. color .. ")" end
+	elseif meshId == "524706126" then
+		if string.find(color, "green") or string.find(color, "lime") or string.find(color, "olive") or string.find(color, "camo") or string.find(color, "mint") or string.find(color, "shamrock") then name = "geargreen"; display = "Green Gear"
+		else name = "gearred"; display = "Red Gear" end
+	elseif meshId == "16198309" then name = "hammer"; display = "Hammer"
+	elseif meshId == "16884681" then name = "wrench"; display = "Wrench"
+	elseif meshId == "" then
+		if string.find(color, "sienna") or string.find(color, "brown") or string.find(color, "wood") then name = "plank"; display = "Plank"
+		elseif string.find(color, "white") then name = "code"; display = "Code"
+		else name = "paper"; display = "Item (" .. color .. ")" end
+	else
+		name = "gun"; display = "Item"
+	end
+	return name, display
+end
+
+local function clearESP()
+	for i = #activeItemESPs, 1, -1 do
+		local espObj = activeItemESPs[i]
+		if espObj and espObj.Parent then
+			espObj:Destroy()
+		end
+		activeItemESPs[i] = nil
+	end
+end
+
+local function clearBotESP()
+	for i = #activeBotHighlights, 1, -1 do
+		local hl = activeBotHighlights[i]
+		if hl and hl.Parent then
+			hl:Destroy()
+		end
+		activeBotHighlights[i] = nil
+	end
+end
+
+local function applyESP(visualPart, internalName)
+	if not espEnabled then return end
+	if not visualPart or not visualPart:IsA("BasePart") then return end
+
+	local old = visualPart:FindFirstChild("DevHenderESP_Text")
+	if old then old:Destroy() end
+
+	local itemColor = getColorFromName(internalName)
+	local itemImage = getImageFromName(internalName)
+
+	local billboard = Instance.new("BillboardGui")
+	billboard.Name = "DevHenderESP_Text"
+	billboard.Adornee = visualPart
+	local espSize = math.max(18, math.floor(40 * currentScale))
+	billboard.Size = UDim2.new(0, espSize, 0, espSize)
+	billboard.StudsOffset = Vector3.new(0, 2, 0)
+	billboard.AlwaysOnTop = true
+	billboard.Parent = visualPart
+
+	local iconFrame = Instance.new("Frame")
+	iconFrame.Size = UDim2.new(1, 0, 1, 0)
+	iconFrame.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+	iconFrame.BorderSizePixel = 0
+	iconFrame.Parent = billboard
+
+	local uiCorner = Instance.new("UICorner")
+	uiCorner.CornerRadius = UDim.new(0, math.max(3, math.floor(6 * currentScale)))
+	uiCorner.Parent = iconFrame
+
+	local uiStroke = Instance.new("UIStroke")
+	uiStroke.Color = itemColor
+	uiStroke.Thickness = math.max(1, 2 * currentScale)
+	uiStroke.Parent = iconFrame
+
+	local pad = math.max(2, math.floor(4 * currentScale))
+	local iconImage = Instance.new("ImageLabel")
+	iconImage.Size = UDim2.new(1, -pad * 2, 1, -pad * 2)
+	iconImage.Position = UDim2.new(0, pad, 0, pad)
+	iconImage.BackgroundTransparency = 1
+	iconImage.Image = itemImage
+	iconImage.ScaleType = Enum.ScaleType.Fit
+	iconImage.Parent = iconFrame
+
+	table.insert(activeItemESPs, billboard)
+end
+
+local function teleportAndCleanClick(targetPart, internalName, itemObject)
+	if isCollectingItem then return false end
+	local character = LocalPlayer.Character
+	local hrp = character and character:FindFirstChild("HumanoidRootPart")
+	local camera = Workspace.CurrentCamera
+
+	if not hrp or not camera or not targetPart or not targetPart:IsA("BasePart") then
+		return false
+	end
+
+	isCollectingItem = true
+
+	local oldMinZoom = LocalPlayer.CameraMinZoomDistance
+	local oldMaxZoom = LocalPlayer.CameraMaxZoomDistance
+	local oldMouseBehavior = UserInputService.MouseBehavior
+	local oldCameraType = camera.CameraType
+	local oldCameraSubject = camera.CameraSubject
+	local oldCameraCFrame = camera.CFrame
+	local hiddenParts = {}
+
+	local function restoreHiddenParts()
+		for _, data in ipairs(hiddenParts) do
+			if data.obj and data.obj.Parent then
+				pcall(function() data.obj.Transparency = data.transparency end)
+				pcall(function() data.obj.CanCollide = data.canCollide end)
+				pcall(function() data.obj.CanQuery = data.canQuery end)
+			end
+		end
+		table.clear(hiddenParts)
+	end
+
+	local function clickCenter()
+		local viewport = camera.ViewportSize
+		local x = math.floor(viewport.X / 2)
+		local y = math.floor(viewport.Y / 2)
+
+		if isMobileMode then
+			pcall(function()
+				VirtualInputManager:SendMouseMoveEvent(x, y, game)
+			end)
+			task.wait(0.05)
+		end
+
+		pcall(function()
+			VirtualInputManager:SendMouseButtonEvent(x, y, 0, true, game, 1)
+		end)
+		task.wait(0.12)
+		pcall(function()
+			VirtualInputManager:SendMouseButtonEvent(x, y, 0, false, game, 1)
+		end)
+	end
+
+	local function aimCamera(look)
+		if not look or look.Magnitude < 0.001 then
+			return
+		end
+		local camPos = hrp.Position + Vector3.new(0, 1.5, 0)
+		camera.CFrame = CFrame.lookAt(camPos, camPos + look.Unit)
+	end
+
+	local function useAt(coords, skipUnanchorAnchor)
+		hrp.CFrame = CFrame.new(coords.pos)
+		task.wait(0.1)
+
+		if not skipUnanchorAnchor then
+			hrp.Anchored = false
+			task.wait(0.05)
+			hrp.Anchored = true
+			hrp.CFrame = CFrame.new(coords.pos)
+			task.wait(0.1)
+		end
+
+		aimCamera(coords.look)
+		task.wait(0.35)
+		clickCenter()
+		task.wait(0.35)
+	end
+
+	local ok = pcall(function()
+		local targetPos = targetPart.Position
+
+		camera.CameraType = Enum.CameraType.Scriptable
+		UserInputService.MouseBehavior = Enum.MouseBehavior.LockCenter
+		LocalPlayer.CameraMinZoomDistance = 0.5
+		LocalPlayer.CameraMaxZoomDistance = 0.5
+		task.wait(0.05)
+
+		hrp.Anchored = false
+		hrp.CFrame = CFrame.new(targetPos + Vector3.new(0, 6, 0), targetPos)
+		task.wait(0.15)
+		hrp.Anchored = true
+		hrp.CFrame = CFrame.new(targetPos + Vector3.new(0, 1.5, 3), targetPos)
+
+		local nearbyParts = Workspace:GetPartBoundsInRadius(targetPos, 12)
+		for _, part in ipairs(nearbyParts) do
+			if part:IsA("BasePart") and part ~= targetPart and not part:IsDescendantOf(character) then
+				table.insert(hiddenParts, {
+					obj = part,
+					transparency = part.Transparency,
+					canCollide = part.CanCollide,
+					canQuery = part.CanQuery,
+				})
+				part.Transparency = 1
+				part.CanCollide = false
+				pcall(function() part.CanQuery = false end)
+			end
+		end
+
+		task.wait(0.35)
+		local toItem = targetPos - hrp.Position
+		if toItem.Magnitude > 0.001 then
+			local facePosition = hrp.Position + toItem.Unit * 1.5
+			camera.CFrame = CFrame.lookAt(facePosition, targetPos)
+		end
+		task.wait(0.4)
+
+		local prompt = itemObject and itemObject:FindFirstChildWhichIsA("ProximityPrompt", true)
+		if prompt and type(fireproximityprompt) == "function" then
+			fireproximityprompt(prompt)
+		else
+			clickCenter()
+		end
+		task.wait(0.3)
+		restoreHiddenParts()
+
+		local dropOffs = itemUseCoordinates[internalName]
+		if dropOffs then
+			for i, coords in ipairs(dropOffs) do
+				local hammerThirdPoint = internalName == "hammer" and i == 3
+				useAt(coords, hammerThirdPoint)
+			end
+		end
+	end)
+
+	restoreHiddenParts()
+	pcall(function()
+		if hrp and hrp.Parent then
+			hrp.Anchored = false
+		end
+	end)
+	pcall(function() LocalPlayer.CameraMinZoomDistance = oldMinZoom end)
+	pcall(function() LocalPlayer.CameraMaxZoomDistance = oldMaxZoom end)
+	pcall(function() UserInputService.MouseBehavior = oldMouseBehavior end)
+	pcall(function() camera.CameraSubject = oldCameraSubject end)
+	pcall(function() camera.CameraType = oldCameraType end)
+	if oldCameraType == Enum.CameraType.Scriptable then
+		pcall(function() camera.CFrame = oldCameraCFrame end)
+	end
+
+	isCollectingItem = false
+
+	if not ok then
+		return false
+	end
+	return true
+end
+
+local function loadItems()
+	clearESP()
+
+	for _, child in pairs(ItemScrollFrame:GetChildren()) do
+		if child:IsA("TextButton") then child:Destroy() end
+	end
+
+	local itemsFound = 0
+	local itemCounts = {}
+
+	for _, obj in ipairs(Workspace:GetDescendants()) do
+		if obj.Name == "ItemPickupScript" and obj.Parent then
+			local itemPart = obj.Parent
+
+			if itemPart:FindFirstChildWhichIsA("ClickDetector", true) or itemPart:FindFirstChildWhichIsA("ProximityPrompt", true) then
+				local visualPart = itemPart
+				if not visualPart:IsA("BasePart") then
+					visualPart = itemPart:FindFirstChildWhichIsA("BasePart", true) or itemPart
+				end
+
+				local internalName, displayName = identifyItem(visualPart)
+				itemsFound = itemsFound + 1
+
+				itemCounts[displayName] = (itemCounts[displayName] or 0) + 1
+				local finalDisplayName = displayName
+				if itemCounts[displayName] > 1 then
+					finalDisplayName = displayName .. " " .. itemCounts[displayName]
+				end
+
+				applyESP(visualPart, internalName)
+
+				local ItemBtn = Instance.new("TextButton")
+				ItemBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+				ItemBtn.BorderSizePixel = 0
+				ItemBtn.Text = ""
+				ItemBtn.LayoutOrder = getItemSortOrder(internalName)
+				ItemBtn.Parent = ItemScrollFrame
+
+				local BtnCorner = Instance.new("UICorner")
+				BtnCorner.CornerRadius = UDim.new(0, 8)
+				BtnCorner.Parent = ItemBtn
+
+				local IconSquare = Instance.new("Frame")
+				IconSquare.Size = UDim2.new(0, 60, 0, 60)
+				IconSquare.Position = UDim2.new(0.5, -30, 0, 12)
+				IconSquare.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
+				IconSquare.BorderSizePixel = 0
+				IconSquare.Parent = ItemBtn
+
+				local SquareCorner = Instance.new("UICorner")
+				SquareCorner.CornerRadius = UDim.new(0, 6)
+				SquareCorner.Parent = IconSquare
+
+				local ItemIcon = Instance.new("ImageLabel")
+				ItemIcon.Size = UDim2.new(1, -6, 1, -6)
+				ItemIcon.Position = UDim2.new(0, 3, 0, 3)
+				ItemIcon.BackgroundTransparency = 1
+				ItemIcon.Image = getImageFromName(internalName)
+				ItemIcon.ScaleType = Enum.ScaleType.Fit
+				ItemIcon.Parent = IconSquare
+
+				local ItemNameText = Instance.new("TextLabel")
+				ItemNameText.Size = UDim2.new(1, 0, 0, 25)
+				ItemNameText.Position = UDim2.new(0, 0, 0, 75)
+				ItemNameText.BackgroundTransparency = 1
+				ItemNameText.Text = finalDisplayName
+				ItemNameText.TextColor3 = getColorFromName(internalName)
+				ItemNameText.Font = Enum.Font.GothamBold
+				ItemNameText.TextSize = 13
+				ItemNameText.Parent = ItemBtn
+
+				ItemBtn.MouseButton1Click:Connect(function()
+					if isCollectingItem then return end
+					local targetPart
+					if itemPart:IsA("BasePart") then
+						targetPart = itemPart
+					elseif itemPart:IsA("Model") and itemPart.PrimaryPart then
+						targetPart = itemPart.PrimaryPart
+					else
+						targetPart = itemPart:FindFirstChildWhichIsA("BasePart", true)
+					end
+
+					if targetPart and targetPart:IsA("BasePart") then
+						teleportAndCleanClick(targetPart, internalName, itemPart)
+
+						task.spawn(function()
+							task.wait(1)
+							if ScreenGui.Parent and ItemMainFrame.Parent then
+								loadItems()
+							end
+						end)
+					end
+				end)
+			end
+		end
+	end
+
+	local cols = math.max(1, math.floor((ItemMainFrame.Size.X.Offset - 35) / 115 + 0.5))
+	local rows = math.ceil(itemsFound / cols)
+	ItemScrollFrame.CanvasSize = UDim2.new(0, 0, 0, rows * 115)
+end
+
+ItemESPBtn.MouseButton1Click:Connect(function()
+	espEnabled = not espEnabled
+	if espEnabled then
+		ItemESPBtn.BackgroundColor3 = Color3.fromRGB(150, 50, 255)
+		ItemESPBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+		ItemESPBtn.Text = "ESP: ON"
+		loadItems()
+	else
+		ItemESPBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+		ItemESPBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
+		ItemESPBtn.Text = "ESP: OFF"
+		clearESP()
+	end
+end)
+ItemRefreshBtn.MouseButton1Click:Connect(loadItems)
+
+local aguardarCooldown = false
+
+ActiveConnections.AutoStartFog = trackConn(RunService.RenderStepped:Connect(function()
+	if Lighting.FogEnd ~= 100000 then
+		Lighting.FogEnd = 100000
+	end
+	if Lighting.FogStart ~= 100000 then
+		Lighting.FogStart = 100000
+	end
+end))
+
+local function ativarComboESkipPreciso()
+	for _, remote in pairs(ReplicatedStorage:GetDescendants()) do
+		if remote:IsA("RemoteEvent") then
+			local nome = string.lower(remote.Name)
+			if not (string.find(nome, "teleport") or string.find(nome, "book") or string.find(nome, "place")) then
+				pcall(function()
+					remote:FireServer("Swarm")
+					remote:FireServer("SetMode", "Swarm")
+					remote:FireServer("Mode", "Swarm")
+					remote:FireServer("Command", "SetMode", "Swarm")
+				end)
+			end
+		end
+	end
+
+	task.spawn(function()
+		local function enviarSkip()
+			if TextChatService.ChatVersion == Enum.ChatVersion.TextChatService then
+				local channel = TextChatService.TextChannels:FindFirstChild("RBXGeneral")
+				if channel then channel:SendAsync("/skip") end
+			else
+				local chatEvents = ReplicatedStorage:FindFirstChild("DefaultChatSystemChatEvents")
+				if chatEvents and chatEvents:FindFirstChild("SayMessageRequest") then
+					chatEvents.SayMessageRequest:FireServer("/skip", "All")
+				end
+			end
+		end
+
+		task.wait(1.5)
+		enviarSkip()
+
+		task.wait(2)
+		enviarSkip()
+
+		task.wait(5)
+		enviarSkip()
+
+		task.wait(26)
+		if ScreenGui.Parent and ItemMainFrame.Parent then
+			loadItems()
+			task.wait(2)
+			if ScreenGui.Parent and ItemMainFrame.Parent then
+				loadItems()
+			end
+		end
+	end)
+end
+
+ActiveConnections.AutoStart = trackConn(LogService.MessageOut:Connect(function(mensagem)
+	if string.match(mensagem, "EnterMatch") then
+		if not aguardarCooldown then
+			aguardarCooldown = true
+			ativarComboESkipPreciso()
+			task.wait(10)
+			aguardarCooldown = false
+		end
+	end
+end))
+
+local function toggleButton(id)
+	states[id] = not states[id]
+	local isActive = states[id]
+	local btn = buttons[id]
+
+	if btn then
+		if isActive then
+			btn.BackgroundColor3 = Color3.fromRGB(150, 50, 255)
+			btn.TextColor3 = Color3.fromRGB(255, 255, 255)
+		else
+			btn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+			btn.TextColor3 = Color3.fromRGB(200, 150, 255)
+		end
+	end
+
+	if id == "BotESP" then
+		if isActive then
+			local function applyBotESP(model)
+				if model:FindFirstChild("BotESP_HL") then return end
+				local highlight = Instance.new("Highlight")
+				highlight.Name = "BotESP_HL"
+				highlight.FillColor = Color3.fromRGB(255, 0, 0)
+				highlight.OutlineColor = Color3.fromRGB(255, 0, 0)
+				highlight.FillTransparency = 0.5
+				highlight.OutlineTransparency = 0
+				highlight.Adornee = model
+				highlight.Parent = model
+				table.insert(activeBotHighlights, highlight)
+			end
+
+			local function checkAndApply(model)
+				if not model or not model.Parent then return end
+				if not model:IsA("Model") or not model:FindFirstChildOfClass("Humanoid") then return end
+				if model:FindFirstAncestor("MainMenuScreen") then return end
+				if Players:GetPlayerFromCharacter(model) then return end
+				applyBotESP(model)
+			end
+
+			for _, obj in ipairs(Workspace:GetDescendants()) do
+				if obj:IsA("Model") then
+					checkAndApply(obj)
+				end
+			end
+
+			ActiveConnections.BotESP = Workspace.DescendantAdded:Connect(function(obj)
+				if not obj:IsA("Model") then return end
+				if obj:FindFirstAncestor("MainMenuScreen") then return end
+				task.delay(0.5, function()
+					if states.BotESP then
+						checkAndApply(obj)
+					end
+				end)
+			end)
+		else
+			if ActiveConnections.BotESP then
+				ActiveConnections.BotESP:Disconnect()
+				ActiveConnections.BotESP = nil
+			end
+			clearBotESP()
+		end
+	elseif id == "ItemAutoTP" then
+		ItemMainFrame.Visible = isActive
+		if MiniItemContainer then
+			MiniItemContainer.Visible = false
+		end
+		if isActive then
+			loadItems()
+		else
+			espEnabled = false
+			ItemESPBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+			ItemESPBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
+			ItemESPBtn.Text = "ESP: OFF"
+			clearESP()
+		end
+	elseif id == "BotTP" then
+		if isActive then
+			ActiveConnections.BotTPLoop = true
+			local botsFixados = {}
+
+			ActiveConnections.BotTPFreeze = RunService.Heartbeat:Connect(function()
+				for bot, cf in pairs(botsFixados) do
+					if bot and bot.Parent then
+						local hrp = bot:FindFirstChild("HumanoidRootPart")
+						if hrp then
+							hrp.Anchored = false
+							hrp.CFrame = cf
+							hrp.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+							hrp.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+						else
+							botsFixados[bot] = nil
+						end
+					else
+						botsFixados[bot] = nil
+					end
+				end
+			end)
+
+			task.spawn(function()
+				local fallbackCFrame = CFrame.new(55, 69, 34)
+				local posicoesBase = {
+					CFrame.new(64, 52.4, 11),
+					CFrame.new(64, 52.4, 15),
+					CFrame.new(64, 52.4, 19),
+					CFrame.new(64, 52.4, 23),
+					CFrame.new(64, 52.4, 27)
+				}
+				local ultimoMinutoTeleportado = ""
+				local cachedTimerLabel = nil
+
+				while ActiveConnections.BotTPLoop do
+					if not (cachedTimerLabel and cachedTimerLabel.Parent and cachedTimerLabel.Text:match("^%d+%:%d%d$")) then
+						cachedTimerLabel = nil
+						local pg = LocalPlayer:FindFirstChild("PlayerGui")
+						if pg then
+							for _, obj in ipairs(pg:GetDescendants()) do
+								if obj:IsA("TextLabel") and obj.Text:match("^%d+%:%d%d$") then
+									cachedTimerLabel = obj
+									break
+								end
+							end
+						end
+					end
+
+					if cachedTimerLabel then
+						local textoTempo = cachedTimerLabel.Text
+						if string.sub(textoTempo, -3) == ":29" or string.sub(textoTempo, -3) == ":25" then
+							if ultimoMinutoTeleportado ~= textoTempo then
+								ultimoMinutoTeleportado = textoTempo
+								local piggyFolder = Workspace:FindFirstChild("PiggyNPC")
+								if piggyFolder then
+									local botsDisponiveis = {}
+									for _, bot in pairs(piggyFolder:GetChildren()) do
+										if bot:IsA("Model") and bot:FindFirstChild("HumanoidRootPart") then
+											table.insert(botsDisponiveis, bot)
+										end
+									end
+
+									local posicoesMisturadas = {}
+									for i = 1, #posicoesBase do
+										table.insert(posicoesMisturadas, posicoesBase[i])
+									end
+
+									for i = #posicoesMisturadas, 2, -1 do
+										local j = math.random(1, i)
+										posicoesMisturadas[i], posicoesMisturadas[j] = posicoesMisturadas[j], posicoesMisturadas[i]
+									end
+
+									local novosBotsFixados = {}
+									for i, bot in ipairs(botsDisponiveis) do
+										if i <= 5 then
+											novosBotsFixados[bot] = posicoesMisturadas[i]
+										else
+											novosBotsFixados[bot] = fallbackCFrame
+										end
+									end
+									botsFixados = novosBotsFixados
+								end
+							end
+						end
+					end
+					task.wait(0.5)
+				end
+			end)
+		else
+			ActiveConnections.BotTPLoop = false
+			if ActiveConnections.BotTPFreeze then
+				ActiveConnections.BotTPFreeze:Disconnect()
+				ActiveConnections.BotTPFreeze = nil
+			end
+		end
+	end
+end
+
+local function cleanupAll()
+	states.BotESP = false
+	states.ItemAutoTP = false
+	states.BotTP = false
+	espEnabled = false
+	ActiveConnections.BotTPLoop = false
+
+	if ActiveConnections.BotESP then ActiveConnections.BotESP:Disconnect(); ActiveConnections.BotESP = nil end
+	if ActiveConnections.BotTPFreeze then ActiveConnections.BotTPFreeze:Disconnect(); ActiveConnections.BotTPFreeze = nil end
+
+	for i = #GlobalConnections, 1, -1 do
+		local conn = GlobalConnections[i]
+		if conn then
+			pcall(function() conn:Disconnect() end)
+		end
+		GlobalConnections[i] = nil
+	end
+
+	clearESP()
+	clearBotESP()
+end
+
+if getgenv then
+	getgenv().EPiggyCleanup = cleanupAll
+end
+_G.EPiggyCleanup = cleanupAll
+
+local confirmBox = Instance.new("Frame")
+confirmBox.Size = UDim2.new(0, 280, 0, 160)
+confirmBox.AnchorPoint = Vector2.new(0.5, 0.5)
+confirmBox.Position = UDim2.new(0.5, 0, 0.5, 0)
+confirmBox.BackgroundColor3 = Color3.fromRGB(20, 10, 35)
+confirmBox.BackgroundTransparency = 0.1
+confirmBox.BorderSizePixel = 0
+confirmBox.Visible = false
+confirmBox.Parent = ScreenGui
+applyScale(confirmBox)
+
+local strokeConfirm = Instance.new("UIStroke")
+strokeConfirm.Color = Color3.fromRGB(100, 40, 180)
+strokeConfirm.Thickness = 1
+strokeConfirm.Parent = confirmBox
+
+local cornerConfirm = Instance.new("UICorner")
+cornerConfirm.CornerRadius = UDim.new(0, 12)
+cornerConfirm.Parent = confirmBox
+
+local confirmLabel = Instance.new("TextLabel")
+confirmLabel.Size = UDim2.new(1, -20, 0.5, 0)
+confirmLabel.Position = UDim2.new(0, 10, 0.05, 0)
+confirmLabel.Text = "Deseja iniciar a Auto Farm?\nFaça isso enquanto estiver na tela do menu principal"
+confirmLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+confirmLabel.BackgroundTransparency = 1
+confirmLabel.Font = Enum.Font.GothamBold
+confirmLabel.TextSize = 16
+confirmLabel.TextWrapped = true
+confirmLabel.Parent = confirmBox
+
+local btnYes = Instance.new("TextButton")
+btnYes.Size = UDim2.new(0.4, 0, 0, 40)
+btnYes.Position = UDim2.new(0.07, 0, 0.6, 0)
+btnYes.Text = "Sim"
+btnYes.TextSize = 18
+btnYes.TextColor3 = Color3.fromRGB(255, 255, 255)
+btnYes.BackgroundColor3 = Color3.fromRGB(50, 150, 50)
+btnYes.Font = Enum.Font.GothamBold
+btnYes.Parent = confirmBox
+
+local cornerYes = Instance.new("UICorner")
+cornerYes.CornerRadius = UDim.new(0, 8)
+cornerYes.Parent = btnYes
+
+local btnNo = Instance.new("TextButton")
+btnNo.Size = UDim2.new(0.4, 0, 0, 40)
+btnNo.Position = UDim2.new(0.53, 0, 0.6, 0)
+btnNo.Text = "Não"
+btnNo.TextSize = 18
+btnNo.TextColor3 = Color3.fromRGB(255, 255, 255)
+btnNo.BackgroundColor3 = Color3.fromRGB(170, 50, 50)
+btnNo.Font = Enum.Font.GothamBold
+btnNo.Parent = confirmBox
+
+local cornerNo = Instance.new("UICorner")
+cornerNo.CornerRadius = UDim.new(0, 8)
+cornerNo.Parent = btnNo
+
+btnYes.MouseButton1Click:Connect(function()
+	confirmBox.Visible = false
+	cleanupAll()
+
+	for _, gui in pairs(pGui:GetChildren()) do
+		if gui:IsA("ScreenGui") and (gui.Name == "MiniHub_Hender" or gui.Name == "EPiggyItemHub") then
+			gui:Destroy()
+		end
+	end
+
+	task.wait(1)
+
+	local success, scriptContent = pcall(function()
+		return game:HttpGet("https://raw.githubusercontent.com/DevHender/devhub/main/AutoFarm.lua", true)
+	end)
+
+	if success and scriptContent then
+		local func = loadstring(scriptContent)
+		if func then
+			pcall(func)
+		end
+	end
+end)
+
+btnNo.MouseButton1Click:Connect(function()
+	confirmBox.Visible = false
+end)
+
+local function createButton(id, labelText, order)
+	local btn = Instance.new("TextButton")
+	btn.Size = UDim2.new(0, 190, 0, 40)
+	btn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+	btn.BackgroundTransparency = 0
+	btn.Text = labelText
+	btn.TextColor3 = Color3.fromRGB(200, 150, 255)
+	btn.Font = Enum.Font.GothamBold
+	btn.TextSize = 16
+	btn.LayoutOrder = order
+	btn.Parent = ButtonsParent
+
+	local btnCorner = Instance.new("UICorner")
+	btnCorner.CornerRadius = UDim.new(0, 8)
+	btnCorner.Parent = btn
+
+	buttons[id] = btn
+
+	btn.MouseButton1Click:Connect(function()
+		if id == "AutoFarm" then
+			confirmBox.Visible = true
+		else
+			toggleButton(id)
+		end
+	end)
+end
+
+createButton("BotESP", "Bot ESP", 1)
+createButton("ItemAutoTP", "Item Auto TP", 2)
+createButton("BotTP", "Bot TP", 3)
+createButton("AutoFarm", "Auto Farm", 4)
