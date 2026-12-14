@@ -98,7 +98,7 @@ strokeMain.Parent = mainFrame
  
 local title = Instance.new("TextLabel")
 title.Name = "Title"
-title.Text = '<b><font color="rgb(255,255,255)">Dev</font><font color="rgb(150,50,255)">Hub v2.5</font></b>'
+title.Text = '<b><font color="rgb(255,255,255)">Dev</font><font color="rgb(150,50,255)">Hub v2.6</font></b>'
 title.Position = UDim2.new(0, 0, 0, 22)
 title.Size = UDim2.new(1, 0, 0, 45)
 title.BackgroundTransparency = 1
@@ -478,7 +478,7 @@ confirmBtn.MouseButton1Click:Connect(function()
 					}
 				},
 				["footer"] = {
-					["text"] = "DevHub v2.5 • Logger"
+					["text"] = "DevHub v2.6 • Logger"
 				},
 				["timestamp"] = DateTime.now():ToIsoDate()
 			}}
@@ -511,7 +511,7 @@ confirmBtn.MouseButton1Click:Connect(function()
 					}
 				},
 				["footer"] = {
-					["text"] = "DevHub v2.5 • Relatório Geral"
+					["text"] = "DevHub v2.6 • Relatório Geral"
 				},
 				["timestamp"] = DateTime.now():ToIsoDate()
 			}}
