@@ -897,7 +897,6 @@ local function executarAutomacaoDeItens()
 		end)
 	end
 
-	-- 3 segundos parado dando 1 clique por segundo para usar a chave branca
 	for _ = 1, 3 do
 		task.wait(0.85)
 		if not isAlive() then return end
@@ -922,14 +921,12 @@ local function executarAutomacaoDeItens()
 	if VirtualInputManager then
 		pcall(function() VirtualInputManager:SendKeyEvent(true, Enum.KeyCode.W, false, game) end)
 
-		-- Primeiros 2 segundos andando para frente com 1 clique por segundo
 		for _ = 1, 2 do
 			task.wait(0.85)
 			if not isAlive() then break end
 			clicarCentroTela()
 		end
 
-		-- Restante dos 4 segundos andando para frente
 		if isAlive() then
 			task.wait(2)
 		end

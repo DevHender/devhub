@@ -246,7 +246,7 @@ UIListLayout.Padding = UDim.new(0, isMobileMode and 12 or 14)
 
 local states = {BotESP = false, ItemAutoTP = false, BotTP = false}
 local buttons = {}
-local ActiveConnections = {BotESP = nil, AutoStart = nil, AutoStartFog = nil, ItemAutoTP = {}, BotTPLoop = false, BotTPFreeze = nil}
+local ActiveConnections = {BotESP = nil, AutoStartFog = nil, ItemAutoTP = {}, BotTPLoop = false, BotTPFreeze = nil}
 
 local ItemMainFrame = Instance.new("Frame")
 ItemMainFrame.Name = "ItemAutoTPPanel"
@@ -921,73 +921,12 @@ ItemESPBtn.MouseButton1Click:Connect(function()
 end)
 ItemRefreshBtn.MouseButton1Click:Connect(loadItems)
 
-local aguardarCooldown = false
-
 ActiveConnections.AutoStartFog = trackConn(RunService.RenderStepped:Connect(function()
 	if Lighting.FogEnd ~= 100000 then
 		Lighting.FogEnd = 100000
 	end
 	if Lighting.FogStart ~= 100000 then
 		Lighting.FogStart = 100000
-	end
-end))
-
-local function ativarComboESkipPreciso()
-	for _, remote in pairs(ReplicatedStorage:GetDescendants()) do
-		if remote:IsA("RemoteEvent") then
-			local nome = string.lower(remote.Name)
-			if not (string.find(nome, "teleport") or string.find(nome, "book") or string.find(nome, "place")) then
-				pcall(function()
-					remote:FireServer("Swarm")
-					remote:FireServer("SetMode", "Swarm")
-					remote:FireServer("Mode", "Swarm")
-					remote:FireServer("Command", "SetMode", "Swarm")
-				end)
-			end
-		end
-	end
-
-	task.spawn(function()
-		local function enviarSkip()
-			if TextChatService.ChatVersion == Enum.ChatVersion.TextChatService then
-				local channel = TextChatService.TextChannels:FindFirstChild("RBXGeneral")
-				if channel then channel:SendAsync("/skip") end
-			else
-				local chatEvents = ReplicatedStorage:FindFirstChild("DefaultChatSystemChatEvents")
-				if chatEvents and chatEvents:FindFirstChild("SayMessageRequest") then
-					chatEvents.SayMessageRequest:FireServer("/skip", "All")
-				end
-			end
-		end
-
-		task.wait(1.5)
-		enviarSkip()
-
-		task.wait(2)
-		enviarSkip()
-
-		task.wait(5)
-		enviarSkip()
-
-		task.wait(26)
-		if ScreenGui.Parent and ItemMainFrame.Parent then
-			loadItems()
-			task.wait(2)
-			if ScreenGui.Parent and ItemMainFrame.Parent then
-				loadItems()
-			end
-		end
-	end)
-end
-
-ActiveConnections.AutoStart = trackConn(LogService.MessageOut:Connect(function(mensagem)
-	if string.match(mensagem, "EnterMatch") then
-		if not aguardarCooldown then
-			aguardarCooldown = true
-			ativarComboESkipPreciso()
-			task.wait(10)
-			aguardarCooldown = false
-		end
 	end
 end))
 
