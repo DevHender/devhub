@@ -917,6 +917,9 @@ local function executarAutomacaoDeItens()
 		clicarCentroTela()
 	end
 
+	task.wait(15)
+	if not isAlive() then return end
+
 	pcall(function()
 		local camera = Workspace.CurrentCamera
 		if camera then
