@@ -740,35 +740,49 @@ local processandoReset = false
 local ultimoValorTokens = tokensObj.Value
 local acionarResetPosMedia
 
+local function atualizarTokensObj()
+	local data = LocalPlayer:FindFirstChild("Data")
+	local dados = data and data:FindFirstChild("PlayerData")
+	local atual = dados and dados:FindFirstChild("Currency")
+	if atual then
+		tokensObj = atual
+	end
+	return tokensObj
+end
+
 local function atualizarMediaCiclo()
 	local calcTime = activeTime
 	if calcTime <= 0 then
 		calcTime = 1
 	end
-	local currentEarned = tokensObj.Value - initialTokens
+	local currentEarned = atualizarTokensObj().Value - initialTokens
 	local tokensPerHour = math.floor((currentEarned / calcTime) * 3600)
 	rateLabel.Text = "≈ " .. tostring(tokensPerHour) .. " Token/h"
 end
 
-local tokenConn
-tokenConn = tokensObj.Changed:Connect(function(novoValor)
-	if not isAlive() then
-		if tokenConn then pcall(function() tokenConn:Disconnect() end) end
-		return
-	end
+local function verificarTokens()
+	if not isAlive() then return false end
+	local novoValor = atualizarTokensObj().Value
 	if novoValor > ultimoValorTokens then
 		ultimoValorTokens = novoValor
 		tokens = novoValor - initialTokens
 		tokenLabel.Text = "+" .. tostring(tokens) .. " Token"
 		atualizarMediaCiclo()
-		if not processandoReset and acionarResetPosMedia then
-			processandoReset = true
-			task.spawn(function()
-				acionarResetPosMedia()
-				processandoReset = false
-			end)
+		if acionarResetPosMedia then
+			task.spawn(acionarResetPosMedia)
 		end
+		return true
 	end
+	return false
+end
+
+local tokenConn
+tokenConn = tokensObj.Changed:Connect(function()
+	if not isAlive() then
+		if tokenConn then pcall(function() tokenConn:Disconnect() end) end
+		return
+	end
+	verificarTokens()
 end)
 trackConn(tokenConn)
 
@@ -936,12 +950,15 @@ local function executarAutomacaoDeItens()
 end
 
 acionarResetPosMedia = function()
+	if processandoReset or cicloConcluido then return end
+	processandoReset = true
 	resetPlayer()
 	task.wait(5.1)
 	if isAlive() then
 		clickMarkerPosition()
 	end
 	cicloConcluido = true
+	processandoReset = false
 end
 
 local function executarCiclo()
@@ -964,6 +981,17 @@ local function executarCiclo()
 	task.wait(27)
 	if not isAlive() then return end
 	executarAutomacaoDeItens()
+	local esperaTokens = 0
+	while isAlive() and not cicloConcluido and not processandoReset and esperaTokens < 15 do
+		if verificarTokens() then
+			break
+		end
+		task.wait(0.25)
+		esperaTokens = esperaTokens + 0.25
+	end
+	if isAlive() and not cicloConcluido and not processandoReset then
+		acionarResetPosMedia()
+	end
 end
 
 local function iniciarLoopDaAutomacao()
