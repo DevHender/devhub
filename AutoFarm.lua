@@ -757,16 +757,13 @@ corner.Parent = circle
 local isFarming = false
 local activeTime = 0
 
-local pastaData = LocalPlayer:WaitForChild("Data")
-local playerData = pastaData:WaitForChild("PlayerData")
-local tokensObj = playerData:WaitForChild("Currency")
-local initialTokens = tokensObj.Value
-local tokens = 0
+local xpObj = nil
+local xpGanho = 0
 
 local bgColor = Color3.fromRGB(15, 8, 25)
 local strokeColor = Color3.fromRGB(90, 34, 139)
 local elementBgColor = Color3.fromRGB(22, 12, 35)
-local tokenTextColor = Color3.fromRGB(160, 60, 255)
+local xpTextColor = Color3.fromRGB(160, 60, 255)
 local white = Color3.fromRGB(255, 255, 255)
 local gray = Color3.fromRGB(200, 200, 200)
 
@@ -838,15 +835,15 @@ listLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
 listLayout.VerticalAlignment = Enum.VerticalAlignment.Center
 listLayout.Padding = UDim.new(0, 8)
 
-local tokenLabel = Instance.new("TextLabel")
-tokenLabel.BackgroundTransparency = 1
-tokenLabel.Size = UDim2.new(1, 0, 0, 20)
-tokenLabel.Text = "+0 Token"
-tokenLabel.Font = Enum.Font.GothamBold
-tokenLabel.TextSize = 15
-tokenLabel.TextColor3 = tokenTextColor
-tokenLabel.LayoutOrder = 1
-tokenLabel.Parent = statsFrame
+local xpLabel = Instance.new("TextLabel")
+xpLabel.BackgroundTransparency = 1
+xpLabel.Size = UDim2.new(1, 0, 0, 20)
+xpLabel.Text = "XP: procurando"
+xpLabel.Font = Enum.Font.GothamBold
+xpLabel.TextSize = 15
+xpLabel.TextColor3 = xpTextColor
+xpLabel.LayoutOrder = 1
+xpLabel.Parent = statsFrame
 
 local timerLabel = Instance.new("TextLabel")
 timerLabel.BackgroundTransparency = 1
@@ -861,7 +858,7 @@ timerLabel.Parent = statsFrame
 local rateLabel = Instance.new("TextLabel")
 rateLabel.BackgroundTransparency = 1
 rateLabel.Size = UDim2.new(1, 0, 0, 20)
-rateLabel.Text = "≈ 0 Token/h"
+rateLabel.Text = "≈ 0 XP/h"
 rateLabel.Font = Enum.Font.GothamBold
 rateLabel.TextSize = 14
 rateLabel.TextColor3 = white
@@ -892,17 +889,43 @@ if Workspace.CurrentCamera then
 end
 local cicloConcluido = false
 local processandoReset = false
-local ultimoValorTokens = tokensObj.Value
+local ultimoValorXP = nil
 local acionarResetPosMedia
 
-local function atualizarTokensObj()
+local function encontrarXPObj()
+	local melhor = nil
+	local melhorPontuacao = -1
+	local raizes = {}
 	local data = LocalPlayer:FindFirstChild("Data")
-	local dados = data and data:FindFirstChild("PlayerData")
-	local atual = dados and dados:FindFirstChild("Currency")
-	if atual then
-		tokensObj = atual
+	if data then table.insert(raizes, data) end
+	local leaderstats = LocalPlayer:FindFirstChild("leaderstats")
+	if leaderstats then table.insert(raizes, leaderstats) end
+	for _, raiz in ipairs(raizes) do
+		for _, obj in ipairs(raiz:GetDescendants()) do
+			if obj:IsA("ValueBase") and type(obj.Value) == "number" then
+				local nome = cleanString(obj.Name)
+				local caminho = cleanString(obj:GetFullName())
+				local pontuacao = -1
+				if nome == "xp" or nome == "seasonxp" or nome == "experience" or nome == "experiencepoints" then
+					pontuacao = 100
+				elseif string.find(nome, "xp") and not string.find(nome, "level") then
+					pontuacao = 80
+				elseif string.find(nome, "experience") and not string.find(nome, "level") then
+					pontuacao = 70
+				elseif string.find(caminho, "season") and string.find(nome, "progress") then
+					pontuacao = 60
+				end
+				if pontuacao > melhorPontuacao then
+					melhor = obj
+					melhorPontuacao = pontuacao
+				end
+			end
+		end
 	end
-	return tokensObj
+	if melhor then
+		xpObj = melhor
+	end
+	return xpObj
 end
 
 local function atualizarMediaCiclo()
@@ -910,36 +933,56 @@ local function atualizarMediaCiclo()
 	if calcTime <= 0 then
 		calcTime = 1
 	end
-	local currentEarned = atualizarTokensObj().Value - initialTokens
-	local tokensPerHour = math.floor((currentEarned / calcTime) * 3600)
-	rateLabel.Text = "≈ " .. tostring(tokensPerHour) .. " Token/h"
+	local xpPerHour = math.floor((xpGanho / calcTime) * 3600)
+	rateLabel.Text = "≈ " .. tostring(xpPerHour) .. " XP/h"
 end
 
-local function verificarTokens()
+local xpConn = nil
+local function conectarXPObj()
+	local objAnterior = xpObj
+	local obj = encontrarXPObj()
+	if not obj then return nil end
+	if xpConn and xpConn.Connected and objAnterior == obj then return obj end
+	if xpConn then pcall(function() xpConn:Disconnect() end) end
+	xpConn = obj.Changed:Connect(function()
+		if isAlive() then verificarXP() end
+	end)
+	trackConn(xpConn)
+	return obj
+end
+
+function verificarXP()
 	if not isAlive() then return false end
-	local novoValor = atualizarTokensObj().Value
-	if novoValor > ultimoValorTokens then
-		ultimoValorTokens = novoValor
-		tokens = novoValor - initialTokens
-		tokenLabel.Text = "+" .. tostring(tokens) .. " Token"
-		atualizarMediaCiclo()
-		return true
+	local obj = conectarXPObj()
+	if not obj then
+		xpLabel.Text = "XP: procurando"
+		return false
 	end
-	return false
+	local novoValor = obj.Value
+	if ultimoValorXP == nil then
+		ultimoValorXP = novoValor
+		xpLabel.Text = "+" .. tostring(xpGanho) .. " XP"
+		atualizarMediaCiclo()
+		return false
+	end
+	if novoValor > ultimoValorXP then
+		xpGanho = xpGanho + (novoValor - ultimoValorXP)
+	elseif novoValor < ultimoValorXP then
+		xpGanho = xpGanho + novoValor
+	else
+		return false
+	end
+	ultimoValorXP = novoValor
+	xpLabel.Text = "+" .. tostring(xpGanho) .. " XP"
+	atualizarMediaCiclo()
+	return true
 end
 
-local tokenConn
-tokenConn = tokensObj.Changed:Connect(function()
-	if not isAlive() then
-		if tokenConn then pcall(function() tokenConn:Disconnect() end) end
-		return
-	end
-	verificarTokens()
-end)
-trackConn(tokenConn)
+verificarXP()
 
 task.spawn(function()
 	while isAlive() and task.wait(1) do
+		verificarXP()
 		if isFarming then
 			activeTime = activeTime + 1
 			local hours = math.floor(activeTime / 3600)
@@ -1126,7 +1169,7 @@ local function executarCiclo()
 	if not isAlive() then return end
 	executarAutomacaoDeItens()
 	task.wait(5)
-	verificarTokens()
+	verificarXP()
 	if isAlive() and not cicloConcluido and not processandoReset then
 		acionarResetPosMedia()
 	end
