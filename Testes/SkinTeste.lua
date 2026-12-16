@@ -160,6 +160,59 @@ local function captureSkin()
 	end
 end
 
+
+local function applyLocalMorph(id)
+	local character = LocalPlayer.Character
+	if not character then return false, "sem personagem" end
+	local hrp = character:FindFirstChild("HumanoidRootPart")
+	if not hrp then return false, "sem HumanoidRootPart" end
+	local model = nil
+	local roots = {ReplicatedStorage, game:GetService("Workspace")}
+	for _, root in ipairs(roots) do
+		for _, obj in ipairs(root:GetDescendants()) do
+			if obj:IsA("Model") and cleanText(obj.Name) == cleanText(id) and not obj:IsDescendantOf(character) then
+				model = obj
+				break
+			end
+		end
+		if model then break end
+	end
+	if not model then return false, "modelo não encontrado no cliente" end
+	local old = character:FindFirstChild("DevHubSkinMorph")
+	if old then old:Destroy() end
+	local clone = model:Clone()
+	clone.Name = "DevHubSkinMorph"
+	for _, obj in ipairs(clone:GetDescendants()) do
+		if obj:IsA("BasePart") then
+			obj.CanCollide = false
+			obj.CanQuery = false
+			obj.CanTouch = false
+			obj.Massless = true
+		elseif obj:IsA("Humanoid") or obj:IsA("Script") or obj:IsA("LocalScript") then
+			obj:Destroy()
+		end
+	end
+	local cloneRoot = clone:FindFirstChild("HumanoidRootPart") or clone:FindFirstChildWhichIsA("BasePart", true)
+	if not cloneRoot then
+		clone:Destroy()
+		return false, "modelo sem parte principal"
+	end
+	clone.Parent = character
+	clone:PivotTo(hrp.CFrame)
+	local weld = Instance.new("WeldConstraint")
+	weld.Part0 = hrp
+	weld.Part1 = cloneRoot
+	weld.Parent = cloneRoot
+	for _, obj in ipairs(character:GetDescendants()) do
+		if obj:IsA("BasePart") and obj ~= hrp and not obj:IsDescendantOf(clone) then
+			obj.Transparency = 1
+		elseif (obj:IsA("Decal") or obj:IsA("Texture")) and not obj:IsDescendantOf(clone) then
+			obj.Transparency = 1
+		end
+	end
+	return true, model:GetFullName()
+end
+
 local function applySkin(id)
 	id = tostring(id or "")
 	if id == "" then
@@ -188,7 +241,8 @@ local function applySkin(id)
 			end
 		end
 	end
-	status.Text = "Tentei aplicar: " .. id .. "\nValores alterados: " .. changed .. " | Remotes chamados: " .. fired .. "\nSe só mudar na tua tela, é visual local. Se não mudar nada, me manda o ID capturado."
+	local morphOk, morphInfo = applyLocalMorph(id)
+	status.Text = "Tentei aplicar: " .. id .. "\nValores: " .. changed .. " | Remotes: " .. fired .. "\nMorph local: " .. tostring(morphOk) .. " (" .. tostring(morphInfo) .. ")"
 end
 
 local function refreshList()
