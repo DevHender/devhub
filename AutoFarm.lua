@@ -8,6 +8,7 @@ local CollectionService = game:GetService("CollectionService")
 local UserInputService = game:GetService("UserInputService")
 local GuiService = game:GetService("GuiService")
 local LogService = game:GetService("LogService")
+local RunService = game:GetService("RunService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local okVim, VirtualInputManager = pcall(function()
@@ -339,25 +340,35 @@ end
 
 local function enviarConfigLobby()
 	for _, remote in ipairs(cachedRemotes) do
-		pcall(function() remote:FireServer("SetMap", "School") end)
-		pcall(function() remote:FireServer("Map", "School") end)
-		pcall(function() remote:FireServer("SetMode", "Swarm") end)
-		pcall(function() remote:FireServer("Mode", "Swarm") end)
-		pcall(function() remote:FireServer("Swarm") end)
+		pcall(function() remote:FireServer("SetMap", "House") end)
+		pcall(function() remote:FireServer("Map", "House") end)
+		pcall(function() remote:FireServer("SetMode", "Bot") end)
+		pcall(function() remote:FireServer("Mode", "Bot") end)
+		pcall(function() remote:FireServer("Bot") end)
 	end
 end
 
 local itemUseCoordinates = {
-	["whitekey"] = {
-		{ pos = Vector3.new(79.538010, -10.099997, -151.507126), look = Vector3.new(-0.936323, -0.351079, -0.006531) }
-	},
+	["redkey"] = { { pos = Vector3.new(34.077164, 81.627243, -74.912277), look = Vector3.new(-0.983126, -0.073990, -0.167298) } },
+	["orangekey"] = { { pos = Vector3.new(47.994766, 41.927277, -50.945976), look = Vector3.new(-0.148277, -0.128563, -0.980554) } },
+	["yellowkey"] = { { pos = Vector3.new(17.093927, 41.927277, -76.323280), look = Vector3.new(-0.432658, -0.568037, -0.700101) } },
+	["greenkey"] = { { pos = Vector3.new(-1.259485, 54.627502, -49.667545), look = Vector3.new(-0.989527, -0.137589, -0.043663) } },
+	["cyankey"] = { { pos = Vector3.new(18.726906, 52.549984, 18.495596), look = Vector3.new(0.991648, -0.128517, 0.010838) } },
+	["purplekey"] = { { pos = Vector3.new(23.984821, 41.927277, -10.268335), look = Vector3.new(-0.994855, -0.101303, -0.001505) } },
+	["whitekey"] = { { pos = Vector3.new(24.264011, 54.632290, -75.541046), look = Vector3.new(0.054916, -0.245177, -0.967922) } },
+	["gearred"] = { { pos = Vector3.new(19.045883, 52.549984, 18.302172), look = Vector3.new(-0.965840, -0.258316, -0.020653) } },
+	["geargreen"] = { { pos = Vector3.new(19.045883, 52.549984, 18.302172), look = Vector3.new(-0.965840, -0.258316, -0.020653) } },
 	["hammer"] = {
-		{ pos = Vector3.new(74.097771, -10.099997, -151.360397), look = Vector3.new(-0.730561, 0.682828, -0.005157) },
-		{ pos = Vector3.new(74.098938, -10.099997, -151.207077), look = Vector3.new(-0.900130, -0.435045, -0.022400) }
+		{ pos = Vector3.new(27.536821, 41.927277, -49.699253), look = Vector3.new(0.010628, -0.249588, 0.968294) },
+		{ pos = Vector3.new(21.315493, 54.627502, -78.871101), look = Vector3.new(0.009167, -0.137588, -0.990447) },
+		{ pos = Vector3.new(21.315493, 54.627502, -78.871101), look = Vector3.new(0.026386, 0.221117, -0.974890) }
 	},
+	["plank"] = { { pos = Vector3.new(14.166810, 81.627487, -71.763634), look = Vector3.new(-0.010893, -0.518132, 0.855232) } },
 	["wrench"] = {
-		{ pos = Vector3.new(74.442284, -10.099997, -143.903473), look = Vector3.new(-0.953595, 0.294789, 0.061279) }
-	}
+		{ pos = Vector3.new(-5.850616, 81.627243, -60.373707), look = Vector3.new(0.004360, -0.051132, -0.998682) },
+		{ pos = Vector3.new(16.252321, 54.627502, -78.942581), look = Vector3.new(0.131719, 0.198854, -0.971137) }
+	},
+	["code"] = { { pos = Vector3.new(31.000446, 54.627502, -79.881477), look = Vector3.new(0.050571, 0.212264, -0.975903) } }
 }
 
 local function cleanString(str)
@@ -366,10 +377,63 @@ end
 
 local function normalizeFarmItemName(rawName)
 	local c = cleanString(rawName)
+	if string.find(c, "gun") or string.find(c, "pistol") or string.find(c, "ammo") then return nil end
 	if string.find(c, "redkey") then return "redkey" end
+	if string.find(c, "orangekey") then return "orangekey" end
+	if string.find(c, "yellowkey") then return "yellowkey" end
+	if string.find(c, "greenkey") then return "greenkey" end
+	if string.find(c, "bluekey") or string.find(c, "cyankey") then return "cyankey" end
+	if string.find(c, "purplekey") then return "purplekey" end
 	if string.find(c, "whitekey") then return "whitekey" end
+	if string.find(c, "geargreen") or (string.find(c, "gear") and string.find(c, "green")) then return "geargreen" end
+	if string.find(c, "gearred") or string.find(c, "gear") or string.find(c, "cog") then return "gearred" end
 	if string.find(c, "hammer") then return "hammer" end
+	if string.find(c, "plank") or string.find(c, "board") then return "plank" end
 	if string.find(c, "wrench") then return "wrench" end
+	if string.find(c, "code") then return "code" end
+	return nil
+end
+
+local function getItemSortOrder(name)
+	local order = {
+		redkey = 1, orangekey = 2, yellowkey = 3, greenkey = 4,
+		cyankey = 5, purplekey = 6, whitekey = 7, geargreen = 10,
+		gearred = 11, hammer = 12, plank = 13, wrench = 14, code = 15
+	}
+	return order[name] or 50
+end
+
+local function identifyFarmItem(part)
+	if not part or not part:IsA("BasePart") then return nil end
+	local color = string.lower(tostring(part.BrickColor))
+	local meshId = ""
+	if part:IsA("MeshPart") and part.MeshId ~= "" then
+		meshId = string.match(part.MeshId, "%d+") or ""
+	else
+		local specialMesh = part:FindFirstChildWhichIsA("SpecialMesh")
+		if specialMesh and specialMesh.MeshId ~= "" then
+			meshId = string.match(specialMesh.MeshId, "%d+") or ""
+		end
+	end
+	if meshId == "456878024" then
+		if string.find(color, "red") then return "redkey" end
+		if string.find(color, "blue") or string.find(color, "cyan") or string.find(color, "teal") or string.find(color, "toothpaste") then return "cyankey" end
+		if string.find(color, "green") or string.find(color, "lime") then return "greenkey" end
+		if string.find(color, "yellow") or string.find(color, "yeller") or string.find(color, "gold") then return "yellowkey" end
+		if string.find(color, "purple") or string.find(color, "magenta") or string.find(color, "plum") or string.find(color, "alder") then return "purplekey" end
+		if string.find(color, "orange") then return "orangekey" end
+		return "whitekey"
+	elseif meshId == "524706126" then
+		if string.find(color, "green") or string.find(color, "lime") or string.find(color, "olive") or string.find(color, "camo") or string.find(color, "mint") or string.find(color, "shamrock") then return "geargreen" end
+		return "gearred"
+	elseif meshId == "16198309" then
+		return "hammer"
+	elseif meshId == "16884681" then
+		return "wrench"
+	elseif meshId == "" then
+		if string.find(color, "sienna") or string.find(color, "brown") or string.find(color, "wood") then return "plank" end
+		if string.find(color, "white") then return "code" end
+	end
 	return nil
 end
 
@@ -384,14 +448,12 @@ end
 
 local function scanFarmItems()
 	local foundItems = {}
-
 	local okTag, taggedList = pcall(function()
 		return CollectionService:GetTagged("Interactable")
 	end)
 	if not okTag or type(taggedList) ~= "table" then
 		return foundItems
 	end
-
 	for _, obj in ipairs(taggedList) do
 		if obj and obj.Parent and obj:IsDescendantOf(Workspace)
 			and not obj:FindFirstAncestor("MainMenuScreen")
@@ -401,28 +463,116 @@ local function scanFarmItems()
 		then
 			local okType, itemType = pcall(function() return obj:GetAttribute("Type") end)
 			local okFin, hasFinished = pcall(function() return obj:GetAttribute("HasFinished") end)
-
 			if okType and itemType == "Pickup" and (not okFin or hasFinished ~= true) then
 				local _, rawItem = pcall(function() return obj:GetAttribute("Item") end)
 				local _, displayName = pcall(function() return obj:GetAttribute("DisplayName") end)
-				local nameFound = normalizeFarmItemName(rawItem) or normalizeFarmItemName(displayName) or normalizeFarmItemName(obj.Name)
-
-				if nameFound and not foundItems[nameFound] then
-					local targetPart = getPrimaryBasePart(obj)
-					if targetPart and targetPart:IsA("BasePart") then
-						foundItems[nameFound] = {
-							targetPart = targetPart
-						}
-					end
+				local targetPart = getPrimaryBasePart(obj)
+				local nameFound = normalizeFarmItemName(rawItem) or normalizeFarmItemName(displayName) or normalizeFarmItemName(obj.Name) or identifyFarmItem(targetPart)
+				if nameFound and targetPart and targetPart:IsA("BasePart") then
+					table.insert(foundItems, {
+						name = nameFound,
+						targetPart = targetPart,
+						itemObject = obj,
+						order = getItemSortOrder(nameFound)
+					})
 				end
 			end
 		end
 	end
-
+	table.sort(foundItems, function(a, b)
+		if a.order == b.order then return a.name < b.name end
+		return a.order < b.order
+	end)
 	return foundItems
 end
 
-local function teleportAndCleanClick(targetPart, internalName)
+local botTPIniciado = false
+local botsFixados = {}
+local function iniciarBotTP()
+	if botTPIniciado then return end
+	botTPIniciado = true
+	local fallbackCFrame = CFrame.new(55, 69, 34)
+	local posicoesBase = {
+		CFrame.new(64, 52.4, 11),
+		CFrame.new(64, 52.4, 15),
+		CFrame.new(64, 52.4, 19),
+		CFrame.new(64, 52.4, 23),
+		CFrame.new(64, 52.4, 27)
+	}
+	trackConn(RunService.Heartbeat:Connect(function()
+		if not isAlive() then return end
+		for bot, cf in pairs(botsFixados) do
+			if bot and bot.Parent then
+				local hrp = bot:FindFirstChild("HumanoidRootPart")
+				if hrp then
+					hrp.Anchored = false
+					hrp.CFrame = cf
+					hrp.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+					hrp.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+				else
+					botsFixados[bot] = nil
+				end
+			else
+				botsFixados[bot] = nil
+			end
+		end
+	end))
+	task.spawn(function()
+		local ultimoMinutoTeleportado = ""
+		local cachedTimerLabel = nil
+		while isAlive() do
+			if not (cachedTimerLabel and cachedTimerLabel.Parent and cachedTimerLabel.Text:match("^%d+%:%d%d$")) then
+				cachedTimerLabel = nil
+				local pg = LocalPlayer:FindFirstChild("PlayerGui")
+				if pg then
+					for _, obj in ipairs(pg:GetDescendants()) do
+						if obj:IsA("TextLabel") and obj.Text:match("^%d+%:%d%d$") then
+							cachedTimerLabel = obj
+							break
+						end
+					end
+				end
+			end
+			if cachedTimerLabel then
+				local textoTempo = cachedTimerLabel.Text
+				if string.sub(textoTempo, -3) == ":29" or string.sub(textoTempo, -3) == ":25" then
+					if ultimoMinutoTeleportado ~= textoTempo then
+						ultimoMinutoTeleportado = textoTempo
+						local piggyFolder = Workspace:FindFirstChild("PiggyNPC")
+						if piggyFolder then
+							local botsDisponiveis = {}
+							for _, bot in pairs(piggyFolder:GetChildren()) do
+								if bot:IsA("Model") and bot:FindFirstChild("HumanoidRootPart") then
+									table.insert(botsDisponiveis, bot)
+								end
+							end
+							local posicoesMisturadas = {}
+							for i = 1, #posicoesBase do
+								table.insert(posicoesMisturadas, posicoesBase[i])
+							end
+							for i = #posicoesMisturadas, 2, -1 do
+								local j = math.random(1, i)
+								posicoesMisturadas[i], posicoesMisturadas[j] = posicoesMisturadas[j], posicoesMisturadas[i]
+							end
+							local novosBotsFixados = {}
+							for i, bot in ipairs(botsDisponiveis) do
+								if i <= 5 then
+									novosBotsFixados[bot] = posicoesMisturadas[i]
+								else
+									novosBotsFixados[bot] = fallbackCFrame
+								end
+							end
+							botsFixados = novosBotsFixados
+						end
+					end
+				end
+			end
+			task.wait(0.5)
+		end
+	end)
+end
+
+local function teleportAndCleanClick(targetPart, internalName, itemObject)
 	if not isAlive() then return false end
 	local character = LocalPlayer.Character
 	local hrp = character and character:FindFirstChild("HumanoidRootPart")
@@ -527,7 +677,12 @@ local function teleportAndCleanClick(targetPart, internalName)
 		end
 		task.wait(0.4)
 
-		clickCenter()
+		local prompt = itemObject and itemObject:FindFirstChildWhichIsA("ProximityPrompt", true)
+		if prompt and type(fireproximityprompt) == "function" then
+			fireproximityprompt(prompt)
+		else
+			clickCenter()
+		end
 		task.wait(0.3)
 		restoreHiddenParts()
 
@@ -768,9 +923,6 @@ local function verificarTokens()
 		tokens = novoValor - initialTokens
 		tokenLabel.Text = "+" .. tostring(tokens) .. " Token"
 		atualizarMediaCiclo()
-		if acionarResetPosMedia then
-			task.spawn(acionarResetPosMedia)
-		end
 		return true
 	end
 	return false
@@ -865,21 +1017,12 @@ local enterMatchConnection = nil
 
 local function executarAutomacaoDeItens()
 	if not isAlive() then return end
-
+	iniciarBotTP()
 	local foundItems = scanFarmItems()
-	local sequence = { "redkey", "wrench", "hammer", "whitekey" }
-
-	for _, itemName in ipairs(sequence) do
+	for _, data in ipairs(foundItems) do
 		if not isAlive() then return end
-
-		local data = foundItems[itemName]
-		if not (data and data.targetPart and data.targetPart.Parent) then
-			foundItems = scanFarmItems()
-			data = foundItems[itemName]
-		end
-
-		if data and data.targetPart and data.targetPart.Parent then
-			teleportAndCleanClick(data.targetPart, itemName)
+		if data.targetPart and data.targetPart.Parent then
+			teleportAndCleanClick(data.targetPart, data.name, data.itemObject)
 			task.wait(0.5)
 		end
 	end
@@ -898,7 +1041,7 @@ local function executarAutomacaoDeItens()
 	end
 
 	local whiteCoords = itemUseCoordinates["whitekey"] and itemUseCoordinates["whitekey"][1]
-	if foundItems["whitekey"] and whiteCoords then
+	if whiteCoords then
 		pcall(function()
 			local camera = Workspace.CurrentCamera
 			local hrp = LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
@@ -916,9 +1059,6 @@ local function executarAutomacaoDeItens()
 		if not isAlive() then return end
 		clicarCentroTela()
 	end
-
-	task.wait(15)
-	if not isAlive() then return end
 
 	pcall(function()
 		local camera = Workspace.CurrentCamera
@@ -965,6 +1105,7 @@ acionarResetPosMedia = function()
 end
 
 local function executarCiclo()
+	iniciarBotTP()
 	task.wait(1)
 	if not isAlive() then return end
 	enviarSkipRemote()
@@ -984,14 +1125,8 @@ local function executarCiclo()
 	task.wait(27)
 	if not isAlive() then return end
 	executarAutomacaoDeItens()
-	local esperaTokens = 0
-	while isAlive() and not cicloConcluido and not processandoReset and esperaTokens < 15 do
-		if verificarTokens() then
-			break
-		end
-		task.wait(0.25)
-		esperaTokens = esperaTokens + 0.25
-	end
+	task.wait(5)
+	verificarTokens()
 	if isAlive() and not cicloConcluido and not processandoReset then
 		acionarResetPosMedia()
 	end
