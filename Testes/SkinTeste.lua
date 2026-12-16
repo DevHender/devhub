@@ -183,108 +183,51 @@ local function applyLocalMorph(id)
 	local clone = model:Clone()
 	clone.Name = "DevHubSkinMorph"
 	for _, obj in ipairs(clone:GetDescendants()) do
-		if obj:IsA("Humanoid") or obj:IsA("Script") or obj:IsA("LocalScript") then
+		if obj:IsA("BasePart") then
+			obj.Anchored = false
+			obj.CanCollide = false
+			obj.CanQuery = false
+			obj.CanTouch = false
+			obj.Massless = true
+		elseif obj:IsA("Humanoid") or obj:IsA("Script") or obj:IsA("LocalScript") then
 			obj:Destroy()
 		end
 	end
-	local aliases = {
-		head = {"Head"},
-		torso = {"Torso", "UpperTorso", "LowerTorso"},
-		uppertorso = {"UpperTorso", "Torso"},
-		lowertorso = {"LowerTorso", "Torso"},
-		leftarm = {"Left Arm", "LeftUpperArm", "LeftLowerArm", "LeftHand"},
-		rightarm = {"Right Arm", "RightUpperArm", "RightLowerArm", "RightHand"},
-		leftupperarm = {"LeftUpperArm", "Left Arm"},
-		leftlowerarm = {"LeftLowerArm", "Left Arm"},
-		lefthand = {"LeftHand", "Left Arm"},
-		rightupperarm = {"RightUpperArm", "Right Arm"},
-		rightlowerarm = {"RightLowerArm", "Right Arm"},
-		righthand = {"RightHand", "Right Arm"},
-		leftleg = {"Left Leg", "LeftUpperLeg", "LeftLowerLeg", "LeftFoot"},
-		rightleg = {"Right Leg", "RightUpperLeg", "RightLowerLeg", "RightFoot"},
-		leftupperleg = {"LeftUpperLeg", "Left Leg"},
-		leftlowerleg = {"LeftLowerLeg", "Left Leg"},
-		leftfoot = {"LeftFoot", "Left Leg"},
-		rightupperleg = {"RightUpperLeg", "Right Leg"},
-		rightlowerleg = {"RightLowerLeg", "Right Leg"},
-		rightfoot = {"RightFoot", "Right Leg"}
-	}
-	local function findCharacterPart(name)
-		local options = aliases[cleanText(name)] or {name}
-		for _, option in ipairs(options) do
-			local part = character:FindFirstChild(option)
-			if part and part:IsA("BasePart") and not part:IsDescendantOf(clone) then
-				return part
-			end
-		end
-		return nil
+	local cloneRoot = clone:FindFirstChild("HumanoidRootPart") or clone:FindFirstChildWhichIsA("BasePart", true)
+	if not cloneRoot then
+		clone:Destroy()
+		return false, "modelo sem parte principal"
 	end
-	local function copyAppearance(source, target)
-		target.Color = source.Color
-		target.Material = source.Material
-		target.Transparency = source.Transparency
-		if target:IsA("MeshPart") and source:IsA("MeshPart") then
-			pcall(function() target.MeshId = source.MeshId end)
-			pcall(function() target.TextureID = source.TextureID end)
-		end
-		for _, child in ipairs(target:GetChildren()) do
-			if child:IsA("SpecialMesh") or child:IsA("Decal") or child:IsA("Texture") then
-				child:Destroy()
-			end
-		end
-		for _, child in ipairs(source:GetChildren()) do
-			if child:IsA("SpecialMesh") or child:IsA("Decal") or child:IsA("Texture") then
-				child:Clone().Parent = target
-			end
-		end
-	end
-	local extras = Instance.new("Folder")
-	extras.Name = "DevHubSkinMorph"
-	extras.Parent = character
-	local copied = 0
-	local welded = 0
-	for _, obj in ipairs(clone:GetDescendants()) do
-		if obj:IsA("BasePart") and cleanText(obj.Name) ~= "humanoidrootpart" then
-			local target = findCharacterPart(obj.Name)
-			if target and aliases[cleanText(obj.Name)] then
-				copyAppearance(obj, target)
-				target.Transparency = obj.Transparency
-				copied = copied + 1
-			else
-				local extra = obj:Clone()
-				extra.Anchored = false
-				extra.CanCollide = false
-				extra.CanQuery = false
-				extra.CanTouch = false
-				extra.Massless = true
-				extra.Parent = extras
-				local anchor = hrp
-				local cleanName = cleanText(obj.Name)
-				if string.find(cleanName, "head") or string.find(cleanName, "ear") or string.find(cleanName, "eye") or string.find(cleanName, "hat") then
-					anchor = character:FindFirstChild("Head") or hrp
-				elseif string.find(cleanName, "arm") or string.find(cleanName, "hand") or string.find(cleanName, "weapon") or string.find(cleanName, "bat") then
-					anchor = character:FindFirstChild("Right Arm") or character:FindFirstChild("RightHand") or hrp
-				elseif string.find(cleanName, "leg") or string.find(cleanName, "foot") or string.find(cleanName, "dress") or string.find(cleanName, "skirt") then
-					anchor = character:FindFirstChild("Torso") or character:FindFirstChild("LowerTorso") or hrp
-				end
-				extra.CFrame = anchor.CFrame * (hrp.CFrame:Inverse() * obj.CFrame)
-				local weld = Instance.new("WeldConstraint")
-				weld.Part0 = anchor
-				weld.Part1 = extra
-				weld.Parent = extra
-				welded = welded + 1
-			end
-		end
-	end
-	clone:Destroy()
+	clone.Parent = character
+	clone:PivotTo(hrp.CFrame)
 	hrp.Anchored = false
+	for _, obj in ipairs(clone:GetDescendants()) do
+		if obj:IsA("BasePart") then
+			obj.Anchored = false
+			local target = character:FindFirstChild(obj.Name)
+			if not target or not target:IsA("BasePart") or target:IsDescendantOf(clone) then
+				target = hrp
+			end
+			local weld = Instance.new("WeldConstraint")
+			weld.Part0 = target
+			weld.Part1 = obj
+			weld.Parent = obj
+		end
+	end
 	local humanoid = character:FindFirstChildWhichIsA("Humanoid")
 	if humanoid then
 		humanoid.PlatformStand = false
 		humanoid.Sit = false
 		if humanoid.WalkSpeed <= 0 then humanoid.WalkSpeed = 16 end
 	end
-	return true, model:GetFullName() .. " | partes copiadas " .. copied .. " | extras " .. welded
+	for _, obj in ipairs(character:GetDescendants()) do
+		if obj:IsA("BasePart") and obj ~= hrp and not obj:IsDescendantOf(clone) then
+			obj.Transparency = 1
+		elseif (obj:IsA("Decal") or obj:IsA("Texture")) and not obj:IsDescendantOf(clone) then
+			obj.Transparency = 1
+		end
+	end
+	return true, model:GetFullName()
 end
 
 local function applySkin(id)
