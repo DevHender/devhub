@@ -3,6 +3,7 @@ local UserInputService = game:GetService("UserInputService")
 local CoreGui = game:GetService("CoreGui")
 local TweenService = game:GetService("TweenService")
 local VirtualUser = game:GetService("VirtualUser")
+local HttpService = game:GetService("HttpService")
 
 local player = Players.LocalPlayer
 local guiName = "EsteiraFarmExecutorGUI"
@@ -123,6 +124,11 @@ local earnedLabel = createLabel(statsFrame, "+0 Gold (0/h)", CorGoldAndBlock, UD
 local blocksLabel = createLabel(statsFrame, "+0 Gold Block (0/h)", CorGoldAndBlock, UDim2.new(0, 5, 0, 24), 13, Enum.Font.GothamBold)
 local timeLabel   = createLabel(statsFrame, "00:00:00", CorTimer, UDim2.new(0, 5, 0, 48), 12, Enum.Font.Gotham)
 
+local function atualizarStatsVisibilidade()
+    blocksLabel.Visible = goldBlockAtivo
+    timeLabel.Position = UDim2.new(0, 5, 0, goldBlockAtivo and 48 or 28)
+end
+
 local function updateGoldSwitchVisuals()
     if not goldBlockAtivo then
         TweenService:Create(switchBtnGold, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(25, 15, 35)}):Play()
@@ -136,6 +142,7 @@ local function updateGoldSwitchVisuals()
 end
 
 updateGoldSwitchVisuals()
+atualizarStatsVisibilidade()
 
 switchBtn.MouseButton1Click:Connect(function()
     goldBlockAtivo = not goldBlockAtivo
@@ -143,6 +150,7 @@ switchBtn.MouseButton1Click:Connect(function()
     TweenService:Create(switchKnob, TweenInfo.new(0.2), {Position = goldBlockAtivo and UDim2.new(1, -22, 0.5, 0) or UDim2.new(0, 2, 0.5, 0)}):Play()
     if not goldBlockAtivo then modoGoldAtivo = false end
     updateGoldSwitchVisuals()
+    atualizarStatsVisibilidade()
 end)
 
 switchBtnGold.MouseButton1Click:Connect(function()
@@ -200,16 +208,72 @@ end
 local autoFarmAtivo, isTraveling = false, false
 local goldEarned, blocksEarned = 0, 0
 local gPerHour, gbPerHour = 0, 0
+local ciclosCompletos, farmInicio, proximoRelatorio = 0, nil, nil
+local RELATORIO_WEBHOOK_URL = "https://discord.com/api/webhooks/1582873249740496997/ft4Sq45daeyRT410RIUWM7_TP_1IG-_Hbamknr6c_aVlH3NmL24wON2hYYEQd64ONkdT"
 
 local function atualizarTextosStats()
     earnedLabel.Text = "+" .. formatNum(goldEarned) .. " Gold (" .. formatNum(gPerHour) .. "/h)"
     blocksLabel.Text = "+" .. formatNum(blocksEarned) .. " Gold Block (" .. formatNum(gbPerHour) .. "/h)"
 end
 
+local function enviarRelatorioEBoat()
+    if RELATORIO_WEBHOOK_URL == "" then return end
+    local httpRequest = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
+    if not httpRequest then return end
+    local tempoDecorrido = farmInicio and math.max(os.time() - farmInicio, 0) or 0
+    local goldPorHora = tempoDecorrido > 0 and math.floor((goldEarned / tempoDecorrido) * 3600) or 0
+    local blocosPorHora = tempoDecorrido > 0 and math.floor((blocksEarned / tempoDecorrido) * 3600) or 0
+    local modoTexto = "Gold"
+    if goldBlockAtivo and modoGoldAtivo then
+        modoTexto = "Gold Block + Gold"
+    elseif goldBlockAtivo then
+        modoTexto = "Gold Block"
+    end
+    local descricao = "**Nick:** " .. player.DisplayName .. " (@" .. player.Name .. ")"
+        .. "\n**Modo:** " .. modoTexto
+        .. "\n**Tempo:** " .. string.format("%02d:%02d:%02d", math.floor(tempoDecorrido / 3600), math.floor((tempoDecorrido % 3600) / 60), tempoDecorrido % 60)
+    if not goldBlockAtivo then
+        descricao = descricao .. "\n**Ciclos:** " .. formatNum(ciclosCompletos)
+    end
+    descricao = descricao .. "\n**Gold/h:** " .. formatNum(goldPorHora)
+    if goldBlockAtivo then
+        descricao = descricao
+            .. "\n**GoldBlock/h:** " .. formatNum(blocosPorHora)
+            .. "\n**Blocos de ouro:** " .. formatNum(blocksEarned)
+    end
+    local payload = HttpService:JSONEncode({
+        ["embeds"] = {{
+            ["title"] = "⛵ EBoat • Relatório de Farm",
+            ["description"] = descricao,
+            ["color"] = 6563252,
+            ["footer"] = {
+                ["text"] = "DevHub v2.6 • EBoat • " .. DateTime.now():FormatLocalTime("HH:mm DD/MM/YYYY", "pt-br")
+            },
+            ["timestamp"] = DateTime.now():ToIsoDate()
+        }}
+    })
+    pcall(function()
+        httpRequest({
+            Url = RELATORIO_WEBHOOK_URL,
+            Method = "POST",
+            Headers = {["Content-Type"] = "application/json"},
+            Body = payload
+        })
+    end)
+end
+
+local function verificarRelatorioEBoat()
+    if not autoFarmAtivo or ciclosCompletos < 5 then return end
+    if proximoRelatorio and os.time() < proximoRelatorio then return end
+    proximoRelatorio = os.time() + 1800
+    task.spawn(enviarRelatorioEBoat)
+end
+
 local function desligarAutoFarm()
     autoFarmAtivo, isTraveling = false, false
     goldEarned, blocksEarned = 0, 0
     gPerHour, gbPerHour = 0, 0
+    ciclosCompletos, farmInicio, proximoRelatorio = 0, nil, nil
 
     if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
     startBtn.Text, startBtn.BackgroundColor3 = "AUTO FARM: OFF", Color3.fromRGB(35, 20, 50)
@@ -230,10 +294,11 @@ startBtn.MouseButton1Click:Connect(function()
     startBtn.Text, startBtn.BackgroundColor3 = "AUTO FARM: ON", Color3.fromRGB(150, 50, 255)
     goldEarned, blocksEarned = 0, 0
     gPerHour, gbPerHour = 0, 0
+    ciclosCompletos, farmInicio, proximoRelatorio = 0, os.time(), nil
     atualizarTextosStats()
 
     task.spawn(function()
-        local tempoInicial = os.time()
+        local tempoInicial = farmInicio
         local lastGold = getGoldSeguro()
 
         while autoFarmAtivo do
@@ -252,6 +317,7 @@ startBtn.MouseButton1Click:Connect(function()
 
             atualizarTextosStats()
             timeLabel.Text = string.format("%02d:%02d:%02d", math.floor(tempoDecorrido / 3600), math.floor((tempoDecorrido % 3600) / 60), tempoDecorrido % 60)
+            verificarRelatorioEBoat()
             task.wait(1)
         end
     end)
@@ -325,6 +391,8 @@ startBtn.MouseButton1Click:Connect(function()
             end
 
             if not autoFarmAtivo then break end
+            ciclosCompletos = ciclosCompletos + 1
+            verificarRelatorioEBoat()
             startBtn.Text = "REINICIANDO..."
         end
         desligarAutoFarm()
