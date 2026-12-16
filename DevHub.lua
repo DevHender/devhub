@@ -745,7 +745,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 	gui.Parent = pGui
 
 	local frame = Instance.new("Frame", gui)
-	frame.Size = UDim2.new(0, 320, 0, 330)
+	frame.Size = UDim2.new(0, 320, 0, 286)
 	frame.AnchorPoint = Vector2.new(0.5, 0.5)
 	frame.Position = UDim2.new(0.5, 0, 0.5, 0)
 	frame.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
@@ -766,27 +766,9 @@ btnSugestao.MouseButton1Click:Connect(function()
 	titulo.Font = Enum.Font.GothamBold
 	titulo.TextSize = 18
 
-	local caixaDiscord = Instance.new("TextBox", frame)
-	caixaDiscord.Size = UDim2.new(0.9, 0, 0, 34)
-	caixaDiscord.Position = UDim2.new(0.05, 0, 0, 52)
-	caixaDiscord.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
-	caixaDiscord.TextColor3 = Color3.fromRGB(255, 255, 255)
-	caixaDiscord.PlaceholderColor3 = Color3.fromRGB(150, 100, 200)
-	caixaDiscord.Text = ""
-	caixaDiscord.PlaceholderText = "Nick do Discord (Opcional)"
-	caixaDiscord.TextWrapped = true
-	caixaDiscord.ClearTextOnFocus = false
-	caixaDiscord.Font = Enum.Font.Gotham
-	caixaDiscord.TextSize = 14
-	Instance.new("UICorner", caixaDiscord).CornerRadius = UDim.new(0, 8)
-
-	local strokeDiscord = Instance.new("UIStroke", caixaDiscord)
-	strokeDiscord.Color = Color3.fromRGB(100, 40, 180)
-	strokeDiscord.Thickness = 1
-
 	local caixaJogo = Instance.new("TextBox", frame)
 	caixaJogo.Size = UDim2.new(0.9, 0, 0, 34)
-	caixaJogo.Position = UDim2.new(0.05, 0, 0, 96)
+	caixaJogo.Position = UDim2.new(0.05, 0, 0, 52)
 	caixaJogo.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
 	caixaJogo.TextColor3 = Color3.fromRGB(255, 255, 255)
 	caixaJogo.PlaceholderColor3 = Color3.fromRGB(150, 100, 200)
@@ -804,7 +786,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 
 	local caixaTexto = Instance.new("TextBox", frame)
 	caixaTexto.Size = UDim2.new(0.9, 0, 0, 110)
-	caixaTexto.Position = UDim2.new(0.05, 0, 0, 140)
+	caixaTexto.Position = UDim2.new(0.05, 0, 0, 96)
 	caixaTexto.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
 	caixaTexto.TextColor3 = Color3.fromRGB(255, 255, 255)
 	caixaTexto.PlaceholderColor3 = Color3.fromRGB(150, 100, 200)
@@ -823,7 +805,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 
 	local botaoEnviar = Instance.new("TextButton", frame)
 	botaoEnviar.Size = UDim2.new(0.6, 0, 0, 35)
-	botaoEnviar.Position = UDim2.new(0.2, 0, 0, 268)
+	botaoEnviar.Position = UDim2.new(0.2, 0, 0, 224)
 	botaoEnviar.BackgroundColor3 = Color3.fromRGB(100, 40, 180)
 	botaoEnviar.TextColor3 = Color3.fromRGB(255, 255, 255)
 	botaoEnviar.Text = "Enviar Sugestão"
@@ -849,7 +831,6 @@ btnSugestao.MouseButton1Click:Connect(function()
 	botaoEnviar.MouseButton1Click:Connect(function()
 		local texto = caixaTexto.Text
 		local nomeJogo = caixaJogo.Text:gsub("^%s*(.-)%s*$", "%1")
-		local nickDC = caixaDiscord.Text:gsub("^%s*(.-)%s*$", "%1")
 
 		if enviando then return end
 
@@ -887,10 +868,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 			end
 
 			local nickJogador = player.DisplayName .. " (@" .. player.Name .. ")"
-			local mensagemSugestao = "**Jogo:** " .. nomeJogo .. "\n**Funções:** " .. texto
-			if nickDC ~= "" then
-				mensagemSugestao = "**Nick do Discord:** " .. nickDC .. "\n" .. mensagemSugestao
-			end
+			local mensagemSugestao = "**Nick do Roblox:** " .. nickJogador .. "\n**Jogo:** " .. nomeJogo .. "\n**Funções:** " .. texto
 			local textoPlataforma = isMobileMode and "Um jogador mobile enviou uma ideia pelo script:" or "Um jogador enviou uma ideia pelo script:"
 
 			local okEncode, payload = pcall(function()
