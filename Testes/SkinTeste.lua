@@ -189,8 +189,12 @@ local function applyLocalMorph(id)
 			obj.CanQuery = false
 			obj.CanTouch = false
 			obj.Massless = true
-		elseif obj:IsA("Humanoid") or obj:IsA("Script") or obj:IsA("LocalScript") then
+		elseif obj:IsA("Script") or obj:IsA("LocalScript") then
 			obj:Destroy()
+		elseif obj:IsA("Humanoid") then
+			obj.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+			obj.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff
+			obj.PlatformStand = true
 		end
 	end
 	local cloneRoot = clone:FindFirstChild("HumanoidRootPart") or clone:FindFirstChildWhichIsA("BasePart", true)
@@ -201,18 +205,63 @@ local function applyLocalMorph(id)
 	clone.Parent = character
 	clone:PivotTo(hrp.CFrame)
 	hrp.Anchored = false
-	for _, obj in ipairs(clone:GetDescendants()) do
-		if obj:IsA("BasePart") then
-			obj.Anchored = false
-			local target = character:FindFirstChild(obj.Name)
-			if not target or not target:IsA("BasePart") or target:IsDescendantOf(clone) then
-				target = hrp
+	local rootWeld = Instance.new("WeldConstraint")
+	rootWeld.Part0 = hrp
+	rootWeld.Part1 = cloneRoot
+	rootWeld.Parent = cloneRoot
+	local cloneHumanoid = clone:FindFirstChildWhichIsA("Humanoid")
+	local animator = cloneHumanoid and cloneHumanoid:FindFirstChildWhichIsA("Animator")
+	if cloneHumanoid and not animator then
+		animator = Instance.new("Animator")
+		animator.Parent = cloneHumanoid
+	end
+	local function findAnimationId(names, fallback)
+		for _, obj in ipairs(clone:GetDescendants()) do
+			if obj:IsA("Animation") then
+				local name = cleanText(obj.Name)
+				for _, wanted in ipairs(names) do
+					if string.find(name, wanted) and obj.AnimationId ~= "" then return obj.AnimationId end
+				end
 			end
-			local weld = Instance.new("WeldConstraint")
-			weld.Part0 = target
-			weld.Part1 = obj
-			weld.Parent = obj
 		end
+		local animate = character:FindFirstChild("Animate")
+		if animate then
+			for _, obj in ipairs(animate:GetDescendants()) do
+				local name = cleanText(obj.Name)
+				for _, wanted in ipairs(names) do
+					if string.find(name, wanted) then
+						if obj:IsA("Animation") and obj.AnimationId ~= "" then return obj.AnimationId end
+						if obj:IsA("StringValue") and obj.Value ~= "" then return obj.Value end
+					end
+				end
+			end
+		end
+		return fallback
+	end
+	if animator then
+		local walkAnimation = Instance.new("Animation")
+		walkAnimation.AnimationId = findAnimationId({"walk", "run"}, "rbxassetid://180426354")
+		local idleAnimation = Instance.new("Animation")
+		idleAnimation.AnimationId = findAnimationId({"idle"}, "rbxassetid://180435571")
+		local okWalk, walkTrack = pcall(function() return animator:LoadAnimation(walkAnimation) end)
+		local okIdle, idleTrack = pcall(function() return animator:LoadAnimation(idleAnimation) end)
+		if okWalk and walkTrack then walkTrack.Looped = true end
+		if okIdle and idleTrack then idleTrack.Looped = true end
+		task.spawn(function()
+			while clone.Parent and character.Parent do
+				local velocity = hrp.AssemblyLinearVelocity
+				local speed = Vector3.new(velocity.X, 0, velocity.Z).Magnitude
+				if speed > 1 then
+					if okIdle and idleTrack and idleTrack.IsPlaying then idleTrack:Stop(0.15) end
+					if okWalk and walkTrack and not walkTrack.IsPlaying then walkTrack:Play(0.15) end
+					if okWalk and walkTrack then walkTrack:AdjustSpeed(math.clamp(speed / 16, 0.5, 2)) end
+				else
+					if okWalk and walkTrack and walkTrack.IsPlaying then walkTrack:Stop(0.15) end
+					if okIdle and idleTrack and not idleTrack.IsPlaying then idleTrack:Play(0.15) end
+				end
+				task.wait(0.15)
+			end
+		end)
 	end
 	local humanoid = character:FindFirstChildWhichIsA("Humanoid")
 	if humanoid then
