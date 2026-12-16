@@ -184,6 +184,7 @@ local function applyLocalMorph(id)
 	clone.Name = "DevHubSkinMorph"
 	for _, obj in ipairs(clone:GetDescendants()) do
 		if obj:IsA("BasePart") then
+			obj.Anchored = false
 			obj.CanCollide = false
 			obj.CanQuery = false
 			obj.CanTouch = false
@@ -199,10 +200,26 @@ local function applyLocalMorph(id)
 	end
 	clone.Parent = character
 	clone:PivotTo(hrp.CFrame)
-	local weld = Instance.new("WeldConstraint")
-	weld.Part0 = hrp
-	weld.Part1 = cloneRoot
-	weld.Parent = cloneRoot
+	hrp.Anchored = false
+	for _, obj in ipairs(clone:GetDescendants()) do
+		if obj:IsA("BasePart") then
+			obj.Anchored = false
+			local target = character:FindFirstChild(obj.Name)
+			if not target or not target:IsA("BasePart") or target:IsDescendantOf(clone) then
+				target = hrp
+			end
+			local weld = Instance.new("WeldConstraint")
+			weld.Part0 = target
+			weld.Part1 = obj
+			weld.Parent = obj
+		end
+	end
+	local humanoid = character:FindFirstChildWhichIsA("Humanoid")
+	if humanoid then
+		humanoid.PlatformStand = false
+		humanoid.Sit = false
+		if humanoid.WalkSpeed <= 0 then humanoid.WalkSpeed = 16 end
+	end
 	for _, obj in ipairs(character:GetDescendants()) do
 		if obj:IsA("BasePart") and obj ~= hrp and not obj:IsDescendantOf(clone) then
 			obj.Transparency = 1
