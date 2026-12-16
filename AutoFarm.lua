@@ -397,8 +397,8 @@ end
 local function getItemSortOrder(name)
 	local order = {
 		redkey = 1, orangekey = 2, yellowkey = 3, greenkey = 4,
-		cyankey = 5, purplekey = 6, whitekey = 7, geargreen = 10,
-		gearred = 11, hammer = 12, plank = 13, wrench = 14, code = 15
+		cyankey = 5, purplekey = 6, geargreen = 10,
+		gearred = 11, hammer = 12, plank = 13, wrench = 14, code = 15, whitekey = 16
 	}
 	return order[name] or 50
 end
@@ -1055,7 +1055,7 @@ local function executarAutomacaoDeItens()
 	end
 
 	for _ = 1, 3 do
-		task.wait(0.85)
+		task.wait(1)
 		if not isAlive() then return end
 		clicarCentroTela()
 	end
