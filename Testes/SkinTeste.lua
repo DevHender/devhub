@@ -114,7 +114,9 @@ local function findSkinValues()
 			if obj:IsA("ValueBase") then
 				local name = cleanText(obj.Name)
 				local path = cleanText(obj:GetFullName())
-				if string.find(name, "skin") or (string.find(path, "skin") and (string.find(name, "equip") or string.find(name, "selected") or string.find(name, "current"))) then
+				if name == "skinequipped" then
+					table.insert(found, 1, obj)
+				elseif string.find(name, "skin") and type(obj.Value) == "string" and not string.find(name, "quest") then
 					table.insert(found, obj)
 				end
 			end
@@ -166,6 +168,7 @@ local function applySkin(id)
 	end
 	local changed = 0
 	for _, obj in ipairs(findSkinValues()) do
+		if cleanText(obj.Name) ~= "skinequipped" then continue end
 		local ok = pcall(function()
 			if type(obj.Value) == "number" then
 				obj.Value = tonumber(id) or obj.Value
