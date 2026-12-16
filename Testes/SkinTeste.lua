@@ -276,7 +276,47 @@ local function applyLocalMorph(id)
 			obj.Transparency = 1
 		end
 	end
-	return true, model:GetFullName()
+
+	local motorCount = 0
+	local animationCount = 0
+	local swingParts = {}
+	for _, obj in ipairs(clone:GetDescendants()) do
+		if obj:IsA("Motor6D") then motorCount = motorCount + 1 end
+		if obj:IsA("Animation") then animationCount = animationCount + 1 end
+		if obj:IsA("BasePart") then
+			local name = cleanText(obj.Name)
+			local side = nil
+			if string.find(name, "left") then side = -1 elseif string.find(name, "right") then side = 1 end
+			if side and (string.find(name, "arm") or string.find(name, "hand") or string.find(name, "leg") or string.find(name, "foot")) then
+				local phase = side
+				if string.find(name, "leg") or string.find(name, "foot") then phase = -side end
+				table.insert(swingParts, {part = obj, offset = hrp.CFrame:Inverse() * obj.CFrame, phase = phase})
+			end
+		end
+	end
+	task.spawn(function()
+		local angle = 0
+		while clone.Parent and character.Parent do
+			local velocity = hrp.AssemblyLinearVelocity
+			local speed = Vector3.new(velocity.X, 0, velocity.Z).Magnitude
+			if speed > 1 then
+				angle = angle + 0.22 * math.clamp(speed / 16, 0.5, 2)
+				for _, data in ipairs(swingParts) do
+					if data.part.Parent then
+						data.part.CFrame = hrp.CFrame * data.offset * CFrame.Angles(math.sin(angle) * 0.45 * data.phase, 0, 0)
+					end
+				end
+			else
+				for _, data in ipairs(swingParts) do
+					if data.part.Parent then
+						data.part.CFrame = hrp.CFrame * data.offset
+					end
+				end
+			end
+			task.wait(0.03)
+		end
+	end)
+	return true, model:GetFullName() .. " | Motor6D " .. motorCount .. " | animações " .. animationCount .. " | partes balanço " .. #swingParts
 end
 
 local function applySkin(id)
