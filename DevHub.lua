@@ -745,7 +745,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 	gui.Parent = pGui
 
 	local frame = Instance.new("Frame", gui)
-	frame.Size = UDim2.new(0, 320, 0, 215)
+	frame.Size = UDim2.new(0, 320, 0, 330)
 	frame.AnchorPoint = Vector2.new(0.5, 0.5)
 	frame.Position = UDim2.new(0.5, 0, 0.5, 0)
 	frame.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
@@ -768,7 +768,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 
 	local caixaDiscord = Instance.new("TextBox", frame)
 	caixaDiscord.Size = UDim2.new(0.9, 0, 0, 34)
-	caixaDiscord.Position = UDim2.new(0.05, 0, 0.22, 0)
+	caixaDiscord.Position = UDim2.new(0.05, 0, 0, 52)
 	caixaDiscord.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
 	caixaDiscord.TextColor3 = Color3.fromRGB(255, 255, 255)
 	caixaDiscord.PlaceholderColor3 = Color3.fromRGB(150, 100, 200)
@@ -784,14 +784,32 @@ btnSugestao.MouseButton1Click:Connect(function()
 	strokeDiscord.Color = Color3.fromRGB(100, 40, 180)
 	strokeDiscord.Thickness = 1
 
+	local caixaJogo = Instance.new("TextBox", frame)
+	caixaJogo.Size = UDim2.new(0.9, 0, 0, 34)
+	caixaJogo.Position = UDim2.new(0.05, 0, 0, 96)
+	caixaJogo.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+	caixaJogo.TextColor3 = Color3.fromRGB(255, 255, 255)
+	caixaJogo.PlaceholderColor3 = Color3.fromRGB(150, 100, 200)
+	caixaJogo.Text = ""
+	caixaJogo.PlaceholderText = "Nome do jogo (Obrigatório)"
+	caixaJogo.TextWrapped = true
+	caixaJogo.ClearTextOnFocus = false
+	caixaJogo.Font = Enum.Font.Gotham
+	caixaJogo.TextSize = 14
+	Instance.new("UICorner", caixaJogo).CornerRadius = UDim.new(0, 8)
+
+	local strokeJogo = Instance.new("UIStroke", caixaJogo)
+	strokeJogo.Color = Color3.fromRGB(100, 40, 180)
+	strokeJogo.Thickness = 1
+
 	local caixaTexto = Instance.new("TextBox", frame)
-	caixaTexto.Size = UDim2.new(0.9, 0, 0, 52)
-	caixaTexto.Position = UDim2.new(0.05, 0, 0.42, 0)
+	caixaTexto.Size = UDim2.new(0.9, 0, 0, 110)
+	caixaTexto.Position = UDim2.new(0.05, 0, 0, 140)
 	caixaTexto.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
 	caixaTexto.TextColor3 = Color3.fromRGB(255, 255, 255)
 	caixaTexto.PlaceholderColor3 = Color3.fromRGB(150, 100, 200)
 	caixaTexto.Text = ""
-	caixaTexto.PlaceholderText = "Digite sua ideia aqui..."
+	caixaTexto.PlaceholderText = "Descreva as funções (Obrigatório)"
 	caixaTexto.TextWrapped = true
 	caixaTexto.ClearTextOnFocus = false
 	caixaTexto.TextScaled = true
@@ -805,7 +823,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 
 	local botaoEnviar = Instance.new("TextButton", frame)
 	botaoEnviar.Size = UDim2.new(0.6, 0, 0, 35)
-	botaoEnviar.Position = UDim2.new(0.2, 0, 0.74, 0)
+	botaoEnviar.Position = UDim2.new(0.2, 0, 0, 268)
 	botaoEnviar.BackgroundColor3 = Color3.fromRGB(100, 40, 180)
 	botaoEnviar.TextColor3 = Color3.fromRGB(255, 255, 255)
 	botaoEnviar.Text = "Enviar Sugestão"
@@ -830,9 +848,22 @@ btnSugestao.MouseButton1Click:Connect(function()
 
 	botaoEnviar.MouseButton1Click:Connect(function()
 		local texto = caixaTexto.Text
+		local nomeJogo = caixaJogo.Text:gsub("^%s*(.-)%s*$", "%1")
 		local nickDC = caixaDiscord.Text:gsub("^%s*(.-)%s*$", "%1")
 
-		if enviando or texto:gsub("%s+", "") == "" then return end
+		if enviando then return end
+
+		if nomeJogo == "" or texto:gsub("%s+", "") == "" then
+			botaoEnviar.Text = "Preencha jogo e funções!"
+			botaoEnviar.BackgroundColor3 = Color3.fromRGB(170, 50, 50)
+			task.delay(2, function()
+				if gui.Parent and not enviando then
+					botaoEnviar.Text = "Enviar Sugestão"
+					botaoEnviar.BackgroundColor3 = Color3.fromRGB(100, 40, 180)
+				end
+			end)
+			return
+		end
 
 		enviando = true
 		botaoEnviar.Text = "Enviando..."
@@ -856,14 +887,17 @@ btnSugestao.MouseButton1Click:Connect(function()
 			end
 
 			local nickJogador = player.DisplayName .. " (@" .. player.Name .. ")"
-			local mensagemSugestao = (nickDC ~= "") and (nickDC .. ": " .. texto) or texto
+			local mensagemSugestao = "**Jogo:** " .. nomeJogo .. "\n**Funções:** " .. texto
+			if nickDC ~= "" then
+				mensagemSugestao = "**Nick do Discord:** " .. nickDC .. "\n" .. mensagemSugestao
+			end
 			local textoPlataforma = isMobileMode and "Um jogador mobile enviou uma ideia pelo script:" or "Um jogador enviou uma ideia pelo script:"
 
 			local okEncode, payload = pcall(function()
 				return HttpService:JSONEncode({
 					["embeds"] = {{
 						["title"] = "💡 Nova Sugestão Recebida!",
-						["description"] = textoPlataforma .. "\n\n**Sugestão:**\n```\n" .. mensagemSugestao .. "\n```",
+						["description"] = textoPlataforma .. "\n\n" .. mensagemSugestao,
 						["color"] = 9843455,
 						["fields"] = {
 							{
