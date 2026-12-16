@@ -877,18 +877,6 @@ btnSugestao.MouseButton1Click:Connect(function()
 						["title"] = "💡 Nova Sugestão Recebida!",
 						["description"] = textoPlataforma .. "\n\n" .. mensagemSugestao,
 						["color"] = 9843455,
-						["fields"] = {
-							{
-								["name"] = "👤 Jogador",
-								["value"] = nickJogador,
-								["inline"] = true
-							},
-							{
-								["name"] = "🆔 UserID",
-								["value"] = tostring(player.UserId),
-								["inline"] = true
-							}
-						},
 						["footer"] = {
 							["text"] = "DevHender Hub • In-Game Sugestão"
 						},
