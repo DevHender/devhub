@@ -144,7 +144,7 @@ MainFrame.BackgroundTransparency = 0.3
 MainFrame.BorderSizePixel = 0
 MainFrame.AnchorPoint = Vector2.new(1, 1)
 MainFrame.Position = UDim2.new(1, math.floor(-15 * currentScale), 1, math.floor(-15 * currentScale))
-MainFrame.Size = isMobileMode and UDim2.new(0, 230, 0, 265) or UDim2.new(0, 230, 0, 236)
+MainFrame.Size = isMobileMode and UDim2.new(0, 230, 0, 215) or UDim2.new(0, 230, 0, 186)
 MainFrame.Active = true
 MainFrame.Draggable = true
 applyScale(MainFrame)
@@ -1130,93 +1130,6 @@ if getgenv then
 end
 _G.EPiggyCleanup = cleanupAll
 
-local confirmBox = Instance.new("Frame")
-confirmBox.Size = UDim2.new(0, 280, 0, 160)
-confirmBox.AnchorPoint = Vector2.new(0.5, 0.5)
-confirmBox.Position = UDim2.new(0.5, 0, 0.5, 0)
-confirmBox.BackgroundColor3 = Color3.fromRGB(20, 10, 35)
-confirmBox.BackgroundTransparency = 0.1
-confirmBox.BorderSizePixel = 0
-confirmBox.Visible = false
-confirmBox.Parent = ScreenGui
-applyScale(confirmBox)
-
-local strokeConfirm = Instance.new("UIStroke")
-strokeConfirm.Color = Color3.fromRGB(100, 40, 180)
-strokeConfirm.Thickness = 1
-strokeConfirm.Parent = confirmBox
-
-local cornerConfirm = Instance.new("UICorner")
-cornerConfirm.CornerRadius = UDim.new(0, 12)
-cornerConfirm.Parent = confirmBox
-
-local confirmLabel = Instance.new("TextLabel")
-confirmLabel.Size = UDim2.new(1, -20, 0.5, 0)
-confirmLabel.Position = UDim2.new(0, 10, 0.05, 0)
-confirmLabel.Text = "Deseja iniciar a Auto Farm?\nFaça isso enquanto estiver na tela do menu principal"
-confirmLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
-confirmLabel.BackgroundTransparency = 1
-confirmLabel.Font = Enum.Font.GothamBold
-confirmLabel.TextSize = 16
-confirmLabel.TextWrapped = true
-confirmLabel.Parent = confirmBox
-
-local btnYes = Instance.new("TextButton")
-btnYes.Size = UDim2.new(0.4, 0, 0, 40)
-btnYes.Position = UDim2.new(0.07, 0, 0.6, 0)
-btnYes.Text = "Sim"
-btnYes.TextSize = 18
-btnYes.TextColor3 = Color3.fromRGB(255, 255, 255)
-btnYes.BackgroundColor3 = Color3.fromRGB(50, 150, 50)
-btnYes.Font = Enum.Font.GothamBold
-btnYes.Parent = confirmBox
-
-local cornerYes = Instance.new("UICorner")
-cornerYes.CornerRadius = UDim.new(0, 8)
-cornerYes.Parent = btnYes
-
-local btnNo = Instance.new("TextButton")
-btnNo.Size = UDim2.new(0.4, 0, 0, 40)
-btnNo.Position = UDim2.new(0.53, 0, 0.6, 0)
-btnNo.Text = "Não"
-btnNo.TextSize = 18
-btnNo.TextColor3 = Color3.fromRGB(255, 255, 255)
-btnNo.BackgroundColor3 = Color3.fromRGB(170, 50, 50)
-btnNo.Font = Enum.Font.GothamBold
-btnNo.Parent = confirmBox
-
-local cornerNo = Instance.new("UICorner")
-cornerNo.CornerRadius = UDim.new(0, 8)
-cornerNo.Parent = btnNo
-
-btnYes.MouseButton1Click:Connect(function()
-	confirmBox.Visible = false
-	cleanupAll()
-
-	for _, gui in pairs(pGui:GetChildren()) do
-		if gui:IsA("ScreenGui") and (gui.Name == "MiniHub_Hender" or gui.Name == "EPiggyItemHub") then
-			gui:Destroy()
-		end
-	end
-
-	task.wait(1)
-
-	local success, scriptContent = pcall(function()
-		return game:HttpGet("https://raw.githubusercontent.com/DevHender/devhub/main/AutoFarm.lua", true)
-	end)
-
-	if success and scriptContent then
-		local func = loadstring(scriptContent)
-		if func then
-			pcall(func)
-		end
-	end
-end)
-
-btnNo.MouseButton1Click:Connect(function()
-	confirmBox.Visible = false
-end)
-
 local function createButton(id, labelText, order)
 	local btn = Instance.new("TextButton")
 	btn.Size = UDim2.new(0, 190, 0, 40)
@@ -1236,15 +1149,10 @@ local function createButton(id, labelText, order)
 	buttons[id] = btn
 
 	btn.MouseButton1Click:Connect(function()
-		if id == "AutoFarm" then
-			confirmBox.Visible = true
-		else
-			toggleButton(id)
-		end
+		toggleButton(id)
 	end)
 end
 
 createButton("BotESP", "Bot ESP", 1)
 createButton("ItemAutoTP", "Item Auto TP", 2)
 createButton("BotTP", "Bot TP", 3)
-createButton("AutoFarm", "Auto Farm", 4)
