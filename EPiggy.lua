@@ -34,31 +34,6 @@ local function trackConn(conn)
 	return conn
 end
 
-local loadingButtons = {}
-local loadingReleased = false
-
-local function setButtonLoading(btn)
-	if loadingReleased or not btn then return end
-	table.insert(loadingButtons, {btn = btn, active = btn.Active, bg = btn.BackgroundColor3, textColor = btn.TextColor3})
-	btn.Active = false
-	btn.BackgroundColor3 = Color3.fromRGB(100, 40, 180)
-	btn.TextColor3 = Color3.fromRGB(220, 180, 255)
-end
-
-local function releaseLoadingButtons()
-	if loadingReleased then return end
-	loadingReleased = true
-	for _, data in ipairs(loadingButtons) do
-		if data.btn and data.btn.Parent then
-			data.btn.Active = data.active
-			data.btn.BackgroundColor3 = data.bg
-			data.btn.TextColor3 = data.textColor
-		end
-	end
-end
-
-task.delay(0.9, releaseLoadingButtons)
-
 local isMobileMode = false
 if getgenv and getgenv().DevHubIsMobile ~= nil then
 	isMobileMode = getgenv().DevHubIsMobile
@@ -200,7 +175,6 @@ if isMobileMode then
 	MainMinBtn.AutoButtonColor = false
 	MainMinBtn.ZIndex = 5
 	MainMinBtn.Parent = MainFrame
-	setButtonLoading(MainMinBtn)
 
 	local MainMinCorner = Instance.new("UICorner")
 	MainMinCorner.CornerRadius = UDim.new(0, 6)
@@ -242,7 +216,6 @@ if isMobileMode then
 	MiniMainBtn.TextSize = 15
 	MiniMainBtn.AutoButtonColor = false
 	MiniMainBtn.Parent = MiniMainContainer
-	setButtonLoading(MiniMainBtn)
 
 	local MiniMainCorner = Instance.new("UICorner")
 	MiniMainCorner.CornerRadius = UDim.new(0, 12)
@@ -264,8 +237,6 @@ if isMobileMode then
 	end)
 end
 
-task.wait(0.03)
-if not ScreenGui.Parent then return end
 
 local UIListLayout = Instance.new("UIListLayout")
 UIListLayout.Parent = ButtonsParent
@@ -327,7 +298,6 @@ if isMobileMode then
 	ItemMinBtn.AutoButtonColor = false
 	ItemMinBtn.ZIndex = 5
 	ItemMinBtn.Parent = ItemMainFrame
-	setButtonLoading(ItemMinBtn)
 
 	local ItemMinBtnCorner = Instance.new("UICorner")
 	ItemMinBtnCorner.CornerRadius = UDim.new(0, 6)
@@ -357,7 +327,6 @@ if isMobileMode then
 	MiniItemBtn.Text = ""
 	MiniItemBtn.AutoButtonColor = false
 	MiniItemBtn.Parent = MiniItemContainer
-	setButtonLoading(MiniItemBtn)
 
 	local MiniItemCorner = Instance.new("UICorner")
 	MiniItemCorner.CornerRadius = UDim.new(0, 12)
@@ -399,8 +368,6 @@ if isMobileMode then
 	end)
 end
 
-task.wait(0.03)
-if not ScreenGui.Parent then return end
 
 local ItemESPBtn = Instance.new("TextButton")
 ItemESPBtn.Size = UDim2.new(0, 65, 0, 25)
@@ -412,7 +379,6 @@ ItemESPBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
 ItemESPBtn.Font = Enum.Font.GothamBold
 ItemESPBtn.TextSize = 10
 ItemESPBtn.Parent = ItemMainFrame
-setButtonLoading(ItemESPBtn)
 
 local ItemESPBtnCorner = Instance.new("UICorner")
 ItemESPBtnCorner.CornerRadius = UDim.new(0, 6)
@@ -428,7 +394,6 @@ ItemRefreshBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
 ItemRefreshBtn.Font = Enum.Font.Gotham
 ItemRefreshBtn.TextSize = 11
 ItemRefreshBtn.Parent = ItemMainFrame
-setButtonLoading(ItemRefreshBtn)
 
 local ItemRefreshBtnCorner = Instance.new("UICorner")
 ItemRefreshBtnCorner.CornerRadius = UDim.new(0, 6)
@@ -487,8 +452,6 @@ trackConn(UserInputService.InputEnded:Connect(function(input)
 	end
 end))
 
-task.wait(0.03)
-if not ScreenGui.Parent then return end
 
 local itemColors = {
 	["red"] = Color3.fromRGB(255, 0, 0), ["green"] = Color3.fromRGB(0, 255, 0),
@@ -1233,7 +1196,6 @@ local function createButton(id, labelText, order)
 	btn.TextSize = 16
 	btn.LayoutOrder = order
 	btn.Parent = ButtonsParent
-	setButtonLoading(btn)
 
 	local btnCorner = Instance.new("UICorner")
 	btnCorner.CornerRadius = UDim.new(0, 8)
@@ -1246,13 +1208,6 @@ local function createButton(id, labelText, order)
 	end)
 end
 
-task.wait(0.03)
-if not ScreenGui.Parent then return end
-pcall(createButton, "BotESP", "Bot ESP", 1)
-task.wait(0.03)
-if not ScreenGui.Parent then return end
-pcall(createButton, "ItemAutoTP", "Item Auto TP", 2)
-task.wait(0.03)
-if not ScreenGui.Parent then return end
-pcall(createButton, "BotTP", "Bot TP", 3)
-pcall(releaseLoadingButtons)
+createButton("BotESP", "Bot ESP", 1)
+createButton("ItemAutoTP", "Item Auto TP", 2)
+createButton("BotTP", "Bot TP", 3)
