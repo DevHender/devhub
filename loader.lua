@@ -284,55 +284,34 @@ end
  
 local envRunner = (getgenv and getgenv()) or _G
 envRunner.DevHubUrlQueue = envRunner.DevHubUrlQueue or {}
-
-local function baixarScript(url)
-	local success, response = pcall(function()
-		return game:HttpGet(url, true)
-	end)
-	if not (success and type(response) == "string" and #response > 0) then
-		local req = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
-		if req then
-			local okReq, res = pcall(function()
-				return req({ Url = url, Method = "GET" })
-			end)
-			if okReq and type(res) == "table" and type(res.Body) == "string" and #res.Body > 0 then
-				success = true
-				response = res.Body
-			end
-		end
-	end
-	return success, response
-end
-
+ 
 if not envRunner.DevHubRunnerStarted then
 	envRunner.DevHubRunnerStarted = true
-
+ 
 	task.spawn(function()
 		while true do
 			if #envRunner.DevHubUrlQueue > 0 then
 				local url = table.remove(envRunner.DevHubUrlQueue, 1)
-				local success, response, func = false, nil, nil
-				local esperaPreload = 0
-				while not success do
-					local preloaded = envRunner.DevHubPreloaded
-					if type(preloaded) == "table" and preloaded.Url == url and type(preloaded.Code) == "string" and #preloaded.Code > 0 and (os.clock() - (preloaded.At or 0)) < 180 then
-						success, response, func = true, preloaded.Code, preloaded.Func
-						envRunner.DevHubPreloaded = nil
-					elseif envRunner.DevHubPreloading and url == SCRIPT_URL and esperaPreload < 3 then
-						task.wait(0.1)
-						esperaPreload = esperaPreload + 0.1
-					else
-						envRunner.DevHubPreloaded = nil
-						break
+ 
+				local success, response = pcall(function()
+					return game:HttpGet(url, true)
+				end)
+ 
+				if not (success and type(response) == "string" and #response > 0) then
+					local req = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
+					if req then
+						local okReq, res = pcall(function()
+							return req({ Url = url, Method = "GET" })
+						end)
+						if okReq and type(res) == "table" and type(res.Body) == "string" and #res.Body > 0 then
+							success = true
+							response = res.Body
+						end
 					end
 				end
-				if not success then
-					success, response = baixarScript(url)
-				end
+ 
 				if success and type(response) == "string" and #response > 0 then
-					if type(func) ~= "function" then
-						func = loadstring(response)
-					end
+					local func = loadstring(response)
 					if type(func) == "function" then
 						task.spawn(func)
 					end
@@ -342,33 +321,16 @@ if not envRunner.DevHubRunnerStarted then
 		end
 	end)
 end
-
+ 
 envRunner.DevHubExecuteUrl = function(url)
 	if type(url) == "string" and #url > 0 then
 		table.insert(envRunner.DevHubUrlQueue, url)
 	end
 end
-
+ 
 local function safeLoadScript(url)
 	envRunner.DevHubExecuteUrl(url)
 end
-
-envRunner.DevHubPreloaded = nil
-envRunner.DevHubPreloading = false
-task.spawn(function()
-	task.wait(0.5)
-	if confirming or not screenGui.Parent then return end
-	envRunner.DevHubPreloading = true
-	local success, response = baixarScript(SCRIPT_URL)
-	if success and type(response) == "string" and #response > 0 then
-		task.wait()
-		local func = loadstring(response)
-		if type(func) == "function" then
-			envRunner.DevHubPreloaded = {Url = SCRIPT_URL, Code = response, Func = func, At = os.clock()}
-		end
-	end
-	envRunner.DevHubPreloading = false
-end)
  
 confirmBtn.MouseButton1Click:Connect(function()
 	if confirming or not selectedPlatform then return end
