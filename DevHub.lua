@@ -48,6 +48,31 @@ local function trackConn(conn)
 	return conn
 end
 
+local loadingButtons = {}
+local loadingReleased = false
+
+local function setButtonLoading(btn)
+	if loadingReleased or not btn then return end
+	table.insert(loadingButtons, {btn = btn, active = btn.Active, bg = btn.BackgroundColor3, textColor = btn.TextColor3})
+	btn.Active = false
+	btn.BackgroundColor3 = Color3.fromRGB(100, 40, 180)
+	btn.TextColor3 = Color3.fromRGB(220, 180, 255)
+end
+
+local function releaseLoadingButtons()
+	if loadingReleased then return end
+	loadingReleased = true
+	for _, data in ipairs(loadingButtons) do
+		if data.btn and data.btn.Parent then
+			data.btn.Active = data.active
+			data.btn.BackgroundColor3 = data.bg
+			data.btn.TextColor3 = data.textColor
+		end
+	end
+end
+
+task.delay(0.9, releaseLoadingButtons)
+
 local isMobileMode = false
 if getgenv and getgenv().DevHubIsMobile ~= nil then
 	isMobileMode = getgenv().DevHubIsMobile
@@ -278,6 +303,7 @@ btnMinimize.TextSize = 13
 btnMinimize.AutoButtonColor = false
 btnMinimize.ZIndex = 5
 btnMinimize.Parent = MainFrameUI
+setButtonLoading(btnMinimize)
 
 local cornerMin = Instance.new("UICorner")
 cornerMin.CornerRadius = UDim.new(0, 6)
@@ -307,6 +333,7 @@ miniBtn.BackgroundTransparency = 0.15
 miniBtn.Text = ""
 miniBtn.AutoButtonColor = false
 miniBtn.Parent = miniContainer
+setButtonLoading(miniBtn)
 
 local miniCorner = Instance.new("UICorner")
 miniCorner.CornerRadius = UDim.new(0, 12)
@@ -343,6 +370,9 @@ end
 btnMinimize.MouseButton1Click:Connect(minimizeHub)
 attachSharedDrag(miniContainer, {miniBtn}, {restoreHub}, true)
 
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+
 local GridFrame = Instance.new("Frame")
 GridFrame.Name = "GridFrame"
 GridFrame.Size = UDim2.new(1, 0, 1, -65)
@@ -370,6 +400,7 @@ btnMaisScripts.Font = Enum.Font.GothamMedium
 btnMaisScripts.TextSize = 13
 btnMaisScripts.AutoButtonColor = false
 btnMaisScripts.Parent = MainFrameUI
+setButtonLoading(btnMaisScripts)
 
 local cornerMais = Instance.new("UICorner")
 cornerMais.CornerRadius = UDim.new(1, 0)
@@ -387,6 +418,7 @@ btnAntiAFK.Font = Enum.Font.GothamMedium
 btnAntiAFK.TextSize = 13
 btnAntiAFK.AutoButtonColor = false
 btnAntiAFK.Parent = MainFrameUI
+setButtonLoading(btnAntiAFK)
 
 local cornerAntiAFK = Instance.new("UICorner")
 cornerAntiAFK.CornerRadius = UDim.new(1, 0)
@@ -455,6 +487,9 @@ trackConn(UserInputService.InputEnded:Connect(function(input)
 	end
 end))
 
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+
 local scriptsPanel = Instance.new("Frame")
 scriptsPanel.Name = "ScriptsPanel"
 scriptsPanel.Size = UDim2.new(0, 750, 0, 505)
@@ -503,6 +538,7 @@ local function createHubButton(name, imageId, mainText, subText, parent, order)
 	btn.AutoButtonColor = false
 	btn.ClipsDescendants = true
 	btn.Parent = parent
+	setButtonLoading(btn)
 
 	local btnCorner = Instance.new("UICorner")
 	btnCorner.CornerRadius = UDim.new(0, 8)
@@ -542,11 +578,19 @@ local function createHubButton(name, imageId, mainText, subText, parent, order)
 	return btn
 end
 
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+
 local btnPiggy = createHubButton("Piggy", "90856774837785", "EPiggy", "Piggy", buttonsContainer, 1)
 local btnBaB = createHubButton("BaB", "140589416797845", "EBoat", "Build a Boat for Treasure", buttonsContainer, 2)
 local btnFlee = createHubButton("Flee", "125246378728665", "EFlee", "Flee The Facility", buttonsContainer, 3)
+task.wait(0.03)
+if not ScreenGui.Parent then return end
 local btnMurder = createHubButton("Murder", "122400827805945", "EMurder", "Murder Mystery 2", buttonsContainer, 4)
 local btnSugestao = createHubButton("Sugestao", "11568842183", "Sugestão", "Enviar Ideia", buttonsContainer, 5)
+
+task.wait(0.03)
+if not ScreenGui.Parent then return end
 
 local confirmBox = Instance.new("Frame")
 confirmBox.Size = UDim2.new(1, 0, 1, 0)
@@ -581,6 +625,7 @@ btnYes.BackgroundColor3 = Color3.fromRGB(50, 150, 50)
 btnYes.Font = Enum.Font.GothamBold
 btnYes.ZIndex = 6
 btnYes.Parent = confirmBox
+setButtonLoading(btnYes)
 local cornerYes = Instance.new("UICorner")
 cornerYes.CornerRadius = UDim.new(0, 8)
 cornerYes.Parent = btnYes
@@ -595,6 +640,7 @@ btnNo.BackgroundColor3 = Color3.fromRGB(170, 50, 50)
 btnNo.Font = Enum.Font.GothamBold
 btnNo.ZIndex = 6
 btnNo.Parent = confirmBox
+setButtonLoading(btnNo)
 local cornerNo = Instance.new("UICorner")
 cornerNo.CornerRadius = UDim.new(0, 8)
 cornerNo.Parent = btnNo
@@ -1376,13 +1422,23 @@ local function toggleButton(id)
 				table.insert(ActiveConnections.ESP.Connections, conn)
 			end
 
-			for _, p in ipairs(Players:GetPlayers()) do AddHighlight(p) end
 			local addedConn = Players.PlayerAdded:Connect(function(p)
 				if states["4"] then
 					AddHighlight(p)
 				end
 			end)
 			table.insert(ActiveConnections.ESP.Connections, addedConn)
+			local espTable = ActiveConnections.ESP
+			local scannedSinceYield = 0
+			for _, p in ipairs(Players:GetPlayers()) do
+				AddHighlight(p)
+				scannedSinceYield = scannedSinceYield + 1
+				if scannedSinceYield >= 6 then
+					scannedSinceYield = 0
+					task.wait(0.03)
+					if not states["4"] or ActiveConnections.ESP ~= espTable then return end
+				end
+			end
 		else
 			if ActiveConnections.ESP.Highlights then
 				for _, highlight in pairs(ActiveConnections.ESP.Highlights) do
@@ -1464,6 +1520,20 @@ local function toggleButton(id)
 			local fillCorner = Instance.new("UICorner", fill)
 			fillCorner.CornerRadius = UDim.new(1, 0)
 
+			local whiteAmbient = Color3.fromRGB(255, 255, 255)
+			local function applyBright()
+				if not ActiveConnections.FullBright then return end
+				if Lighting.Brightness ~= 2 then Lighting.Brightness = 2 end
+				if Lighting.ClockTime ~= currentClockTime then Lighting.ClockTime = currentClockTime end
+				if Lighting.FogEnd ~= 100000 then Lighting.FogEnd = 100000 end
+				if Lighting.FogStart ~= 100000 then Lighting.FogStart = 100000 end
+				if Lighting.GlobalShadows ~= false then Lighting.GlobalShadows = false end
+				if Lighting.Ambient ~= whiteAmbient then Lighting.Ambient = whiteAmbient end
+				if Lighting.OutdoorAmbient ~= whiteAmbient then Lighting.OutdoorAmbient = whiteAmbient end
+				local atm = Lighting:FindFirstChildOfClass("Atmosphere")
+				if atm and atm.Density ~= 0 then atm.Density = 0 end
+			end
+
 			local dragging = false
 
 			local function updateSlider(input)
@@ -1477,6 +1547,7 @@ local function toggleButton(id)
 				fill.Size = UDim2.new(percent, 0, 1, 0)
 				currentClockTime = hours
 				titleLabel.Text = "Horário: " .. hours .. "h"
+				applyBright()
 			end
 
 			local c1 = barBg.InputBegan:Connect(function(input)
@@ -1502,26 +1573,23 @@ local function toggleButton(id)
 			table.insert(ActiveConnections.FullBrightConnections, c2)
 			table.insert(ActiveConnections.FullBrightConnections, c3)
 
-			local whiteAmbient = Color3.fromRGB(255, 255, 255)
-			local function applyBright()
-				if Lighting.Brightness ~= 2 then Lighting.Brightness = 2 end
-				if Lighting.ClockTime ~= currentClockTime then Lighting.ClockTime = currentClockTime end
-				if Lighting.FogEnd ~= 100000 then Lighting.FogEnd = 100000 end
-				if Lighting.FogStart ~= 100000 then Lighting.FogStart = 100000 end
-				if Lighting.GlobalShadows ~= false then Lighting.GlobalShadows = false end
-				if Lighting.Ambient ~= whiteAmbient then Lighting.Ambient = whiteAmbient end
-				if Lighting.OutdoorAmbient ~= whiteAmbient then Lighting.OutdoorAmbient = whiteAmbient end
-				local atm = Lighting:FindFirstChildOfClass("Atmosphere")
-				if atm and atm.Density ~= 0 then atm.Density = 0 end
-			end
-
 			applyBright()
 
-			ActiveConnections.FullBrightLoop = RunService.RenderStepped:Connect(function()
-				if ActiveConnections.FullBright then
+			table.insert(ActiveConnections.FullBrightConnections, Lighting:GetPropertyChangedSignal("Brightness"):Connect(applyBright))
+			table.insert(ActiveConnections.FullBrightConnections, Lighting:GetPropertyChangedSignal("ClockTime"):Connect(applyBright))
+			table.insert(ActiveConnections.FullBrightConnections, Lighting:GetPropertyChangedSignal("FogEnd"):Connect(applyBright))
+			table.insert(ActiveConnections.FullBrightConnections, Lighting:GetPropertyChangedSignal("FogStart"):Connect(applyBright))
+			table.insert(ActiveConnections.FullBrightConnections, Lighting:GetPropertyChangedSignal("GlobalShadows"):Connect(applyBright))
+			table.insert(ActiveConnections.FullBrightConnections, Lighting:GetPropertyChangedSignal("Ambient"):Connect(applyBright))
+			table.insert(ActiveConnections.FullBrightConnections, Lighting:GetPropertyChangedSignal("OutdoorAmbient"):Connect(applyBright))
+			local function watchAtmosphere(atm)
+				if atm and atm:IsA("Atmosphere") then
+					table.insert(ActiveConnections.FullBrightConnections, atm:GetPropertyChangedSignal("Density"):Connect(applyBright))
 					applyBright()
 				end
-			end)
+			end
+			watchAtmosphere(Lighting:FindFirstChildOfClass("Atmosphere"))
+			table.insert(ActiveConnections.FullBrightConnections, Lighting.ChildAdded:Connect(watchAtmosphere))
 		else
 			ActiveConnections.FullBright = false
 
@@ -1900,6 +1968,7 @@ local function createButton(id, label, order, isWide)
 
 	circleBtn.TextSize = 24
 	circleBtn.AutoLocalize = false
+	setButtonLoading(circleBtn)
 
 	local circleCorner = Instance.new("UICorner")
 	circleCorner.CornerRadius = UDim.new(0, 12)
@@ -1943,21 +2012,37 @@ local function createSpacer(order)
 	spacer.Parent = GridFrame
 end
 
-createButton("7", isMobileMode and "Empty" or "BTools", 1)
-createButton("8", "Empty", 2)
-createButton("9", isMobileMode and "Empty" or "Telecinese", 3)
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+pcall(function()
+	createButton("7", isMobileMode and "Empty" or "BTools", 1)
+	createButton("8", "Empty", 2)
+	createButton("9", isMobileMode and "Empty" or "Telecinese", 3)
+end)
 
-createButton("4", "ESP", 4)
-createButton("5", "FullBright", 5)
-createButton("6", "Empty", 6)
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+pcall(function()
+	createButton("4", "ESP", 4)
+	createButton("5", "FullBright", 5)
+	createButton("6", "Empty", 6)
+end)
 
-createButton("1", "Speed", 7)
-createButton("2", "Noclip", 8)
-createButton("3", "TP", 9)
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+pcall(function()
+	createButton("1", "Speed", 7)
+	createButton("2", "Noclip", 8)
+	createButton("3", "TP", 9)
+end)
 
-createButton("0", "FreeCam", 10, true)
-createSpacer(11)
-createButton("comma", isMobileMode and "Proporção" or "Empty", 12)
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+pcall(function()
+	createButton("0", "FreeCam", 10, true)
+	createSpacer(11)
+	createButton("comma", isMobileMode and "Proporção" or "Empty", 12)
+end)
 
 trackConn(UserInputService.InputBegan:Connect(function(input, gpe)
 	if not gpe then
@@ -2002,3 +2087,4 @@ if getgenv then
 	getgenv().DevHubCleanup = cleanupHub
 end
 _G.DevHubCleanup = cleanupHub
+pcall(releaseLoadingButtons)

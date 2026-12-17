@@ -8,6 +8,23 @@ local CoreGui = game:GetService("CoreGui")
 local playerGui = LocalPlayer:WaitForChild("PlayerGui")
 local devHubGuiParent = pcall(function() return CoreGui.Name end) and CoreGui or playerGui
 
+if getgenv and type(getgenv().EMurderCleanup) == "function" then
+	pcall(getgenv().EMurderCleanup)
+elseif type(_G.EMurderCleanup) == "function" then
+	pcall(_G.EMurderCleanup)
+end
+
+local sessionAlive = true
+local GlobalConnections = {}
+
+local function hook(signal, callback)
+	local conn = signal:Connect(callback)
+	if conn then
+		table.insert(GlobalConnections, conn)
+	end
+	return conn
+end
+
 for _, parent in ipairs({playerGui, devHubGuiParent}) do
 	for _, gui in pairs(parent:GetChildren()) do
 		if gui.Name == "MiniHub_Hender" then
@@ -85,13 +102,13 @@ end
 
 currentScale = getScreenScale()
 if Workspace.CurrentCamera then
-	Workspace.CurrentCamera:GetPropertyChangedSignal("ViewportSize"):Connect(updateAllScales)
+	hook(Workspace.CurrentCamera:GetPropertyChangedSignal("ViewportSize"), updateAllScales)
 end
 
 local function hookPropGui(propGui)
 	task.spawn(function()
 		local propLabel = propGui:WaitForChild("PropLabel", 5)
-		if not propLabel then return end
+		if not propLabel or not sessionAlive then return end
 
 		local function readPropText()
 			local pct = tonumber(string.match(propLabel.Text, "(%d+)"))
@@ -105,7 +122,7 @@ local function hookPropGui(propGui)
 		end
 
 		readPropText()
-		propLabel:GetPropertyChangedSignal("Text"):Connect(readPropText)
+		hook(propLabel:GetPropertyChangedSignal("Text"), readPropText)
 	end)
 end
 
@@ -132,13 +149,13 @@ if devHubGuiParent ~= playerGui then
 	detectExistingDevHubZoom(playerGui)
 end
 
-devHubGuiParent.ChildAdded:Connect(function(child)
+hook(devHubGuiParent.ChildAdded, function(child)
 	if child.Name == "PropBtnGui" then
 		hookPropGui(child)
 	end
 end)
 if devHubGuiParent ~= playerGui then
-	playerGui.ChildAdded:Connect(function(child)
+	hook(playerGui.ChildAdded, function(child)
 		if child.Name == "PropBtnGui" then
 			hookPropGui(child)
 		end
@@ -154,6 +171,9 @@ local subStates = {
 local isSpectatingMurder = false
 local trackedGuns = {}
 local toggleUIElements = {}
+local carregando = true
+local botoesCarregamento = {}
+local playersConfigurados = {}
 
 local COLORS = {
 	Murder = Color3.fromRGB(255, 0, 0),
@@ -323,7 +343,7 @@ local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection
 local function updateToggleVisuals()
 	for id, ui in pairs(toggleUIElements) do
 		local isMaster = (id == "ESP")
-		local isLocked = (not isMaster) and (not masterESP)
+		local isLocked = carregando or ((not isMaster) and (not masterESP))
 		local savedState = isMaster and masterESP or subStates[id]
 
 		local targetKnobPos = savedState and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
@@ -369,6 +389,8 @@ local function createSwitchRow(id, labelText, order)
 	Row.BorderSizePixel = 0
 	Row.Text = ""
 	Row.AutoButtonColor = false
+	Row.Active = false
+	table.insert(botoesCarregamento, Row)
 	Row.LayoutOrder = order
 	Row.Parent = MainFrame
 
@@ -423,7 +445,8 @@ local function createSwitchRow(id, labelText, order)
 		Knob = Knob
 	}
 
-	Row.MouseButton1Click:Connect(function()
+	hook(Row.MouseButton1Click, function()
+		if carregando then return end
 		if id == "ESP" then
 			masterESP = not masterESP
 		else
@@ -490,7 +513,7 @@ local function attachSharedDrag(containerFrame, buttonList, onClickCallbacks)
 	local connections = {}
 
 	for idx, btn in ipairs(buttonList) do
-		local c1 = btn.InputBegan:Connect(function(input)
+		local c1 = hook(btn.InputBegan, function(input)
 			if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
 				dragging = true
 				dragInput = input
@@ -500,7 +523,7 @@ local function attachSharedDrag(containerFrame, buttonList, onClickCallbacks)
 			end
 		end)
 
-		local c2 = btn.InputEnded:Connect(function(input)
+		local c2 = hook(btn.InputEnded, function(input)
 			if input == dragInput then
 				dragging = false
 				if not moved and onClickCallbacks[idx] then
@@ -514,7 +537,7 @@ local function attachSharedDrag(containerFrame, buttonList, onClickCallbacks)
 		table.insert(connections, c2)
 	end
 
-	local c3 = UserInputService.InputChanged:Connect(function(input)
+	local c3 = hook(UserInputService.InputChanged, function(input)
 		if dragging and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
 			local delta = input.Position - dragStart
 			if delta.Magnitude > 8 then
@@ -549,6 +572,7 @@ local function stopSpectating()
 end
 
 local function toggleSpectateMurder()
+	if carregando then return end
 	if isSpectatingMurder then
 		stopSpectating()
 	else
@@ -583,11 +607,15 @@ if isMobileMode then
 	btnToggleSpectate.Parent = spectateContainer
 	styleFloatingButton(btnToggleSpectate, "Spectate")
 	btnToggleSpectate.TextSize = 15
+	btnToggleSpectate.Active = false
+	btnToggleSpectate.BackgroundColor3 = Color3.fromRGB(25, 22, 30)
+	btnToggleSpectate.TextColor3 = Color3.fromRGB(100, 95, 110)
+	table.insert(botoesCarregamento, btnToggleSpectate)
 
 	attachSharedDrag(spectateContainer, {btnToggleSpectate}, {toggleSpectateMurder})
 end
 
-UserInputService.InputBegan:Connect(function(input, gameProcessed)
+hook(UserInputService.InputBegan, function(input, gameProcessed)
 	if gameProcessed then return end
 	if input.KeyCode == Enum.KeyCode.R then
 		toggleSpectateMurder()
@@ -600,10 +628,11 @@ end
 
 local function setupObjectESP(obj)
 	if isDroppedGunObject(obj) and (obj:IsA("BasePart") or obj:IsA("Model")) then
+		if trackedGuns[obj] then return end
 		trackedGuns[obj] = true
 		updateSingleGunESP(obj)
 
-		obj.AncestryChanged:Connect(function(_, parent)
+		hook(obj.AncestryChanged, function(_, parent)
 			if not parent then
 				trackedGuns[obj] = nil
 			end
@@ -613,6 +642,8 @@ end
 
 local function setupPlayerESP(player)
 	if player == LocalPlayer then return end
+	if playersConfigurados[player] then return end
+	playersConfigurados[player] = true
 
 	local function updateRole()
 		local character = player.Character
@@ -627,21 +658,29 @@ local function setupPlayerESP(player)
 		updateSinglePlayerESP(player)
 	end
 
+	local function onRoleChildChanged(child)
+		local name = child.Name
+		if name == "Knife" or name == "Faca" or name == "Slasher" or name == "Gun" or name == "Revolver" or name == "Arma" then
+			updateRole()
+		end
+	end
+
 	local function hookBackpack(backpack)
-		backpack.ChildAdded:Connect(updateRole)
-		backpack.ChildRemoved:Connect(updateRole)
+		hook(backpack.ChildAdded, onRoleChildChanged)
+		hook(backpack.ChildRemoved, onRoleChildChanged)
 	end
 
 	local function onCharacterAdded(character)
 		task.wait(0.4)
+		if not sessionAlive then return end
 		updateRole()
 
-		character.ChildAdded:Connect(updateRole)
-		character.ChildRemoved:Connect(updateRole)
+		hook(character.ChildAdded, onRoleChildChanged)
+		hook(character.ChildRemoved, onRoleChildChanged)
 
 		local hum = character:FindFirstChildOfClass("Humanoid")
 		if hum then
-			hum.Died:Connect(function()
+			hook(hum.Died, function()
 				removeESP(character)
 				if isSpectatingMurder and Workspace.CurrentCamera.CameraSubject == hum then
 					stopSpectating()
@@ -658,9 +697,9 @@ local function setupPlayerESP(player)
 	if player.Character then
 		task.spawn(onCharacterAdded, player.Character)
 	end
-	player.CharacterAdded:Connect(onCharacterAdded)
+	hook(player.CharacterAdded, onCharacterAdded)
 
-	player.ChildAdded:Connect(function(child)
+	hook(player.ChildAdded, function(child)
 		if child.Name == "Backpack" then
 			hookBackpack(child)
 			updateRole()
@@ -668,24 +707,122 @@ local function setupPlayerESP(player)
 	end)
 end
 
-for _, player in ipairs(Players:GetPlayers()) do
-	setupPlayerESP(player)
-end
-Players.PlayerAdded:Connect(setupPlayerESP)
-
-for _, obj in ipairs(Workspace:GetDescendants()) do
-	task.spawn(setupObjectESP, obj)
-end
-
-Workspace.DescendantAdded:Connect(function(obj)
-	if isDroppedGunObject(obj) then
-		task.wait(0.1)
-		setupObjectESP(obj)
+local function liberarBotoes()
+	carregando = false
+	for _, btn in ipairs(botoesCarregamento) do
+		btn.Active = true
 	end
-end)
+	pcall(updateToggleVisuals)
+	pcall(updateSpectateBtnVisual)
+end
 
 task.spawn(function()
-	while task.wait(1) do
-		refreshAllESP()
+	local etapas = {
+		function()
+			hook(Players.PlayerAdded, setupPlayerESP)
+			hook(Workspace.DescendantAdded, function(obj)
+				if (obj.Name == "GunDrop" or obj.Name == "DroppedGun") and (obj:IsA("BasePart") or obj:IsA("Model")) then
+					task.spawn(function()
+						task.wait(0.1)
+						if sessionAlive then
+							setupObjectESP(obj)
+						end
+					end)
+				end
+			end)
+		end,
+		function()
+			for _, player in ipairs(Players:GetPlayers()) do
+				setupPlayerESP(player)
+			end
+		end,
+		function()
+			task.spawn(function()
+				local descendants = Workspace:GetDescendants()
+				local checked = 0
+				for _, obj in ipairs(descendants) do
+					if not sessionAlive then return end
+					if (obj.Name == "GunDrop" or obj.Name == "DroppedGun") and (obj:IsA("BasePart") or obj:IsA("Model")) then
+						task.spawn(setupObjectESP, obj)
+					end
+					checked = checked + 1
+					if checked >= 400 then
+						checked = 0
+						task.wait(0.03)
+					end
+				end
+			end)
+		end,
+		function()
+			task.spawn(function()
+				while sessionAlive and task.wait(1) do
+					if masterESP then
+						refreshAllESP()
+					end
+				end
+			end)
+		end,
+	}
+	for _, etapa in ipairs(etapas) do
+		if not sessionAlive then return end
+		pcall(etapa)
+		task.wait(0.04)
+	end
+	if sessionAlive then
+		liberarBotoes()
 	end
 end)
+
+local function cleanupAll()
+	if not sessionAlive then return end
+	sessionAlive = false
+
+	for i = #GlobalConnections, 1, -1 do
+		local conn = GlobalConnections[i]
+		if conn then
+			pcall(function() conn:Disconnect() end)
+		end
+		GlobalConnections[i] = nil
+	end
+
+	if isSpectatingMurder then
+		pcall(stopSpectating)
+	end
+
+	for _, player in ipairs(Players:GetPlayers()) do
+		if player.Character then
+			removeESP(player.Character)
+		end
+	end
+	for obj, _ in pairs(trackedGuns) do
+		removeESP(obj)
+		trackedGuns[obj] = nil
+	end
+
+	if getgenv then
+		local globalScales = getgenv().DevHubRegisteredScales
+		if globalScales then
+			for _, s in ipairs(registeredScales) do
+				local idx = table.find(globalScales, s)
+				if idx then
+					table.remove(globalScales, idx)
+				end
+			end
+		end
+		local globalFloating = getgenv().DevHubFloatingScales
+		if globalFloating then
+			for s, _ in pairs(floatingScales) do
+				globalFloating[s] = nil
+			end
+		end
+	end
+
+	if ScreenGui then
+		ScreenGui:Destroy()
+	end
+end
+
+if getgenv then
+	getgenv().EMurderCleanup = cleanupAll
+end
+_G.EMurderCleanup = cleanupAll

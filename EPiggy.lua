@@ -34,6 +34,31 @@ local function trackConn(conn)
 	return conn
 end
 
+local loadingButtons = {}
+local loadingReleased = false
+
+local function setButtonLoading(btn)
+	if loadingReleased or not btn then return end
+	table.insert(loadingButtons, {btn = btn, active = btn.Active, bg = btn.BackgroundColor3, textColor = btn.TextColor3})
+	btn.Active = false
+	btn.BackgroundColor3 = Color3.fromRGB(100, 40, 180)
+	btn.TextColor3 = Color3.fromRGB(220, 180, 255)
+end
+
+local function releaseLoadingButtons()
+	if loadingReleased then return end
+	loadingReleased = true
+	for _, data in ipairs(loadingButtons) do
+		if data.btn and data.btn.Parent then
+			data.btn.Active = data.active
+			data.btn.BackgroundColor3 = data.bg
+			data.btn.TextColor3 = data.textColor
+		end
+	end
+end
+
+task.delay(0.9, releaseLoadingButtons)
+
 local isMobileMode = false
 if getgenv and getgenv().DevHubIsMobile ~= nil then
 	isMobileMode = getgenv().DevHubIsMobile
@@ -175,6 +200,7 @@ if isMobileMode then
 	MainMinBtn.AutoButtonColor = false
 	MainMinBtn.ZIndex = 5
 	MainMinBtn.Parent = MainFrame
+	setButtonLoading(MainMinBtn)
 
 	local MainMinCorner = Instance.new("UICorner")
 	MainMinCorner.CornerRadius = UDim.new(0, 6)
@@ -216,6 +242,7 @@ if isMobileMode then
 	MiniMainBtn.TextSize = 15
 	MiniMainBtn.AutoButtonColor = false
 	MiniMainBtn.Parent = MiniMainContainer
+	setButtonLoading(MiniMainBtn)
 
 	local MiniMainCorner = Instance.new("UICorner")
 	MiniMainCorner.CornerRadius = UDim.new(0, 12)
@@ -236,6 +263,9 @@ if isMobileMode then
 		MainFrame.Visible = true
 	end)
 end
+
+task.wait(0.03)
+if not ScreenGui.Parent then return end
 
 local UIListLayout = Instance.new("UIListLayout")
 UIListLayout.Parent = ButtonsParent
@@ -297,6 +327,7 @@ if isMobileMode then
 	ItemMinBtn.AutoButtonColor = false
 	ItemMinBtn.ZIndex = 5
 	ItemMinBtn.Parent = ItemMainFrame
+	setButtonLoading(ItemMinBtn)
 
 	local ItemMinBtnCorner = Instance.new("UICorner")
 	ItemMinBtnCorner.CornerRadius = UDim.new(0, 6)
@@ -326,6 +357,7 @@ if isMobileMode then
 	MiniItemBtn.Text = ""
 	MiniItemBtn.AutoButtonColor = false
 	MiniItemBtn.Parent = MiniItemContainer
+	setButtonLoading(MiniItemBtn)
 
 	local MiniItemCorner = Instance.new("UICorner")
 	MiniItemCorner.CornerRadius = UDim.new(0, 12)
@@ -367,6 +399,9 @@ if isMobileMode then
 	end)
 end
 
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+
 local ItemESPBtn = Instance.new("TextButton")
 ItemESPBtn.Size = UDim2.new(0, 65, 0, 25)
 ItemESPBtn.Position = UDim2.new(1, -150, 0, 7)
@@ -377,6 +412,7 @@ ItemESPBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
 ItemESPBtn.Font = Enum.Font.GothamBold
 ItemESPBtn.TextSize = 10
 ItemESPBtn.Parent = ItemMainFrame
+setButtonLoading(ItemESPBtn)
 
 local ItemESPBtnCorner = Instance.new("UICorner")
 ItemESPBtnCorner.CornerRadius = UDim.new(0, 6)
@@ -392,6 +428,7 @@ ItemRefreshBtn.TextColor3 = Color3.fromRGB(200, 150, 255)
 ItemRefreshBtn.Font = Enum.Font.Gotham
 ItemRefreshBtn.TextSize = 11
 ItemRefreshBtn.Parent = ItemMainFrame
+setButtonLoading(ItemRefreshBtn)
 
 local ItemRefreshBtnCorner = Instance.new("UICorner")
 ItemRefreshBtnCorner.CornerRadius = UDim.new(0, 6)
@@ -449,6 +486,9 @@ trackConn(UserInputService.InputEnded:Connect(function(input)
 		itemIsDraggingResize = false
 	end
 end))
+
+task.wait(0.03)
+if not ScreenGui.Parent then return end
 
 local itemColors = {
 	["red"] = Color3.fromRGB(255, 0, 0), ["green"] = Color3.fromRGB(0, 255, 0),
@@ -803,7 +843,11 @@ local function teleportAndCleanClick(targetPart, internalName, itemObject)
 	return true
 end
 
+local loadItemsGeneration = 0
+
 local function loadItems()
+	loadItemsGeneration = loadItemsGeneration + 1
+	local generation = loadItemsGeneration
 	clearESP()
 
 	for _, child in pairs(ItemScrollFrame:GetChildren()) do
@@ -812,6 +856,8 @@ local function loadItems()
 
 	local itemsFound = 0
 	local itemCounts = {}
+	local scannedSinceYield = 0
+	local itemsSinceYield = 0
 
 	for _, obj in ipairs(Workspace:GetDescendants()) do
 		if obj.Name == "ItemPickupScript" and obj.Parent then
@@ -833,6 +879,7 @@ local function loadItems()
 				end
 
 				applyESP(visualPart, internalName)
+				itemsSinceYield = itemsSinceYield + 1
 
 				local ItemBtn = Instance.new("TextButton")
 				ItemBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
@@ -898,6 +945,13 @@ local function loadItems()
 				end)
 			end
 		end
+		scannedSinceYield = scannedSinceYield + 1
+		if scannedSinceYield >= 1200 or itemsSinceYield >= 5 then
+			scannedSinceYield = 0
+			itemsSinceYield = 0
+			task.wait(0.03)
+			if generation ~= loadItemsGeneration or not ScreenGui.Parent then return end
+		end
 	end
 
 	local cols = math.max(1, math.floor((ItemMainFrame.Size.X.Offset - 35) / 115 + 0.5))
@@ -921,14 +975,20 @@ ItemESPBtn.MouseButton1Click:Connect(function()
 end)
 ItemRefreshBtn.MouseButton1Click:Connect(loadItems)
 
-ActiveConnections.AutoStartFog = trackConn(RunService.RenderStepped:Connect(function()
+local function applyFog()
 	if Lighting.FogEnd ~= 100000 then
 		Lighting.FogEnd = 100000
 	end
 	if Lighting.FogStart ~= 100000 then
 		Lighting.FogStart = 100000
 	end
-end))
+end
+
+applyFog()
+ActiveConnections.AutoStartFog = {
+	trackConn(Lighting:GetPropertyChangedSignal("FogEnd"):Connect(applyFog)),
+	trackConn(Lighting:GetPropertyChangedSignal("FogStart"):Connect(applyFog))
+}
 
 local function toggleButton(id)
 	states[id] = not states[id]
@@ -968,24 +1028,46 @@ local function toggleButton(id)
 				applyBotESP(model)
 			end
 
-			for _, obj in ipairs(Workspace:GetDescendants()) do
-				if obj:IsA("Model") then
-					checkAndApply(obj)
+			ActiveConnections.BotESP = {}
+			local watchedBotFolder = nil
+
+			local function watchBotFolder(folder)
+				if not folder or folder == watchedBotFolder then return end
+				watchedBotFolder = folder
+				table.insert(ActiveConnections.BotESP, folder.DescendantAdded:Connect(function(obj)
+					if not obj:IsA("Model") then return end
+					if obj:FindFirstAncestor("MainMenuScreen") then return end
+					task.delay(0.5, function()
+						if states.BotESP then
+							checkAndApply(obj)
+						end
+					end)
+				end))
+				local scannedSinceYield = 0
+				for _, obj in ipairs(folder:GetDescendants()) do
+					if obj:IsA("Model") then
+						checkAndApply(obj)
+					end
+					scannedSinceYield = scannedSinceYield + 1
+					if scannedSinceYield >= 80 then
+						scannedSinceYield = 0
+						task.wait(0.03)
+						if not states.BotESP then return end
+					end
 				end
 			end
 
-			ActiveConnections.BotESP = Workspace.DescendantAdded:Connect(function(obj)
-				if not obj:IsA("Model") then return end
-				if obj:FindFirstAncestor("MainMenuScreen") then return end
-				task.delay(0.5, function()
-					if states.BotESP then
-						checkAndApply(obj)
-					end
-				end)
-			end)
+			table.insert(ActiveConnections.BotESP, Workspace.ChildAdded:Connect(function(child)
+				if child.Name == "PiggyNPC" and states.BotESP then
+					watchBotFolder(child)
+				end
+			end))
+			watchBotFolder(Workspace:FindFirstChild("PiggyNPC"))
 		else
 			if ActiveConnections.BotESP then
-				ActiveConnections.BotESP:Disconnect()
+				for _, conn in ipairs(ActiveConnections.BotESP) do
+					conn:Disconnect()
+				end
 				ActiveConnections.BotESP = nil
 			end
 			clearBotESP()
@@ -1010,12 +1092,16 @@ local function toggleButton(id)
 			local botsFixados = {}
 
 			ActiveConnections.BotTPFreeze = RunService.Heartbeat:Connect(function()
-				for bot, cf in pairs(botsFixados) do
+				for bot, data in pairs(botsFixados) do
 					if bot and bot.Parent then
-						local hrp = bot:FindFirstChild("HumanoidRootPart")
+						local hrp = data.hrp
+						if not hrp or hrp.Parent ~= bot then
+							hrp = bot:FindFirstChild("HumanoidRootPart")
+							data.hrp = hrp
+						end
 						if hrp then
 							hrp.Anchored = false
-							hrp.CFrame = cf
+							hrp.CFrame = data.cf
 							hrp.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
 							hrp.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
 						else
@@ -1062,8 +1148,9 @@ local function toggleButton(id)
 								if piggyFolder then
 									local botsDisponiveis = {}
 									for _, bot in pairs(piggyFolder:GetChildren()) do
-										if bot:IsA("Model") and bot:FindFirstChild("HumanoidRootPart") then
-											table.insert(botsDisponiveis, bot)
+										local hrp = bot:IsA("Model") and bot:FindFirstChild("HumanoidRootPart") or nil
+										if hrp then
+											table.insert(botsDisponiveis, {bot = bot, hrp = hrp})
 										end
 									end
 
@@ -1078,11 +1165,11 @@ local function toggleButton(id)
 									end
 
 									local novosBotsFixados = {}
-									for i, bot in ipairs(botsDisponiveis) do
+									for i, data in ipairs(botsDisponiveis) do
 										if i <= 5 then
-											novosBotsFixados[bot] = posicoesMisturadas[i]
+											novosBotsFixados[data.bot] = {hrp = data.hrp, cf = posicoesMisturadas[i]}
 										else
-											novosBotsFixados[bot] = fallbackCFrame
+											novosBotsFixados[data.bot] = {hrp = data.hrp, cf = fallbackCFrame}
 										end
 									end
 									botsFixados = novosBotsFixados
@@ -1110,7 +1197,12 @@ local function cleanupAll()
 	espEnabled = false
 	ActiveConnections.BotTPLoop = false
 
-	if ActiveConnections.BotESP then ActiveConnections.BotESP:Disconnect(); ActiveConnections.BotESP = nil end
+	if ActiveConnections.BotESP then
+		for _, conn in ipairs(ActiveConnections.BotESP) do
+			pcall(function() conn:Disconnect() end)
+		end
+		ActiveConnections.BotESP = nil
+	end
 	if ActiveConnections.BotTPFreeze then ActiveConnections.BotTPFreeze:Disconnect(); ActiveConnections.BotTPFreeze = nil end
 
 	for i = #GlobalConnections, 1, -1 do
@@ -1141,6 +1233,7 @@ local function createButton(id, labelText, order)
 	btn.TextSize = 16
 	btn.LayoutOrder = order
 	btn.Parent = ButtonsParent
+	setButtonLoading(btn)
 
 	local btnCorner = Instance.new("UICorner")
 	btnCorner.CornerRadius = UDim.new(0, 8)
@@ -1153,6 +1246,13 @@ local function createButton(id, labelText, order)
 	end)
 end
 
-createButton("BotESP", "Bot ESP", 1)
-createButton("ItemAutoTP", "Item Auto TP", 2)
-createButton("BotTP", "Bot TP", 3)
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+pcall(createButton, "BotESP", "Bot ESP", 1)
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+pcall(createButton, "ItemAutoTP", "Item Auto TP", 2)
+task.wait(0.03)
+if not ScreenGui.Parent then return end
+pcall(createButton, "BotTP", "Bot TP", 3)
+pcall(releaseLoadingButtons)

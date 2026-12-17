@@ -8,15 +8,32 @@ local HttpService = game:GetService("HttpService")
 local player = Players.LocalPlayer
 local guiName = "EsteiraFarmExecutorGUI"
 
+if getgenv and type(getgenv().EBoatCleanup) == "function" then
+    pcall(getgenv().EBoatCleanup)
+elseif type(_G.EBoatCleanup) == "function" then
+    pcall(_G.EBoatCleanup)
+end
+
+local GlobalConnections = {}
+local sessaoAtiva = true
+local carregando = true
+
+local function trackConn(conn)
+    if conn then
+        table.insert(GlobalConnections, conn)
+    end
+    return conn
+end
+
 local function GetRootPart()
     local char = player.Character
     return char and char:FindFirstChild("HumanoidRootPart")
 end
 
-player.Idled:Connect(function()
+trackConn(player.Idled:Connect(function()
     VirtualUser:CaptureController()
     VirtualUser:ClickButton2(Vector2.zero)
-end)
+end))
 
 pcall(function() CoreGui[guiName]:Destroy() end)
 pcall(function() player:WaitForChild("PlayerGui")[guiName]:Destroy() end)
@@ -130,6 +147,7 @@ local function atualizarStatsVisibilidade()
 end
 
 local function updateGoldSwitchVisuals()
+    if carregando then return end
     if not goldBlockAtivo then
         TweenService:Create(switchBtnGold, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(25, 15, 35)}):Play()
         TweenService:Create(switchKnobGold, TweenInfo.new(0.2), {Position = UDim2.new(0, 2, 0.5, 0), BackgroundColor3 = Color3.fromRGB(100, 100, 100)}):Play()
@@ -143,21 +161,32 @@ end
 
 updateGoldSwitchVisuals()
 atualizarStatsVisibilidade()
+switchBtn.Active, switchBtnGold.Active, startBtn.Active = false, false, false
+switchBtn.BackgroundColor3 = Color3.fromRGB(65, 60, 75)
+switchKnob.BackgroundColor3 = Color3.fromRGB(155, 150, 165)
+switchLabel.TextColor3 = Color3.fromRGB(100, 95, 110)
+switchBtnGold.BackgroundColor3 = Color3.fromRGB(65, 60, 75)
+switchKnobGold.BackgroundColor3 = Color3.fromRGB(155, 150, 165)
+switchLabelGold.TextColor3 = Color3.fromRGB(100, 95, 110)
+startBtn.BackgroundColor3 = Color3.fromRGB(25, 22, 30)
+startBtn.TextColor3 = Color3.fromRGB(100, 95, 110)
+startBtn.Text = "CARREGANDO..."
 
-switchBtn.MouseButton1Click:Connect(function()
+trackConn(switchBtn.MouseButton1Click:Connect(function()
+    if carregando then return end
     goldBlockAtivo = not goldBlockAtivo
     TweenService:Create(switchBtn, TweenInfo.new(0.2), {BackgroundColor3 = goldBlockAtivo and Color3.fromRGB(150, 50, 255) or Color3.fromRGB(35, 20, 50)}):Play()
     TweenService:Create(switchKnob, TweenInfo.new(0.2), {Position = goldBlockAtivo and UDim2.new(1, -22, 0.5, 0) or UDim2.new(0, 2, 0.5, 0)}):Play()
     if not goldBlockAtivo then modoGoldAtivo = false end
     updateGoldSwitchVisuals()
     atualizarStatsVisibilidade()
-end)
+end))
 
-switchBtnGold.MouseButton1Click:Connect(function()
-    if not goldBlockAtivo then return end
+trackConn(switchBtnGold.MouseButton1Click:Connect(function()
+    if carregando or not goldBlockAtivo then return end
     modoGoldAtivo = not modoGoldAtivo
     updateGoldSwitchVisuals()
-end)
+end))
 
 local function getGoldSeguro()
     local dataFolder = player:FindFirstChild("Data")
@@ -212,11 +241,14 @@ local ciclosCompletos, farmInicio, proximoRelatorio = 0, nil, nil
 local RELATORIO_WEBHOOK_URL = "https://discord.com/api/webhooks/1582873249740496997/ft4Sq45daeyRT410RIUWM7_TP_1IG-_Hbamknr6c_aVlH3NmL24wON2hYYEQd64ONkdT"
 
 local function atualizarTextosStats()
-    earnedLabel.Text = "+" .. formatNum(goldEarned) .. " Gold (" .. formatNum(gPerHour) .. "/h)"
-    blocksLabel.Text = "+" .. formatNum(blocksEarned) .. " Gold Block (" .. formatNum(gbPerHour) .. "/h)"
+    local textoGold = "+" .. formatNum(goldEarned) .. " Gold (" .. formatNum(gPerHour) .. "/h)"
+    if earnedLabel.Text ~= textoGold then earnedLabel.Text = textoGold end
+    local textoBlocos = "+" .. formatNum(blocksEarned) .. " Gold Block (" .. formatNum(gbPerHour) .. "/h)"
+    if blocksLabel.Text ~= textoBlocos then blocksLabel.Text = textoBlocos end
 end
 
 local function enviarRelatorioEBoat()
+    if not sessaoAtiva then return end
     if RELATORIO_WEBHOOK_URL == "" then return end
     local httpRequest = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
     if not httpRequest then return end
@@ -247,7 +279,7 @@ local function enviarRelatorioEBoat()
             ["description"] = descricao,
             ["color"] = 6563252,
             ["footer"] = {
-                ["text"] = "DevHub v2.6 • EBoat • " .. DateTime.now():FormatLocalTime("HH:mm DD/MM/YYYY", "pt-br")
+                ["text"] = "DevHub v2.7 • EBoat • " .. DateTime.now():FormatLocalTime("HH:mm DD/MM/YYYY", "pt-br")
             },
             ["timestamp"] = DateTime.now():ToIsoDate()
         }}
@@ -278,7 +310,7 @@ local function desligarAutoFarm()
     if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
     startBtn.Text, startBtn.BackgroundColor3 = "AUTO FARM: OFF", Color3.fromRGB(35, 20, 50)
     atualizarTextosStats()
-    timeLabel.Text = "00:00:00"
+    if timeLabel.Text ~= "00:00:00" then timeLabel.Text = "00:00:00" end
 
     local character = player.Character
     if character and character:FindFirstChild("HumanoidRootPart") then
@@ -287,7 +319,8 @@ local function desligarAutoFarm()
     end
 end
 
-startBtn.MouseButton1Click:Connect(function()
+trackConn(startBtn.MouseButton1Click:Connect(function()
+    if carregando then return end
     autoFarmAtivo = not autoFarmAtivo
     if not autoFarmAtivo then return desligarAutoFarm() end
 
@@ -316,7 +349,8 @@ startBtn.MouseButton1Click:Connect(function()
             end
 
             atualizarTextosStats()
-            timeLabel.Text = string.format("%02d:%02d:%02d", math.floor(tempoDecorrido / 3600), math.floor((tempoDecorrido % 3600) / 60), tempoDecorrido % 60)
+            local textoTempo = string.format("%02d:%02d:%02d", math.floor(tempoDecorrido / 3600), math.floor((tempoDecorrido % 3600) / 60), tempoDecorrido % 60)
+            if timeLabel.Text ~= textoTempo then timeLabel.Text = textoTempo end
             verificarRelatorioEBoat()
             task.wait(1)
         end
@@ -395,31 +429,95 @@ startBtn.MouseButton1Click:Connect(function()
             verificarRelatorioEBoat()
             startBtn.Text = "REINICIANDO..."
         end
-        desligarAutoFarm()
+        if sessaoAtiva then desligarAutoFarm() end
     end)
-end)
+end))
 
 local function tornarArrastavel(janela)
     local dragging, dragInput, dragStart, startPos
-    janela.InputBegan:Connect(function(input)
+    trackConn(janela.InputBegan:Connect(function(input)
         if input.UserInputType == Enum.UserInputType.MouseButton1 then
             dragging, dragStart, startPos = true, input.Position, janela.Position
-            input.Changed:Connect(function()
-                if input.UserInputState == Enum.UserInputState.End then dragging = false end
-            end)
+            local connFimDrag
+            connFimDrag = trackConn(input.Changed:Connect(function()
+                if input.UserInputState == Enum.UserInputState.End then
+                    dragging = false
+                    if connFimDrag then connFimDrag:Disconnect() end
+                end
+            end))
         end
-    end)
+    end))
 
-    janela.InputChanged:Connect(function(input)
+    trackConn(janela.InputChanged:Connect(function(input)
         if input.UserInputType == Enum.UserInputType.MouseMovement then dragInput = input end
-    end)
+    end))
 
-    UserInputService.InputChanged:Connect(function(input)
+    trackConn(UserInputService.InputChanged:Connect(function(input)
         if input == dragInput and dragging then
             local delta = input.Position - dragStart
             janela.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
         end
-    end)
+    end))
 end
 
-tornarArrastavel(frame)
+
+local function cleanupAll()
+    sessaoAtiva = false
+    autoFarmAtivo, isTraveling = false, false
+    if currentCorredor then currentCorredor:Destroy(); currentCorredor = nil end
+    local character = player.Character
+    if character and character:FindFirstChild("HumanoidRootPart") then
+        character.HumanoidRootPart.Anchored = false
+        character.HumanoidRootPart.AssemblyLinearVelocity, character.HumanoidRootPart.AssemblyAngularVelocity = Vector3.zero, Vector3.zero
+    end
+    for i = #GlobalConnections, 1, -1 do
+        local conn = GlobalConnections[i]
+        if conn then
+            pcall(function() conn:Disconnect() end)
+        end
+        GlobalConnections[i] = nil
+    end
+    pcall(function() screenGui:Destroy() end)
+end
+
+if getgenv then
+    getgenv().EBoatCleanup = cleanupAll
+end
+_G.EBoatCleanup = cleanupAll
+
+local function liberarBotoes()
+    carregando = false
+    switchBtn.Active, switchBtnGold.Active, startBtn.Active = true, true, true
+    switchBtn.BackgroundColor3 = goldBlockAtivo and Color3.fromRGB(150, 50, 255) or Color3.fromRGB(35, 20, 50)
+    switchKnob.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    switchLabel.TextColor3 = Color3.fromRGB(220, 180, 255)
+    pcall(updateGoldSwitchVisuals)
+    if not autoFarmAtivo then
+        startBtn.Text = "AUTO FARM: OFF"
+        startBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
+        startBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+    end
+end
+
+task.spawn(function()
+    local etapas = {
+        function()
+            tornarArrastavel(frame)
+        end,
+        function()
+            atualizarStatsVisibilidade()
+            atualizarTextosStats()
+        end,
+        function()
+            getGoldSeguro()
+        end
+    }
+    for _, etapa in ipairs(etapas) do
+        if not sessaoAtiva then return end
+        pcall(etapa)
+        task.wait(0.04)
+    end
+    if sessaoAtiva then
+        liberarBotoes()
+    end
+end)

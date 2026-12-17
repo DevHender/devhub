@@ -8,6 +8,23 @@ local CoreGui = game:GetService("CoreGui")
 local playerGui = LocalPlayer:WaitForChild("PlayerGui")
 local devHubGuiParent = pcall(function() return CoreGui.Name end) and CoreGui or playerGui
 
+if getgenv and type(getgenv().EFleeCleanup) == "function" then
+	pcall(getgenv().EFleeCleanup)
+elseif type(_G.EFleeCleanup) == "function" then
+	pcall(_G.EFleeCleanup)
+end
+
+local sessionAlive = true
+local GlobalConnections = {}
+
+local function hook(signal, callback)
+	local conn = signal:Connect(callback)
+	if conn then
+		table.insert(GlobalConnections, conn)
+	end
+	return conn
+end
+
 for _, parent in ipairs({playerGui, devHubGuiParent}) do
 	for _, gui in pairs(parent:GetChildren()) do
 		if gui.Name == "MiniHub_Hender" then
@@ -85,13 +102,13 @@ end
 
 currentScale = getScreenScale()
 if Workspace.CurrentCamera then
-	Workspace.CurrentCamera:GetPropertyChangedSignal("ViewportSize"):Connect(updateAllScales)
+	hook(Workspace.CurrentCamera:GetPropertyChangedSignal("ViewportSize"), updateAllScales)
 end
 
 local function hookPropGui(propGui)
 	task.spawn(function()
 		local propLabel = propGui:WaitForChild("PropLabel", 5)
-		if not propLabel then return end
+		if not propLabel or not sessionAlive then return end
 
 		local function readPropText()
 			local pct = tonumber(string.match(propLabel.Text, "(%d+)"))
@@ -105,7 +122,7 @@ local function hookPropGui(propGui)
 		end
 
 		readPropText()
-		propLabel:GetPropertyChangedSignal("Text"):Connect(readPropText)
+		hook(propLabel:GetPropertyChangedSignal("Text"), readPropText)
 	end)
 end
 
@@ -132,13 +149,13 @@ if devHubGuiParent ~= playerGui then
 	detectExistingDevHubZoom(playerGui)
 end
 
-devHubGuiParent.ChildAdded:Connect(function(child)
+hook(devHubGuiParent.ChildAdded, function(child)
 	if child.Name == "PropBtnGui" then
 		hookPropGui(child)
 	end
 end)
 if devHubGuiParent ~= playerGui then
-	playerGui.ChildAdded:Connect(function(child)
+	hook(playerGui.ChildAdded, function(child)
 		if child.Name == "PropBtnGui" then
 			hookPropGui(child)
 		end
@@ -157,6 +174,9 @@ local isSpectatingBeast = false
 local trackedComputers = {}
 local trackedPods = {}
 local toggleUIElements = {}
+local carregando = true
+local botoesCarregamento = {}
+local playersConfigurados = {}
 
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name = "MiniHub_Hender"
@@ -342,7 +362,7 @@ local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection
 local function updateToggleVisuals()
 	for id, ui in pairs(toggleUIElements) do
 		local isMaster = (id == "ESP")
-		local isLocked = (not isMaster) and (not masterESP)
+		local isLocked = carregando or ((not isMaster) and (not masterESP))
 		local savedState = isMaster and masterESP or subStates[id]
 
 		local targetKnobPos = savedState and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
@@ -388,6 +408,8 @@ local function createSwitchRow(id, labelText, order)
 	Row.BorderSizePixel = 0
 	Row.Text = ""
 	Row.AutoButtonColor = false
+	Row.Active = false
+	table.insert(botoesCarregamento, Row)
 	Row.LayoutOrder = order
 	Row.Parent = MainFrame
 
@@ -442,7 +464,8 @@ local function createSwitchRow(id, labelText, order)
 		Knob = Knob
 	}
 
-	Row.MouseButton1Click:Connect(function()
+	hook(Row.MouseButton1Click, function()
+		if carregando then return end
 		if id == "ESP" then
 			masterESP = not masterESP
 		else
@@ -510,7 +533,7 @@ local function attachSharedDrag(containerFrame, buttonList, onClickCallbacks)
 	local connections = {}
 
 	for idx, btn in ipairs(buttonList) do
-		local c1 = btn.InputBegan:Connect(function(input)
+		local c1 = hook(btn.InputBegan, function(input)
 			if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
 				dragging = true
 				dragInput = input
@@ -520,7 +543,7 @@ local function attachSharedDrag(containerFrame, buttonList, onClickCallbacks)
 			end
 		end)
 
-		local c2 = btn.InputEnded:Connect(function(input)
+		local c2 = hook(btn.InputEnded, function(input)
 			if input == dragInput then
 				dragging = false
 				if not moved and onClickCallbacks[idx] then
@@ -534,7 +557,7 @@ local function attachSharedDrag(containerFrame, buttonList, onClickCallbacks)
 		table.insert(connections, c2)
 	end
 
-	local c3 = UserInputService.InputChanged:Connect(function(input)
+	local c3 = hook(UserInputService.InputChanged, function(input)
 		if dragging and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
 			local delta = input.Position - dragStart
 			if delta.Magnitude > 8 then
@@ -569,6 +592,7 @@ local function stopSpectating()
 end
 
 local function toggleSpectateBeast()
+	if carregando then return end
 	if isSpectatingBeast then
 		stopSpectating()
 	else
@@ -603,11 +627,15 @@ if isMobileMode then
 	btnToggleSpectate.Parent = spectateContainer
 	styleFloatingButton(btnToggleSpectate, "Spectate")
 	btnToggleSpectate.TextSize = 15
+	btnToggleSpectate.Active = false
+	btnToggleSpectate.BackgroundColor3 = Color3.fromRGB(25, 22, 30)
+	btnToggleSpectate.TextColor3 = Color3.fromRGB(100, 95, 110)
+	table.insert(botoesCarregamento, btnToggleSpectate)
 
 	attachSharedDrag(spectateContainer, {btnToggleSpectate}, {toggleSpectateBeast})
 end
 
-UserInputService.InputBegan:Connect(function(input, gameProcessed)
+hook(UserInputService.InputBegan, function(input, gameProcessed)
 	if gameProcessed then return end
 	if input.KeyCode == Enum.KeyCode.R then
 		toggleSpectateBeast()
@@ -637,6 +665,8 @@ local function getNearestComputer(position)
 end
 
 local function setupPlayerESP(player)
+	if playersConfigurados[player] then return end
+	playersConfigurados[player] = true
 	local function updateRole()
 		if player == LocalPlayer then return end
 		local character = player.Character
@@ -654,15 +684,16 @@ local function setupPlayerESP(player)
 	if player ~= LocalPlayer then
 		local function onCharacterAdded(character)
 			task.wait(0.5)
+			if not sessionAlive then return end
 			updateRole()
 
-			character.ChildAdded:Connect(function(child)
+			hook(character.ChildAdded, function(child)
 				if child.Name == "Hammer" then
 					updateRole()
 				end
 			end)
 
-			character.ChildRemoved:Connect(function(child)
+			hook(character.ChildRemoved, function(child)
 				if child.Name == "Hammer" then
 					updateRole()
 				end
@@ -672,24 +703,27 @@ local function setupPlayerESP(player)
 		if player.Character then
 			task.spawn(onCharacterAdded, player.Character)
 		end
-		player.CharacterAdded:Connect(onCharacterAdded)
+		hook(player.CharacterAdded, onCharacterAdded)
 	end
 
 	local function hookStats(stats)
 		if player ~= LocalPlayer then
 			task.spawn(function()
 				local isBeastVal = stats:WaitForChild("IsBeast", 5)
-				if isBeastVal then
-					isBeastVal:GetPropertyChangedSignal("Value"):Connect(updateRole)
+				if isBeastVal and sessionAlive then
+					hook(isBeastVal:GetPropertyChangedSignal("Value"), updateRole)
 				end
 			end)
 		end
 
 		task.spawn(function()
 			local actionProgress = stats:WaitForChild("ActionProgress", 5)
-			if not actionProgress then return end
+			if not actionProgress or not sessionAlive then return end
 
-			actionProgress:GetPropertyChangedSignal("Value"):Connect(function()
+			local lastActionUpdate = 0
+			local actionUpdatePending = false
+
+			local function applyActionProgress()
 				local val = actionProgress.Value
 				if val <= 0.001 then return end
 
@@ -706,6 +740,25 @@ local function setupPlayerESP(player)
 						updateSingleComputerESP(comp)
 					end
 				end
+			end
+
+			hook(actionProgress:GetPropertyChangedSignal("Value"), function()
+				local now = os.clock()
+				local elapsed = now - lastActionUpdate
+				if elapsed >= 0.25 then
+					lastActionUpdate = now
+					applyActionProgress()
+				elseif not actionUpdatePending then
+					actionUpdatePending = true
+					task.spawn(function()
+						task.wait(0.25 - elapsed)
+						actionUpdatePending = false
+						if sessionAlive then
+							lastActionUpdate = os.clock()
+							applyActionProgress()
+						end
+					end)
+				end
 			end)
 		end)
 	end
@@ -714,7 +767,7 @@ local function setupPlayerESP(player)
 	if existingStats then
 		task.spawn(hookStats, existingStats)
 	end
-	player.ChildAdded:Connect(function(child)
+	hook(player.ChildAdded, function(child)
 		if child.Name == "TempPlayerStatsModule" then
 			hookStats(child)
 		end
@@ -727,7 +780,7 @@ local function setupObjectESP(obj)
 	if obj.Name == "ComputerTable" then
 		if trackedComputers[obj] then return end
 		local screen = obj:WaitForChild("Screen", 5)
-		if not screen then return end
+		if not screen or not sessionAlive then return end
 
 		local oldGui = screen:FindFirstChild("FacilityPCPercent")
 		if oldGui then oldGui:Destroy() end
@@ -769,28 +822,131 @@ local function setupObjectESP(obj)
 
 		updateSingleComputerESP(obj)
 
-		screen:GetPropertyChangedSignal("Color"):Connect(function()
+		hook(screen:GetPropertyChangedSignal("Color"), function()
 			updateSingleComputerESP(obj)
 		end)
 
 	elseif obj.Name == "FreezePod" then
+		if trackedPods[obj] then return end
 		trackedPods[obj] = true
 		updateSinglePodESP(obj)
 	end
 end
 
-for _, player in ipairs(Players:GetPlayers()) do
-	setupPlayerESP(player)
+local function liberarBotoes()
+	carregando = false
+	for _, btn in ipairs(botoesCarregamento) do
+		btn.Active = true
+	end
+	pcall(updateToggleVisuals)
+	pcall(updateSpectateBtnVisual)
 end
-Players.PlayerAdded:Connect(setupPlayerESP)
 
-for _, obj in ipairs(Workspace:GetDescendants()) do
-	task.spawn(setupObjectESP, obj)
-end
-
-Workspace.DescendantAdded:Connect(function(obj)
-	if obj.Name == "ComputerTable" or obj.Name == "FreezePod" then
-		task.wait(0.5)
-		setupObjectESP(obj)
+task.spawn(function()
+	local etapas = {
+		function()
+			hook(Players.PlayerAdded, setupPlayerESP)
+			hook(Workspace.DescendantAdded, function(obj)
+				if (obj.Name == "ComputerTable" or obj.Name == "FreezePod") and obj:IsA("Model") then
+					task.spawn(function()
+						task.wait(0.5)
+						if sessionAlive then
+							setupObjectESP(obj)
+						end
+					end)
+				end
+			end)
+		end,
+		function()
+			for _, player in ipairs(Players:GetPlayers()) do
+				setupPlayerESP(player)
+			end
+		end,
+		function()
+			task.spawn(function()
+				local descendants = Workspace:GetDescendants()
+				local checked = 0
+				for _, obj in ipairs(descendants) do
+					if not sessionAlive then return end
+					if (obj.Name == "ComputerTable" or obj.Name == "FreezePod") and obj:IsA("Model") then
+						task.spawn(setupObjectESP, obj)
+					end
+					checked = checked + 1
+					if checked >= 400 then
+						checked = 0
+						task.wait(0.03)
+					end
+				end
+			end)
+		end,
+	}
+	for _, etapa in ipairs(etapas) do
+		if not sessionAlive then return end
+		pcall(etapa)
+		task.wait(0.04)
+	end
+	if sessionAlive then
+		liberarBotoes()
 	end
 end)
+
+local function cleanupAll()
+	if not sessionAlive then return end
+	sessionAlive = false
+
+	for i = #GlobalConnections, 1, -1 do
+		local conn = GlobalConnections[i]
+		if conn then
+			pcall(function() conn:Disconnect() end)
+		end
+		GlobalConnections[i] = nil
+	end
+
+	if isSpectatingBeast then
+		pcall(stopSpectating)
+	end
+
+	for _, player in ipairs(Players:GetPlayers()) do
+		if player.Character then
+			removeESP(player.Character)
+		end
+	end
+	for obj, data in pairs(trackedComputers) do
+		removeESP(obj)
+		if data and data.billboard then
+			data.billboard:Destroy()
+		end
+		trackedComputers[obj] = nil
+	end
+	for obj, _ in pairs(trackedPods) do
+		removeESP(obj)
+		trackedPods[obj] = nil
+	end
+
+	if getgenv then
+		local globalScales = getgenv().DevHubRegisteredScales
+		if globalScales then
+			for _, s in ipairs(registeredScales) do
+				local idx = table.find(globalScales, s)
+				if idx then
+					table.remove(globalScales, idx)
+				end
+			end
+		end
+		local globalFloating = getgenv().DevHubFloatingScales
+		if globalFloating then
+			for s, _ in pairs(floatingScales) do
+				globalFloating[s] = nil
+			end
+		end
+	end
+
+	if ScreenGui then
+		ScreenGui:Destroy()
+	end
+end
+
+if getgenv then
+	getgenv().EFleeCleanup = cleanupAll
+end
+_G.EFleeCleanup = cleanupAll
