@@ -71,7 +71,7 @@ local function releaseLoadingButtons()
 	end
 end
 
-task.delay(0.9, releaseLoadingButtons)
+task.delay(4, releaseLoadingButtons)
 
 local isMobileMode = false
 if getgenv and getgenv().DevHubIsMobile ~= nil then
@@ -370,7 +370,7 @@ end
 btnMinimize.MouseButton1Click:Connect(minimizeHub)
 attachSharedDrag(miniContainer, {miniBtn}, {restoreHub}, true)
 
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 
 local GridFrame = Instance.new("Frame")
@@ -487,7 +487,7 @@ trackConn(UserInputService.InputEnded:Connect(function(input)
 	end
 end))
 
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 
 local scriptsPanel = Instance.new("Frame")
@@ -578,18 +578,18 @@ local function createHubButton(name, imageId, mainText, subText, parent, order)
 	return btn
 end
 
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 
 local btnPiggy = createHubButton("Piggy", "90856774837785", "EPiggy", "Piggy", buttonsContainer, 1)
 local btnBaB = createHubButton("BaB", "140589416797845", "EBoat", "Build a Boat for Treasure", buttonsContainer, 2)
 local btnFlee = createHubButton("Flee", "125246378728665", "EFlee", "Flee The Facility", buttonsContainer, 3)
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 local btnMurder = createHubButton("Murder", "122400827805945", "EMurder", "Murder Mystery 2", buttonsContainer, 4)
 local btnSugestao = createHubButton("Sugestao", "11568842183", "Sugestão", "Enviar Ideia", buttonsContainer, 5)
 
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 
 local confirmBox = Instance.new("Frame")
@@ -2012,7 +2012,7 @@ local function createSpacer(order)
 	spacer.Parent = GridFrame
 end
 
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 pcall(function()
 	createButton("7", isMobileMode and "Empty" or "BTools", 1)
@@ -2020,7 +2020,7 @@ pcall(function()
 	createButton("9", isMobileMode and "Empty" or "Telecinese", 3)
 end)
 
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 pcall(function()
 	createButton("4", "ESP", 4)
@@ -2028,7 +2028,7 @@ pcall(function()
 	createButton("6", "Empty", 6)
 end)
 
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 pcall(function()
 	createButton("1", "Speed", 7)
@@ -2036,7 +2036,7 @@ pcall(function()
 	createButton("3", "TP", 9)
 end)
 
-task.wait(0.03)
+task.wait(0.3)
 if not ScreenGui.Parent then return end
 pcall(function()
 	createButton("0", "FreeCam", 10, true)

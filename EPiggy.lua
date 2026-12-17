@@ -1211,3 +1211,19 @@ end
 createButton("BotESP", "Bot ESP", 1)
 createButton("ItemAutoTP", "Item Auto TP", 2)
 createButton("BotTP", "Bot TP", 3)
+
+task.spawn(function()
+	local botoes = {}
+	for _, obj in ipairs(ScreenGui:GetDescendants()) do
+		if obj:IsA("TextButton") and obj.Active then
+			table.insert(botoes, obj)
+			obj.Active = false
+		end
+	end
+	task.wait(2.5)
+	for _, btn in ipairs(botoes) do
+		if btn.Parent then
+			btn.Active = true
+		end
+	end
+end)

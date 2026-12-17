@@ -515,7 +515,7 @@ task.spawn(function()
     for _, etapa in ipairs(etapas) do
         if not sessaoAtiva then return end
         pcall(etapa)
-        task.wait(0.04)
+        task.wait(0.7)
     end
     if sessaoAtiva then
         liberarBotoes()
