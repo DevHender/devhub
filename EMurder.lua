@@ -26,6 +26,7 @@ local subs = {Players = true, Arma = true}
 local spectating = false
 local guns = {}
 local configured = {}
+local roles = {}
 local espStarted = false
 
 local BASE = Color3.fromRGB(100, 40, 180)
@@ -67,25 +68,44 @@ layout.VerticalAlignment = Enum.VerticalAlignment.Center
 layout.Padding = UDim.new(0, 12)
 layout.Parent = frame
 
-local function hasTool(player, names)
-	for _, name in ipairs(names) do
-		if player.Character and player.Character:FindFirstChild(name) then
-			return true
-		end
-		local backpack = player:FindFirstChild("Backpack")
-		if backpack and backpack:FindFirstChild(name) then
-			return true
+local function toolRole(child)
+	if not child:IsA("Tool") then
+		return nil
+	end
+	local name = string.lower(child.Name)
+	if string.find(name, "knife", 1, true) or string.find(name, "faca", 1, true) or string.find(name, "slasher", 1, true) or string.find(name, "dagger", 1, true) or string.find(name, "blade", 1, true) then
+		return "Murder"
+	end
+	if string.find(name, "gun", 1, true) or string.find(name, "revolver", 1, true) or string.find(name, "pistol", 1, true) or name == "arma" then
+		return "Sheriff"
+	end
+	return nil
+end
+
+local function scanTools(player)
+	local found = nil
+	local containers = {player.Character, player:FindFirstChild("Backpack")}
+	for _, container in ipairs(containers) do
+		if container then
+			for _, child in ipairs(container:GetChildren()) do
+				local role = toolRole(child)
+				if role == "Murder" then
+					return role
+				elseif role then
+					found = role
+				end
+			end
 		end
 	end
-	return false
+	return found
 end
 
 local function isMurder(player)
-	return hasTool(player, {"Knife", "Faca", "Slasher"})
+	return roles[player] == "Murder" or scanTools(player) == "Murder"
 end
 
 local function isSheriff(player)
-	return hasTool(player, {"Gun", "Revolver", "Arma"})
+	return roles[player] == "Sheriff" or scanTools(player) == "Sheriff"
 end
 
 local function addESP(target, color, isGun)
@@ -186,9 +206,10 @@ local function trackGun(obj)
 	updateGun(obj)
 end
 
-local function roleChanged(child)
-	local name = child.Name
-	if name == "Knife" or name == "Faca" or name == "Slasher" or name == "Gun" or name == "Revolver" or name == "Arma" then
+local function noteTool(player, child)
+	local role = toolRole(child)
+	if role then
+		roles[player] = role
 		refresh()
 	end
 end
@@ -198,24 +219,43 @@ local function setupPlayer(player)
 		return
 	end
 	configured[player] = true
+	local scanned = scanTools(player)
+	if scanned then
+		roles[player] = scanned
+	end
+	local function watch(container)
+		if not container then
+			return
+		end
+		for _, child in ipairs(container:GetChildren()) do
+			local role = toolRole(child)
+			if role then
+				roles[player] = role
+			end
+		end
+		hook(container.ChildAdded, function(child)
+			noteTool(player, child)
+		end)
+	end
 	local function onCharacter(character)
-		hook(character.ChildAdded, roleChanged)
-		hook(character.ChildRemoved, roleChanged)
+		watch(character)
+		local humanoid = character:FindFirstChildOfClass("Humanoid")
+		if humanoid then
+			hook(humanoid.Died, function()
+				roles[player] = nil
+				refresh()
+			end)
+		end
 		updatePlayer(player)
 	end
 	if player.Character then
 		onCharacter(player.Character)
 	end
 	hook(player.CharacterAdded, onCharacter)
-	local backpack = player:FindFirstChild("Backpack")
-	if backpack then
-		hook(backpack.ChildAdded, roleChanged)
-		hook(backpack.ChildRemoved, roleChanged)
-	end
+	watch(player:FindFirstChild("Backpack"))
 	hook(player.ChildAdded, function(child)
 		if child.Name == "Backpack" then
-			hook(child.ChildAdded, roleChanged)
-			hook(child.ChildRemoved, roleChanged)
+			watch(child)
 			refresh()
 		end
 	end)
@@ -226,11 +266,7 @@ local function startESP()
 		return
 	end
 	espStarted = true
-	hook(Players.PlayerAdded, setupPlayer)
 	hook(Workspace.ChildAdded, trackGun)
-	for _, player in ipairs(Players:GetPlayers()) do
-		setupPlayer(player)
-	end
 	for _, name in ipairs({"GunDrop", "DroppedGun"}) do
 		local obj = Workspace:FindFirstChild(name)
 		if obj then
@@ -244,6 +280,11 @@ local function startESP()
 			end
 		end
 	end)
+end
+
+hook(Players.PlayerAdded, setupPlayer)
+for _, player in ipairs(Players:GetPlayers()) do
+	setupPlayer(player)
 end
 
 local rows = {}

@@ -87,8 +87,12 @@ corner.CornerRadius = UDim.new(0, 15)
 corner.Parent = frame
 local stroke = Instance.new("UIStroke")
 stroke.Color = Color3.fromRGB(100, 40, 180)
-stroke.Thickness = 1
+stroke.Thickness = 2
 stroke.Parent = frame
+local gradient = Instance.new("UIGradient")
+gradient.Color = ColorSequence.new(Color3.fromRGB(35, 20, 50), Color3.fromRGB(15, 5, 25))
+gradient.Rotation = 90
+gradient.Parent = frame
 local title = Instance.new("TextLabel")
 title.Position = UDim2.new(0, 0, 0, 22)
 title.Size = UDim2.new(1, 0, 0, 45)
@@ -98,19 +102,25 @@ title.TextSize = 40
 title.RichText = true
 title.Text = '<b><font color="rgb(255,255,255)">Dev</font><font color="rgb(150,50,255)">Hub v2.7</font></b>'
 title.Parent = frame
+local subtitle = Instance.new("TextLabel")
+subtitle.Position = UDim2.new(0, 0, 0, 62)
+subtitle.Size = UDim2.new(1, 0, 0, 22)
+subtitle.BackgroundTransparency = 1
+subtitle.Font = Enum.Font.Gotham
+subtitle.TextSize = 15
+subtitle.TextColor3 = Color3.fromRGB(200, 150, 255)
+subtitle.Text = "Selecione sua plataforma"
+subtitle.Parent = frame
 local selected = "PC"
 local confirming = false
 local buttons = {}
-local function makeButton(name, text, x)
+local function makeButton(name, iconId, text, x)
 	local btn = Instance.new("TextButton")
 	btn.Name = name
-	btn.Position = UDim2.new(0, x, 0, 85)
-	btn.Size = UDim2.new(0, 210, 0, 210)
+	btn.Position = UDim2.new(0, x, 0, 95)
+	btn.Size = UDim2.new(0, 210, 0, 200)
 	btn.BackgroundColor3 = Color3.fromRGB(20, 10, 35)
-	btn.Text = text
-	btn.TextColor3 = Color3.fromRGB(180, 150, 215)
-	btn.Font = Enum.Font.GothamBold
-	btn.TextSize = 26
+	btn.Text = ""
 	btn.AutoButtonColor = false
 	btn.Parent = frame
 	local c = Instance.new("UICorner")
@@ -120,7 +130,24 @@ local function makeButton(name, text, x)
 	s.Color = Color3.fromRGB(70, 35, 110)
 	s.Thickness = 2
 	s.Parent = btn
-	buttons[name] = {Button = btn, Stroke = s}
+	local icon = Instance.new("ImageLabel")
+	icon.AnchorPoint = Vector2.new(0.5, 0)
+	icon.Position = UDim2.new(0.5, 0, 0, 22)
+	icon.Size = UDim2.new(0, 110, 0, 110)
+	icon.BackgroundTransparency = 1
+	icon.Image = iconId
+	icon.ScaleType = Enum.ScaleType.Fit
+	icon.Parent = btn
+	local label = Instance.new("TextLabel")
+	label.Position = UDim2.new(0, 0, 0, 145)
+	label.Size = UDim2.new(1, 0, 0, 35)
+	label.BackgroundTransparency = 1
+	label.Font = Enum.Font.GothamBold
+	label.TextSize = 24
+	label.TextColor3 = Color3.fromRGB(180, 150, 215)
+	label.Text = text
+	label.Parent = btn
+	buttons[name] = {Button = btn, Stroke = s, Label = label, Icon = icon}
 	return btn
 end
 local function select(mode)
@@ -128,13 +155,14 @@ local function select(mode)
 	for name, data in pairs(buttons) do
 		local on = (name == mode)
 		data.Button.BackgroundColor3 = on and Color3.fromRGB(45, 20, 75) or Color3.fromRGB(20, 10, 35)
-		data.Button.TextColor3 = on and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(180, 150, 215)
+		data.Label.TextColor3 = on and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(180, 150, 215)
+		data.Icon.ImageTransparency = on and 0 or 0.35
 		data.Stroke.Color = on and Color3.fromRGB(180, 80, 255) or Color3.fromRGB(70, 35, 110)
 		data.Stroke.Thickness = on and 3 or 2
 	end
 end
-local mobileBtn = makeButton("Mobile", "📱\n\nMOBILE", 35)
-local pcBtn = makeButton("PC", "💻\n\nCOMPUTADOR", 275)
+local mobileBtn = makeButton("Mobile", "rbxthumb://type=Asset&id=128485086976590&w=150&h=150", "MOBILE", 35)
+local pcBtn = makeButton("PC", "rbxthumb://type=Asset&id=125968552913959&w=150&h=150", "COMPUTADOR", 275)
 mobileBtn.MouseButton1Click:Connect(function()
 	if not confirming then
 		select("Mobile")
