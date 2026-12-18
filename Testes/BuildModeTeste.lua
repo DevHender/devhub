@@ -4,53 +4,126 @@ local UserInputService = game:GetService("UserInputService")
 local Workspace = game:GetService("Workspace")
 local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
+local mouse = player:GetMouse()
 local env = getgenv and getgenv() or _G
-for _, key in ipairs({"DevHubBuildModeTesteCleanup", "DevHubBuildModeDiagCleanup", "DevHubBuildModeDiag2Cleanup", "DevHubBuildModeDiag3Cleanup", "DevHubBuildModeDiag4Cleanup"}) do
+for _, key in ipairs({"DevHubBuildModeTesteCleanup", "DevHubBuildModeDiagCleanup"}) do
 	if env[key] then
 		pcall(env[key])
+		env[key] = nil
 	end
 end
 local connections = {}
-local watchConnections = {}
-local function connect(list, signal, callback)
+local function connect(signal, callback)
 	local connection = signal:Connect(callback)
-	table.insert(list, connection)
+	table.insert(connections, connection)
 	return connection
 end
+local function log(...)
+	print("[BuildModeDiag5]", ...)
+end
+local functionsFolder = ReplicatedStorage:FindFirstChild("Functions") or ReplicatedStorage:FindFirstChild("Functions", true)
+local commitMove = functionsFolder and functionsFolder:FindFirstChild("CommitMove")
+local commitResize = functionsFolder and functionsFolder:FindFirstChild("CommitResize")
+local selected = nil
+local original = nil
+local selecting = false
+local busy = false
 local function fmtVector(value)
 	return string.format("(%.3f, %.3f, %.3f)", value.X, value.Y, value.Z)
 end
-local function fmtValue(value)
-	local kind = typeof(value)
-	if kind == "Instance" then
-		return "Instance:" .. value:GetFullName()
+local function pivotOf(container)
+	if container:IsA("Model") then
+		return container:GetPivot()
 	end
-	if kind == "Vector3" then
-		return "Vector3" .. fmtVector(value)
-	end
-	if kind == "CFrame" then
-		return "CFrame pos=" .. fmtVector(value.Position)
-	end
-	if kind == "table" then
-		local parts = {}
-		local count = 0
-		for key, item in pairs(value) do
-			count = count + 1
-			if count > 12 then
-				table.insert(parts, "...")
-				break
-			end
-			table.insert(parts, tostring(key) .. "=" .. fmtValue(item))
-		end
-		return "{" .. table.concat(parts, ", ") .. "}"
-	end
-	return kind .. ":" .. tostring(value)
+	return container.CFrame
 end
-local functionsFolder = ReplicatedStorage:WaitForChild("Functions", 10)
-local commitMove = functionsFolder and functionsFolder:WaitForChild("CommitMove", 10) or nil
-local commitResize = functionsFolder and functionsFolder:WaitForChild("CommitResize", 10) or nil
+local function partsOf(container)
+	local parts = {}
+	if container:IsA("BasePart") then
+		table.insert(parts, container)
+	end
+	for _, object in ipairs(container:GetDescendants()) do
+		if object:IsA("BasePart") then
+			table.insert(parts, object)
+		end
+	end
+	return parts
+end
+local function solidParts(container)
+	local parts = {}
+	for _, part in ipairs(partsOf(container)) do
+		if part.Name ~= "MouseFilterPart" then
+			table.insert(parts, part)
+		end
+	end
+	return parts
+end
+local function filterPart(container)
+	for _, part in ipairs(partsOf(container)) do
+		if part.Name == "MouseFilterPart" then
+			return part
+		end
+	end
+	return nil
+end
+local function referencePart(container)
+	local filter = filterPart(container)
+	if filter then
+		return filter
+	end
+	local best = nil
+	local bestVolume = 0
+	for _, part in ipairs(solidParts(container)) do
+		local volume = part.Size.X * part.Size.Y * part.Size.Z
+		if volume > bestVolume then
+			bestVolume = volume
+			best = part
+		end
+	end
+	return best
+end
+local function describe(container)
+	local reference = referencePart(container)
+	local sizeText = reference and fmtVector(reference.Size) or "sem parte"
+	return "pos=" .. fmtVector(pivotOf(container).Position) .. " tamanho=" .. sizeText
+end
+local function snapshot(container)
+	local data = {pivot = pivotOf(container), parts = {}}
+	for _, part in ipairs(partsOf(container)) do
+		table.insert(data.parts, {part = part, cframe = part.CFrame, size = part.Size})
+	end
+	return data
+end
+local function syncFilter(container)
+	local filter = filterPart(container)
+	if not filter then
+		return
+	end
+	local reference = nil
+	local bestVolume = 0
+	for _, part in ipairs(solidParts(container)) do
+		local volume = part.Size.X * part.Size.Y * part.Size.Z
+		if volume > bestVolume then
+			bestVolume = volume
+			reference = part
+		end
+	end
+	if reference then
+		filter.Size = reference.Size
+		filter.CFrame = reference.CFrame
+	end
+end
+local function resizeArgs(container)
+	local args = {}
+	for _, part in ipairs(solidParts(container)) do
+		table.insert(args, part)
+		table.insert(args, part.CFrame)
+		table.insert(args, part.Size)
+	end
+	return args
+end
 local gui = Instance.new("ScreenGui")
-gui.Name = "DevHubBuildModeDiag4"
+gui.Name = "DevHubBuildModeTeste"
 gui.ResetOnSpawn = false
 gui.DisplayOrder = 50
 local parentGui = playerGui
@@ -60,366 +133,290 @@ pcall(function()
 	end
 end)
 gui.Parent = parentGui
-local highlight = Instance.new("SelectionBox")
-highlight.Name = "DevHubBuildModeDiag4Highlight"
-highlight.Color3 = Color3.fromRGB(150, 50, 255)
-highlight.LineThickness = 0.08
-highlight.SurfaceColor3 = Color3.fromRGB(150, 50, 255)
-highlight.SurfaceTransparency = 0.8
-highlight.Parent = Workspace
+local function makeCorner(parent, radius)
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, radius)
+	corner.Parent = parent
+end
+local function makeStroke(parent, color, thickness)
+	local stroke = Instance.new("UIStroke")
+	stroke.Color = color
+	stroke.Thickness = thickness
+	stroke.Parent = parent
+end
 local frame = Instance.new("Frame")
 frame.Name = "MainFrame"
 frame.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
-frame.Size = UDim2.fromOffset(340, 452)
-frame.Position = UDim2.new(0.5, -170, 0.08, 0)
+frame.Size = UDim2.fromOffset(300, 396)
+frame.Position = UDim2.new(0.5, -150, 0.5, -198)
 frame.BorderSizePixel = 0
 frame.Parent = gui
-local corner = Instance.new("UICorner")
-corner.CornerRadius = UDim.new(0, 14)
-corner.Parent = frame
-local stroke = Instance.new("UIStroke")
-stroke.Color = Color3.fromRGB(100, 40, 180)
-stroke.Thickness = 2
-stroke.Parent = frame
+makeCorner(frame, 14)
+makeStroke(frame, Color3.fromRGB(100, 40, 180), 2)
 local title = Instance.new("TextLabel")
 title.BackgroundTransparency = 1
 title.Size = UDim2.new(1, 0, 0, 34)
 title.Position = UDim2.fromOffset(0, 2)
-title.Text = "Build Mode Diag 4"
+title.Text = "Build Mode Diag 5"
 title.TextColor3 = Color3.fromRGB(255, 255, 255)
 title.TextSize = 18
 title.Font = Enum.Font.GothamBold
 title.Parent = frame
-local info = Instance.new("TextLabel")
-info.BackgroundTransparency = 1
-info.Size = UDim2.new(1, -24, 0, 66)
-info.Position = UDim2.fromOffset(12, 38)
-info.Text = "Selecione uma peça descartável. Primeiro teste Mover +4.5 X (grade). Se mexer, o formato está certo e o servidor barra fora da grade."
-info.TextColor3 = Color3.fromRGB(220, 180, 255)
-info.TextSize = 13
-info.Font = Enum.Font.Gotham
-info.TextWrapped = true
-info.TextYAlignment = Enum.TextYAlignment.Top
-info.Parent = frame
-local function makeButton(text, x, y, width, color)
-	local button = Instance.new("TextButton")
-	button.BackgroundColor3 = color or Color3.fromRGB(100, 40, 180)
-	button.Size = UDim2.fromOffset(width, 40)
-	button.Position = UDim2.fromOffset(x, y)
-	button.Text = text
-	button.TextColor3 = Color3.fromRGB(255, 255, 255)
-	button.TextSize = 14
-	button.Font = Enum.Font.GothamBold
-	button.AutoButtonColor = true
-	button.Parent = frame
-	local buttonCorner = Instance.new("UICorner")
-	buttonCorner.CornerRadius = UDim.new(0, 8)
-	buttonCorner.Parent = button
-	return button
-end
-local selectButton = makeButton("Selecionar peça clicada", 18, 108, 304)
-local moveGridButton = makeButton("Mover +4.5 X (grade)", 18, 156, 148)
-local moveOffButton = makeButton("Mover +1 X (fora)", 174, 156, 148)
-local moveHalfButton = makeButton("Mover +2.25 X", 18, 204, 148)
-local backButton = makeButton("Voltar", 174, 204, 148, Color3.fromRGB(65, 35, 95))
-local resizeGridButton = makeButton("Resize +4.5 X", 18, 252, 148)
-local resizeOffButton = makeButton("Resize +1 X", 174, 252, 148)
 local status = Instance.new("TextLabel")
 status.BackgroundTransparency = 1
-status.Size = UDim2.new(1, -24, 0, 132)
-status.Position = UDim2.fromOffset(12, 302)
-status.Text = "Abra o F9 e selecione uma peça descartável."
-status.TextColor3 = Color3.fromRGB(200, 150, 255)
+status.Size = UDim2.new(1, -24, 0, 64)
+status.Position = UDim2.fromOffset(12, 322)
+status.Text = "Selecione uma peça descartável e teste mover/redimensionar. Olhe o F9."
+status.TextColor3 = Color3.fromRGB(220, 180, 255)
 status.TextSize = 12
 status.Font = Enum.Font.Gotham
 status.TextWrapped = true
+status.TextXAlignment = Enum.TextXAlignment.Left
 status.TextYAlignment = Enum.TextYAlignment.Top
 status.Parent = frame
-local arming = false
-local busy = false
-local selectedBlock = nil
-local selectedPart = nil
-local originalPosition = nil
-local originalSize = nil
-local originalCFrame = nil
-local resizeAttempt = 0
-local function refreshInfo()
-	if not selectedPart then
-		return
-	end
-	info.Text = "Bloco: " .. selectedBlock:GetFullName() .. "\nParte: " .. selectedPart.Name .. "\nPosição: " .. fmtVector(selectedPart.Position) .. "\nTamanho: " .. fmtVector(selectedPart.Size)
+local function setStatus(text)
+	status.Text = text
 end
-local function stopWatching()
-	for _, connection in ipairs(watchConnections) do
-		pcall(function()
-			connection:Disconnect()
-		end)
-	end
-	table.clear(watchConnections)
+local function makeButton(text, y, callback)
+	local button = Instance.new("TextButton")
+	button.BackgroundColor3 = Color3.fromRGB(100, 40, 180)
+	button.Size = UDim2.fromOffset(272, 38)
+	button.Position = UDim2.fromOffset(14, y)
+	button.Text = text
+	button.TextColor3 = Color3.fromRGB(255, 255, 255)
+	button.TextSize = 15
+	button.Font = Enum.Font.GothamBold
+	button.AutoButtonColor = true
+	button.Parent = frame
+	makeCorner(button, 8)
+	connect(button.MouseButton1Click, callback)
+	return button
 end
-local function selectPart(clicked)
-	local block = clicked
-	local current = clicked
-	while current and current ~= Workspace do
-		if current.Name == "Block" then
-			block = current
-			break
-		end
-		current = current.Parent
-	end
-	local part = clicked
-	if block ~= clicked then
-		local filter = block:FindFirstChild("MouseFilterPart")
-		if filter and filter:IsA("BasePart") then
-			part = filter
-		end
-	end
-	stopWatching()
-	selectedBlock = block
-	selectedPart = part
-	originalPosition = part.Position
-	originalSize = part.Size
-	originalCFrame = part.CFrame
-	resizeAttempt = 0
-	highlight.Adornee = part
-	refreshInfo()
-	status.Text = "Peça selecionada. Clique em Mover +4.5 X (grade) uma vez e olhe o F9 e a peça."
-	print("[BuildModeDiag4] selecionado bloco=" .. block:GetFullName() .. " parte=" .. part:GetFullName())
-	print("[BuildModeDiag4] posição original=" .. fmtVector(originalPosition) .. " tamanho original=" .. fmtVector(originalSize))
-	local okAttrs, attributes = pcall(function()
-		return block:GetAttributes()
-	end)
-	if okAttrs and attributes then
-		for name, value in pairs(attributes) do
-			print("[BuildModeDiag4] atributo Block." .. name .. " = " .. fmtValue(value))
-		end
-	end
-	connect(watchConnections, part:GetPropertyChangedSignal("Position"), refreshInfo)
-	connect(watchConnections, part:GetPropertyChangedSignal("Size"), refreshInfo)
-	connect(watchConnections, part.AncestryChanged, function(_, newParent)
-		if not newParent then
-			print("[BuildModeDiag4] peça selecionada saiu do mapa")
-			status.Text = "A peça saiu do mapa. Selecione outra descartável."
-			highlight.Adornee = nil
-			selectedBlock = nil
-			selectedPart = nil
-			stopWatching()
-		end
-	end)
-end
-local function invokePrint(remote, label, args)
-	print("[BuildModeDiag4] chamando " .. label)
-	for index, arg in ipairs(args) do
-		print("[BuildModeDiag4] arg" .. tostring(index) .. " = " .. fmtValue(arg))
-	end
-	local results = {pcall(function()
-		return remote:InvokeServer(table.unpack(args))
-	end)}
-	local ok = table.remove(results, 1)
-	if ok then
-		if #results == 0 then
-			print("[BuildModeDiag4] resposta: sem retorno")
-		else
-			for index, value in ipairs(results) do
-				print("[BuildModeDiag4] resposta" .. tostring(index) .. " = " .. fmtValue(value))
-			end
-		end
-	else
-		print("[BuildModeDiag4] erro: " .. tostring(results[1]))
-	end
-	return ok
-end
-local function nearVector(a, b, tolerance)
-	return (a - b).Magnitude <= tolerance
-end
-local function ready(remote, remoteName)
+local function checkReady(actionName)
 	if busy then
+		log(actionName, "ignorado: ainda esperando o servidor do teste anterior")
 		return false
 	end
-	if not selectedPart then
-		status.Text = "Selecione uma peça descartável primeiro."
-		return false
-	end
-	if not remote then
-		status.Text = "Não achei " .. remoteName .. " em ReplicatedStorage.Functions."
-		print("[BuildModeDiag4] " .. remoteName .. " não encontrado")
+	if not selected or not selected.Parent then
+		setStatus("Selecione uma peça descartável primeiro.")
+		log(actionName, "sem peça selecionada")
 		return false
 	end
 	return true
 end
-local function tryMove(deltaX, label)
-	if not ready(commitMove, "CommitMove") then
-		return
-	end
-	local beforePosition = selectedPart.Position
-	local targetPosition = beforePosition + Vector3.new(deltaX, 0, 0)
-	local targetCFrame = CFrame.new(targetPosition) * selectedPart.CFrame.Rotation
-	busy = true
-	status.Text = label .. ": alvo " .. fmtVector(targetPosition)
-	print("[BuildModeDiag4] " .. label .. " antes=" .. fmtVector(beforePosition) .. " alvo=" .. fmtVector(targetPosition))
+local function finishLater(container, actionName, expectedPivot, expectedSize)
 	task.spawn(function()
-		invokePrint(commitMove, "CommitMove(block, cframe)", {selectedBlock, targetCFrame})
 		task.wait(0.5)
-		busy = false
-		if not selectedPart then
+		if not container or not container.Parent then
+			log(actionName, "depois de 0.5s: peça sumiu")
+			busy = false
 			return
 		end
-		refreshInfo()
-		print("[BuildModeDiag4] depois de " .. label .. ": posição=" .. fmtVector(selectedPart.Position) .. " alvo=" .. fmtVector(targetPosition))
-		if nearVector(selectedPart.Position, targetPosition, 0.1) then
-			status.Text = label .. " FUNCIONOU: parou no alvo. Manda foto do F9."
-			print("[BuildModeDiag4] " .. label .. " FUNCIONOU")
-		elseif nearVector(selectedPart.Position, beforePosition, 0.01) then
-			status.Text = label .. " não mexeu. Manda foto do F9."
-			print("[BuildModeDiag4] " .. label .. " sem mudança de posição")
-		else
-			status.Text = label .. " mexeu fora do alvo: " .. fmtVector(selectedPart.Position) .. ". Manda foto do F9."
-			print("[BuildModeDiag4] " .. label .. " mexeu fora do alvo")
+		local finalPivot = pivotOf(container)
+		local reference = referencePart(container)
+		log(actionName, "depois de 0.5s:", describe(container))
+		if expectedPivot then
+			local distance = (finalPivot.Position - expectedPivot.Position).Magnitude
+			if distance < 0.15 then
+				log(actionName, "servidor MANTEVE a posição nova")
+				setStatus(actionName .. ": servidor manteve. Veja o F9.")
+			else
+				log(actionName, "servidor REVERTEU ou mudou a posição, distância do alvo =", string.format("%.3f", distance))
+				setStatus(actionName .. ": posição final diferente do alvo. Veja o F9.")
+			end
 		end
+		if expectedSize and reference then
+			local difference = (reference.Size - expectedSize).Magnitude
+			if difference < 0.15 then
+				log(actionName, "servidor MANTEVE o tamanho novo")
+				setStatus(actionName .. ": servidor manteve. Veja o F9.")
+			else
+				log(actionName, "servidor REVERTEU ou mudou o tamanho, diferença =", string.format("%.3f", difference))
+				setStatus(actionName .. ": tamanho final diferente do alvo. Veja o F9.")
+			end
+		end
+		busy = false
 	end)
 end
-local function resizeFormats(targetSize, targetCFrame)
-	return {
-		{name = "(block, cframe, size)", args = {selectedBlock, targetCFrame, targetSize}},
-		{name = "(block, size)", args = {selectedBlock, targetSize}},
-		{name = "(block, size, cframe)", args = {selectedBlock, targetSize, targetCFrame}},
-		{name = "(block, cframe)", args = {selectedBlock, targetCFrame}},
-	}
-end
-local function tryResize(deltaX, label)
-	if not ready(commitResize, "CommitResize") then
+local function doMove(delta)
+	local actionName = "Mover +" .. tostring(delta) .. " X"
+	if not checkReady(actionName) then
 		return
 	end
-	local beforePosition = selectedPart.Position
-	local beforeSize = selectedPart.Size
-	local targetSize = beforeSize + Vector3.new(deltaX, 0, 0)
-	local centerOffset = selectedPart.CFrame.Rotation * Vector3.new(deltaX / 2, 0, 0)
-	local targetPosition = beforePosition + centerOffset
-	local targetCFrame = CFrame.new(targetPosition) * selectedPart.CFrame.Rotation
-	local formats = resizeFormats(targetSize, targetCFrame)
-	resizeAttempt = resizeAttempt + 1
-	if resizeAttempt > #formats then
-		resizeAttempt = 1
-	end
-	local format = formats[resizeAttempt]
-	busy = true
-	status.Text = label .. " formato " .. tostring(resizeAttempt) .. "/" .. tostring(#formats) .. " " .. format.name .. "\nalvo tamanho " .. fmtVector(targetSize) .. " centro " .. fmtVector(targetPosition)
-	print("[BuildModeDiag4] " .. label .. " tentativa formato " .. tostring(resizeAttempt) .. "/" .. tostring(#formats) .. " " .. format.name)
-	print("[BuildModeDiag4] antes posição=" .. fmtVector(beforePosition) .. " tamanho=" .. fmtVector(beforeSize) .. " alvo tamanho=" .. fmtVector(targetSize) .. " alvo centro=" .. fmtVector(targetPosition))
-	task.spawn(function()
-		invokePrint(commitResize, "CommitResize" .. format.name, format.args)
-		task.wait(0.5)
-		busy = false
-		if not selectedPart then
-			return
-		end
-		refreshInfo()
-		print("[BuildModeDiag4] depois de " .. label .. ": posição=" .. fmtVector(selectedPart.Position) .. " tamanho=" .. fmtVector(selectedPart.Size) .. " alvo tamanho=" .. fmtVector(targetSize) .. " alvo centro=" .. fmtVector(targetPosition))
-		if nearVector(selectedPart.Size, targetSize, 0.1) and nearVector(selectedPart.Position, targetPosition, 0.1) then
-			status.Text = label .. " FUNCIONOU com " .. format.name .. ". Manda foto do F9."
-			print("[BuildModeDiag4] " .. label .. " FUNCIONOU com " .. format.name)
-		elseif nearVector(selectedPart.Size, beforeSize, 0.01) then
-			status.Text = label .. " formato " .. tostring(resizeAttempt) .. " não mudou o tamanho. Clique de novo para o próximo formato."
-			print("[BuildModeDiag4] " .. label .. " sem mudança de tamanho neste formato")
-		else
-			status.Text = label .. " mudou fora do alvo: tamanho " .. fmtVector(selectedPart.Size) .. ". Manda foto do F9."
-			print("[BuildModeDiag4] " .. label .. " mudou fora do alvo")
-		end
-	end)
-end
-local function tryBack()
-	if not ready(commitMove, "CommitMove") then
+	if not commitMove then
+		log(actionName, "CommitMove não encontrado")
+		setStatus("CommitMove não encontrado. Veja o F9.")
 		return
 	end
 	busy = true
-	status.Text = "Voltando para posição " .. fmtVector(originalPosition) .. " tamanho " .. fmtVector(originalSize)
-	print("[BuildModeDiag4] voltar antes posição=" .. fmtVector(selectedPart.Position) .. " tamanho=" .. fmtVector(selectedPart.Size) .. " original posição=" .. fmtVector(originalPosition) .. " tamanho=" .. fmtVector(originalSize))
-	task.spawn(function()
-		if commitResize and not nearVector(selectedPart.Size, originalSize, 0.01) then
-			invokePrint(commitResize, "CommitResize(block, cframe, size) voltar", {selectedBlock, originalCFrame, originalSize})
-			task.wait(0.5)
-		end
-		if selectedPart and not nearVector(selectedPart.Position, originalPosition, 0.01) then
-			invokePrint(commitMove, "CommitMove(block, cframe) voltar", {selectedBlock, originalCFrame})
-			task.wait(0.5)
-		end
-		busy = false
-		if not selectedPart then
-			return
-		end
-		refreshInfo()
-		print("[BuildModeDiag4] depois de voltar: posição=" .. fmtVector(selectedPart.Position) .. " tamanho=" .. fmtVector(selectedPart.Size))
-		if nearVector(selectedPart.Position, originalPosition, 0.1) and nearVector(selectedPart.Size, originalSize, 0.1) then
-			status.Text = "Voltou ao original."
-			print("[BuildModeDiag4] voltou ao original")
-		else
-			status.Text = "Ainda fora do original. Manda foto do F9."
-			print("[BuildModeDiag4] ainda fora do original depois de voltar")
-		end
+	local container = selected
+	local before = pivotOf(container)
+	local target = before + Vector3.new(delta, 0, 0)
+	log(actionName, "antes:", describe(container))
+	if container:IsA("Model") then
+		container:PivotTo(target)
+	else
+		container.CFrame = target
+	end
+	syncFilter(container)
+	log(actionName, "depois local, antes de confirmar:", describe(container))
+	local ok, response = pcall(function()
+		return commitMove:InvokeServer(container, target)
 	end)
+	if ok then
+		log(actionName, "CommitMove resposta:", tostring(response))
+	else
+		log(actionName, "CommitMove erro:", tostring(response))
+	end
+	log(actionName, "logo após confirmar:", describe(container))
+	finishLater(container, actionName, target, nil)
 end
-connect(connections, selectButton.MouseButton1Click, function()
-	arming = true
-	selectButton.Text = "Agora clique numa peça..."
-	status.Text = "Clique numa peça descartável do mapa."
-	print("[BuildModeDiag4] aguardando clique numa peça descartável")
+local function doResize(delta)
+	local actionName = "Resize +" .. tostring(delta) .. " X"
+	if not checkReady(actionName) then
+		return
+	end
+	if not commitResize then
+		log(actionName, "CommitResize não encontrado")
+		setStatus("CommitResize não encontrado. Veja o F9.")
+		return
+	end
+	busy = true
+	local container = selected
+	log(actionName, "antes:", describe(container))
+	for _, part in ipairs(solidParts(container)) do
+		local shift = part.CFrame.RightVector * (delta / 2)
+		part.Size = part.Size + Vector3.new(delta, 0, 0)
+		part.CFrame = part.CFrame + shift
+	end
+	syncFilter(container)
+	local reference = referencePart(container)
+	local expectedSize = reference and reference.Size or nil
+	local expectedPivot = pivotOf(container)
+	log(actionName, "depois local, antes de confirmar:", describe(container))
+	local args = resizeArgs(container)
+	log(actionName, "enviando CommitResize com", tostring(#args / 3), "parte(s)")
+	local ok, response = pcall(function()
+		return commitResize:InvokeServer(container, args)
+	end)
+	if ok then
+		log(actionName, "CommitResize resposta:", tostring(response))
+	else
+		log(actionName, "CommitResize erro:", tostring(response))
+	end
+	log(actionName, "logo após confirmar:", describe(container))
+	finishLater(container, actionName, expectedPivot, expectedSize)
+end
+local function doRestore()
+	local actionName = "Voltar"
+	if not checkReady(actionName) then
+		return
+	end
+	if not original then
+		setStatus("Nada para voltar: selecione uma peça primeiro.")
+		return
+	end
+	busy = true
+	local container = selected
+	log(actionName, "antes:", describe(container))
+	for _, entry in ipairs(original.parts) do
+		if entry.part and entry.part.Parent then
+			entry.part.Size = entry.size
+			entry.part.CFrame = entry.cframe
+		end
+	end
+	syncFilter(container)
+	log(actionName, "depois local, antes de confirmar:", describe(container))
+	if commitResize then
+		local ok, response = pcall(function()
+			return commitResize:InvokeServer(container, resizeArgs(container))
+		end)
+		log(actionName, "CommitResize", ok and "resposta:" or "erro:", tostring(response))
+	end
+	if commitMove then
+		local ok, response = pcall(function()
+			return commitMove:InvokeServer(container, original.pivot)
+		end)
+		log(actionName, "CommitMove", ok and "resposta:" or "erro:", tostring(response))
+	end
+	log(actionName, "logo após confirmar:", describe(container))
+	local reference = referencePart(container)
+	finishLater(container, actionName, original.pivot, reference and reference.Size or nil)
+end
+local function resolveContainer(target)
+	local current = target
+	while current and current ~= Workspace do
+		local parent = current.Parent
+		if parent and parent.Name == "BuildModel" then
+			return current
+		end
+		if current.Name == "Block" and (current:IsA("Model") or current:IsA("BasePart")) then
+			return current
+		end
+		current = parent
+	end
+	return nil
+end
+local selectButton = makeButton("Selecionar peça clicada", 42, function()
+	selecting = true
+	setStatus("Clique numa peça descartável do build.")
+	log("aguardando clique numa peça descartável")
 end)
-connect(connections, moveGridButton.MouseButton1Click, function()
-	tryMove(4.5, "Mover +4.5 X (grade)")
+makeButton("Mover +1 X", 88, function()
+	doMove(1)
 end)
-connect(connections, moveOffButton.MouseButton1Click, function()
-	tryMove(1, "Mover +1 X (fora)")
+makeButton("Mover +0.5 X", 134, function()
+	doMove(0.5)
 end)
-connect(connections, moveHalfButton.MouseButton1Click, function()
-	tryMove(2.25, "Mover +2.25 X")
+makeButton("Resize +1 X", 180, function()
+	doResize(1)
 end)
-connect(connections, resizeGridButton.MouseButton1Click, function()
-	tryResize(4.5, "Resize +4.5 X")
+makeButton("Resize +0.5 X", 226, function()
+	doResize(0.5)
 end)
-connect(connections, resizeOffButton.MouseButton1Click, function()
-	tryResize(1, "Resize +1 X")
-end)
-connect(connections, backButton.MouseButton1Click, tryBack)
-connect(connections, UserInputService.InputBegan, function(input, gameProcessed)
-	if not arming or gameProcessed then
+makeButton("Voltar", 272, doRestore)
+connect(UserInputService.InputBegan, function(input, processed)
+	if not selecting then
 		return
 	end
 	if input.UserInputType ~= Enum.UserInputType.MouseButton1 and input.UserInputType ~= Enum.UserInputType.Touch then
 		return
 	end
-	local camera = Workspace.CurrentCamera
-	if not camera then
+	local position = input.Position
+	local framePosition = frame.AbsolutePosition
+	local frameSize = frame.AbsoluteSize
+	if position.X >= framePosition.X and position.X <= framePosition.X + frameSize.X and position.Y >= framePosition.Y and position.Y <= framePosition.Y + frameSize.Y then
 		return
 	end
-	local ray = camera:ScreenPointToRay(input.Position.X, input.Position.Y)
-	local params = RaycastParams.new()
-	params.FilterType = Enum.RaycastFilterType.Exclude
-	local ignore = {}
-	if player.Character then
-		table.insert(ignore, player.Character)
+	local target = mouse.Target
+	if not target then
+		log("clique sem alvo, tente de novo")
+		return
 	end
-	params.FilterDescendantsInstances = ignore
-	local result = Workspace:Raycast(ray.Origin, ray.Direction * 1000, params)
-	arming = false
-	selectButton.Text = "Selecionar peça clicada"
-	if result and result.Instance and result.Instance:IsA("BasePart") then
-		selectPart(result.Instance)
-	else
-		status.Text = "Não pegou nenhuma peça. Tente de novo."
-		print("[BuildModeDiag4] clique não pegou peça")
+	local container = resolveContainer(target)
+	if not container then
+		log("clique em", target:GetFullName(), "não achei o bloco pai, tente outra peça")
+		setStatus("Não achei o bloco dessa peça. Clique em outra.")
+		return
 	end
+	selecting = false
+	selected = container
+	original = snapshot(container)
+	log("selecionado:", container:GetFullName(), describe(container))
+	log("original guardado para o botão Voltar:", describe(container))
+	setStatus("Selecionado: " .. container:GetFullName() .. " " .. describe(container))
 end)
 local dragging = false
 local dragStart = nil
 local frameStart = nil
-connect(connections, title.InputBegan, function(input)
+connect(title.InputBegan, function(input)
 	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
 		dragging = true
 		dragStart = input.Position
 		frameStart = frame.Position
 	end
 end)
-connect(connections, UserInputService.InputChanged, function(input)
+connect(UserInputService.InputChanged, function(input)
 	if not dragging then
 		return
 	end
@@ -429,13 +426,12 @@ connect(connections, UserInputService.InputChanged, function(input)
 	local delta = input.Position - dragStart
 	frame.Position = UDim2.new(frameStart.X.Scale, frameStart.X.Offset + delta.X, frameStart.Y.Scale, frameStart.Y.Offset + delta.Y)
 end)
-connect(connections, UserInputService.InputEnded, function(input)
+connect(UserInputService.InputEnded, function(input)
 	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
 		dragging = false
 	end
 end)
-env.DevHubBuildModeDiag4Cleanup = function()
-	stopWatching()
+env.DevHubBuildModeTesteCleanup = function()
 	for _, connection in ipairs(connections) do
 		pcall(function()
 			connection:Disconnect()
@@ -445,9 +441,6 @@ env.DevHubBuildModeDiag4Cleanup = function()
 	if gui then
 		gui:Destroy()
 	end
-	if highlight then
-		highlight:Destroy()
-	end
 end
-print("[BuildModeDiag4] iniciado CommitMove=" .. tostring(commitMove and commitMove:GetFullName() or "não achei") .. " CommitResize=" .. tostring(commitResize and commitResize:GetFullName() or "não achei"))
-print("[BuildModeDiag4] selecione uma peça descartável e clique Mover +4.5 X (grade) primeiro")
+log("iniciado. CommitMove =", tostring(commitMove ~= nil), "CommitResize =", tostring(commitResize ~= nil))
+log("selecione uma peça descartável, depois Mover +1 X e Resize +1 X, um de cada vez")
