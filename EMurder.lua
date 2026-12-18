@@ -195,15 +195,72 @@ local function refresh()
 	end
 end
 
-local function trackGun(obj)
-	if (obj.Name ~= "GunDrop" and obj.Name ~= "DroppedGun") or guns[obj] then
-		return
+local function isDroppedGun(obj)
+	if not obj:IsA("BasePart") and not obj:IsA("Model") and not obj:IsA("Tool") then
+		return false
 	end
-	if not obj:IsA("BasePart") and not obj:IsA("Model") then
+	local name = string.lower(obj.Name)
+	local dropped = string.find(name, "gundrop", 1, true) or string.find(name, "droppedgun", 1, true) or string.find(name, "gun_drop", 1, true) or string.find(name, "dropped_gun", 1, true)
+	if not dropped and name ~= "gun" and name ~= "revolver" and name ~= "pistol" and name ~= "arma" then
+		return false
+	end
+	local ancestor = obj.Parent
+	while ancestor and ancestor ~= Workspace do
+		local ancestorName = string.lower(ancestor.Name)
+		if string.find(ancestorName, "gundrop", 1, true) or string.find(ancestorName, "droppedgun", 1, true) then
+			return false
+		end
+		if ancestor:IsA("Model") and ancestor:FindFirstChildOfClass("Humanoid") then
+			return false
+		end
+		if ancestor:IsA("Backpack") then
+			return false
+		end
+		ancestor = ancestor.Parent
+	end
+	return ancestor == Workspace
+end
+
+local function trackGun(obj)
+	if guns[obj] or not isDroppedGun(obj) then
 		return
 	end
 	guns[obj] = true
 	updateGun(obj)
+	hook(obj.AncestryChanged, function(_, parent)
+		if not parent then
+			guns[obj] = nil
+		end
+	end)
+end
+
+local scanningGuns = false
+local function scanGuns()
+	if scanningGuns then
+		return
+	end
+	scanningGuns = true
+	task.spawn(function()
+		for _, name in ipairs({"GunDrop", "DroppedGun", "Gun", "Revolver"}) do
+			local obj = Workspace:FindFirstChild(name, true)
+			if obj then
+				trackGun(obj)
+			end
+		end
+		local checked = 0
+		for _, obj in ipairs(Workspace:GetDescendants()) do
+			if not alive then
+				break
+			end
+			trackGun(obj)
+			checked = checked + 1
+			if checked >= 400 then
+				checked = 0
+				task.wait(0.03)
+			end
+		end
+		scanningGuns = false
+	end)
 end
 
 local function noteTool(player, child)
@@ -266,22 +323,23 @@ local function startESP()
 		return
 	end
 	espStarted = true
-	hook(Workspace.ChildAdded, trackGun)
-	for _, name in ipairs({"GunDrop", "DroppedGun"}) do
-		local obj = Workspace:FindFirstChild(name)
-		if obj then
-			trackGun(obj)
-		end
-	end
+	scanGuns()
 	task.spawn(function()
+		local ticks = 0
 		while alive and task.wait(1) do
 			if master then
 				refresh()
+				ticks = ticks + 1
+				if ticks >= 5 then
+					ticks = 0
+					scanGuns()
+				end
 			end
 		end
 	end)
 end
 
+hook(Workspace.DescendantAdded, trackGun)
 hook(Players.PlayerAdded, setupPlayer)
 for _, player in ipairs(Players:GetPlayers()) do
 	setupPlayer(player)
@@ -347,6 +405,7 @@ local function makeRow(id, order)
 			master = not master
 			if master then
 				startESP()
+				scanGuns()
 			end
 		elseif master then
 			subs[id] = not subs[id]
