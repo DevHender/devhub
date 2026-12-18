@@ -27,6 +27,8 @@ local spectating = false
 local guns = {}
 local configured = {}
 local roles = {}
+local roleSeenAt = {}
+local respawnTimes = {}
 local espStarted = false
 
 local BASE = Color3.fromRGB(100, 40, 180)
@@ -100,12 +102,28 @@ local function scanTools(player)
 	return found
 end
 
+local function setRole(player, role)
+	for other, otherRole in pairs(roles) do
+		if other ~= player and otherRole == role then
+			roles[other] = nil
+			roleSeenAt[other] = nil
+		end
+	end
+	roles[player] = role
+	roleSeenAt[player] = os.clock()
+end
+
+local function clearRole(player)
+	roles[player] = nil
+	roleSeenAt[player] = nil
+end
+
 local function isMurder(player)
-	return roles[player] == "Murder" or scanTools(player) == "Murder"
+	return roles[player] == "Murder"
 end
 
 local function isSheriff(player)
-	return roles[player] == "Sheriff" or scanTools(player) == "Sheriff"
+	return roles[player] == "Sheriff"
 end
 
 local function addESP(target, color, isGun)
@@ -184,6 +202,18 @@ end
 
 local function refresh()
 	for _, player in ipairs(Players:GetPlayers()) do
+		if player ~= LocalPlayer then
+			local scanned = scanTools(player)
+			if scanned then
+				if roles[player] ~= scanned then
+					setRole(player, scanned)
+				else
+					roleSeenAt[player] = os.clock()
+				end
+			elseif roles[player] and os.clock() - (roleSeenAt[player] or 0) > 5 then
+				clearRole(player)
+			end
+		end
 		updatePlayer(player)
 	end
 	for obj in pairs(guns) do
@@ -266,7 +296,41 @@ end
 local function noteTool(player, child)
 	local role = toolRole(child)
 	if role then
-		roles[player] = role
+		setRole(player, role)
+		refresh()
+	end
+end
+
+local function rescanRoles()
+	for _, player in ipairs(Players:GetPlayers()) do
+		if player ~= LocalPlayer then
+			local scanned = scanTools(player)
+			if scanned then
+				setRole(player, scanned)
+			end
+		end
+	end
+	refresh()
+end
+
+local function noteRespawn()
+	local now = os.clock()
+	table.insert(respawnTimes, now)
+	for i = #respawnTimes, 1, -1 do
+		if now - respawnTimes[i] > 3 then
+			table.remove(respawnTimes, i)
+		end
+	end
+	if #respawnTimes >= 3 then
+		respawnTimes = {}
+		for player in pairs(roles) do
+			clearRole(player)
+		end
+		task.delay(2, function()
+			if alive then
+				rescanRoles()
+			end
+		end)
 		refresh()
 	end
 end
@@ -278,8 +342,9 @@ local function setupPlayer(player)
 	configured[player] = true
 	local scanned = scanTools(player)
 	if scanned then
-		roles[player] = scanned
+		setRole(player, scanned)
 	end
+	local seenCharacter = false
 	local function watch(container)
 		if not container then
 			return
@@ -287,23 +352,44 @@ local function setupPlayer(player)
 		for _, child in ipairs(container:GetChildren()) do
 			local role = toolRole(child)
 			if role then
-				roles[player] = role
+				setRole(player, role)
 			end
 		end
 		hook(container.ChildAdded, function(child)
 			noteTool(player, child)
 		end)
+		hook(container.ChildRemoved, function(child)
+			if toolRole(child) then
+				task.delay(0.5, function()
+					if not alive then
+						return
+					end
+					local current = scanTools(player)
+					if current then
+						setRole(player, current)
+					else
+						clearRole(player)
+					end
+					refresh()
+				end)
+			end
+		end)
 	end
 	local function onCharacter(character)
+		if seenCharacter then
+			clearRole(player)
+			noteRespawn()
+		end
+		seenCharacter = true
 		watch(character)
 		local humanoid = character:FindFirstChildOfClass("Humanoid")
 		if humanoid then
 			hook(humanoid.Died, function()
-				roles[player] = nil
+				clearRole(player)
 				refresh()
 			end)
 		end
-		updatePlayer(player)
+		refresh()
 	end
 	if player.Character then
 		onCharacter(player.Character)
@@ -341,6 +427,13 @@ end
 
 hook(Workspace.DescendantAdded, trackGun)
 hook(Players.PlayerAdded, setupPlayer)
+hook(Players.PlayerRemoving, function(player)
+	clearRole(player)
+	configured[player] = nil
+end)
+hook(LocalPlayer.CharacterAdded, function()
+	noteRespawn()
+end)
 for _, player in ipairs(Players:GetPlayers()) do
 	setupPlayer(player)
 end
