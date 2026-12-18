@@ -2,6 +2,7 @@ local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local UserInputService = game:GetService("UserInputService")
 local Workspace = game:GetService("Workspace")
+local RunService = game:GetService("RunService")
 local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 local env = getgenv and getgenv() or _G
@@ -18,7 +19,7 @@ local function connect(signal, callback)
 	return connection
 end
 local function log(...)
-	print("[BuildModeDiag6]", ...)
+	print("[BuildModeDiag7]", ...)
 end
 local functionsFolder = ReplicatedStorage:FindFirstChild("Functions") or ReplicatedStorage:FindFirstChild("Functions", true)
 local commitMove = functionsFolder and functionsFolder:FindFirstChild("CommitMove")
@@ -36,6 +37,9 @@ local finalizeToken = 0
 local watched = setmetatable({}, {__mode = "k"})
 local correcting = setmetatable({}, {__mode = "k"})
 local lastKnown = setmetatable({}, {__mode = "k"})
+local blockState = setmetatable({}, {__mode = "k"})
+local graceSession = nil
+local enforceUntil = 0
 local function clampStuds(value)
 	value = tonumber(value) or 1
 	return math.clamp(value, 0.1, 50)
@@ -209,7 +213,7 @@ frame.BorderSizePixel = 0
 frame.Parent = gui
 makeCorner(frame, 14)
 makeStroke(frame, Color3.fromRGB(100, 40, 180), 2)
-local title = makeLabel(frame, "Build Mode Livre 6", UDim2.new(1, -44, 0, 34), UDim2.fromOffset(0, 2), 18, Color3.fromRGB(255, 255, 255), true)
+local title = makeLabel(frame, "Build Mode Livre 7", UDim2.new(1, -44, 0, 34), UDim2.fromOffset(0, 2), 18, Color3.fromRGB(255, 255, 255), true)
 title.Name = "Title"
 title.Active = true
 local hint = makeLabel(frame, "Use as ferramentas 5 e 6 do Piggy", UDim2.new(1, -20, 0, 20), UDim2.fromOffset(10, 34), 12, Color3.fromRGB(200, 150, 255), false)
@@ -342,7 +346,7 @@ end
 local function applyResizeLocal(active)
 	local container = active.container
 	correcting[container] = true
-	local worldShift = active.startPivot:VectorToWorldSpace(active.shiftLocal)
+	local worldShift = active.rotCF:VectorToWorldSpace(active.shiftLocal)
 	for _, entry in ipairs(active.startParts) do
 		if entry.part.Parent and entry.part.Name ~= "MouseFilterPart" then
 			local newSize = Vector3.new(
@@ -394,11 +398,13 @@ local function checkFinal(active, attempt)
 		local container = active.container
 		if not container or not container.Parent then
 			log("checagem final: peça sumiu")
+			graceSession = nil
 			return
 		end
 		local filter = filterPart(container)
 		if not filter then
 			log("checagem final: sem MouseFilterPart")
+			graceSession = nil
 			return
 		end
 		local posDiff = (filter.Position - active.correctedPos).Magnitude
@@ -407,29 +413,36 @@ local function checkFinal(active, attempt)
 		if posDiff < 0.15 and sizeDiff < 0.15 then
 			log("servidor MANTEVE fora da grade")
 			setStatus("Funcionou: servidor manteve fora da grade. Testa a outra ferramenta.")
+			graceSession = nil
 			return
 		end
 		if attempt < 2 then
 			log("servidor mudou, reaplicando e confirmando de novo")
 			setStatus("Servidor mudou a peça, reaplicando uma vez. Olhe o F9.")
+			graceSession = active
+			enforceUntil = tick() + 1.2
 			commitSession(active)
 			checkFinal(active, attempt + 1)
 		else
 			log("servidor REVERTEU mesmo reaplicando")
 			setStatus("Servidor reverteu mesmo reaplicando. Manda foto do F9.")
+			graceSession = nil
 		end
 	end)
 end
 local function finalizeSession(active)
 	finalizeToken = finalizeToken + 1
 	local token = finalizeToken
+	graceSession = active
+	enforceUntil = tick() + 1.4
 	task.spawn(function()
-		task.wait(0.25)
+		task.wait(0.35)
 		if token ~= finalizeToken or session then
 			return
 		end
 		if not active.changed then
 			log("arrasto sem salto de grade, nada para confirmar")
+			graceSession = nil
 			return
 		end
 		log("soltou, confirmando", active.kind, "saltos", fmtVector(active.ticks), "pos alvo", fmtVector(active.correctedPos), "tamanho alvo", fmtVector(active.correctedSize))
@@ -439,20 +452,25 @@ local function finalizeSession(active)
 	end)
 end
 local function startSession(container, filter, prevPos, prevSize, gamePos, gameSize)
-	local currentPivot = pivotOf(container)
-	local posDelta = gamePos - prevPos
-	local sizeDelta = gameSize - prevSize
-	local startPivot = CFrame.new(currentPivot.Position - posDelta) * currentPivot.Rotation
+	graceSession = nil
+	local stored = blockState[container]
+	local gameStartPos = prevPos
+	local gameStartSize = prevSize
+	if stored and (stored.correctedPos - prevPos).Magnitude < 0.2 and (stored.correctedSize - prevSize).Magnitude < 0.2 then
+		gameStartPos = stored.gamePos
+		gameStartSize = stored.gameSize
+	end
+	local rotation = filter.CFrame.Rotation
 	local startParts = {}
 	for _, part in ipairs(partsOf(container)) do
 		local startSize = Vector3.new(
-			math.max(0.05, part.Size.X - sizeDelta.X),
-			math.max(0.05, part.Size.Y - sizeDelta.Y),
-			math.max(0.05, part.Size.Z - sizeDelta.Z)
+			math.max(0.05, part.Size.X - (gameSize.X - prevSize.X)),
+			math.max(0.05, part.Size.Y - (gameSize.Y - prevSize.Y)),
+			math.max(0.05, part.Size.Z - (gameSize.Z - prevSize.Z))
 		)
 		table.insert(startParts, {
 			part = part,
-			cframe = CFrame.new(part.CFrame.Position - posDelta) * part.CFrame.Rotation,
+			cframe = CFrame.new(part.CFrame.Position - (gamePos - prevPos)) * part.CFrame.Rotation,
 			size = startSize,
 		})
 	end
@@ -462,20 +480,114 @@ local function startSession(container, filter, prevPos, prevSize, gamePos, gameS
 		kind = "move",
 		startPos = prevPos,
 		startSize = prevSize,
-		startPivot = startPivot,
+		gameStartPos = gameStartPos,
+		gameStartSize = gameStartSize,
+		rotation = rotation,
+		rotCF = CFrame.new(Vector3.zero) * rotation,
+		pivotOffset = pivotOf(container).Position - gamePos,
 		startParts = startParts,
 		ticks = Vector3.zero,
 		deltaSize = Vector3.zero,
 		shiftLocal = Vector3.zero,
+		dirLocal = Vector3.zero,
+		dirSet = {},
 		correctedPos = prevPos,
 		correctedSize = prevSize,
-		correctedCF = startPivot,
+		correctedCF = CFrame.new(prevPos + (pivotOf(container).Position - gamePos)) * rotation,
 		changed = false,
 	}
 	session = active
-	log("arrasto começou em", container:GetFullName(), "pos inicial", fmtVector(prevPos), "tamanho inicial", fmtVector(prevSize))
+	log("arrasto começou em", container:GetFullName(), "pos inicial", fmtVector(prevPos), "tamanho inicial", fmtVector(prevSize), "grade inicial", fmtVector(gameStartPos), fmtVector(gameStartSize))
 	setStatus("Arrastando: corrigindo para o passo escolhido...")
 	return active
+end
+local function processGameState(active, gamePos, gameSize)
+	local container = active.container
+	local filter = active.filter
+	if not container.Parent or not filter.Parent then
+		return
+	end
+	local sizeTicks = Vector3.new(
+		math.round((gameSize.X - active.gameStartSize.X) / gridStep),
+		math.round((gameSize.Y - active.gameStartSize.Y) / gridStep),
+		math.round((gameSize.Z - active.gameStartSize.Z) / gridStep)
+	)
+	if sizeTicks.Magnitude > 0 or active.kind == "resize" then
+		active.kind = "resize"
+		local centerLocalDelta = active.rotCF:VectorToObjectSpace(gamePos - active.gameStartPos)
+		local dir = active.dirLocal
+		local dirX, dirY, dirZ = dir.X, dir.Y, dir.Z
+		if sizeTicks.X ~= 0 and not active.dirSet.X then
+			dirX = signOf(centerLocalDelta.X)
+			active.dirSet.X = true
+		end
+		if sizeTicks.Y ~= 0 and not active.dirSet.Y then
+			dirY = signOf(centerLocalDelta.Y)
+			active.dirSet.Y = true
+		end
+		if sizeTicks.Z ~= 0 and not active.dirSet.Z then
+			dirZ = signOf(centerLocalDelta.Z)
+			active.dirSet.Z = true
+		end
+		active.dirLocal = Vector3.new(dirX, dirY, dirZ)
+		local wantedSize = active.startSize + sizeTicks * resizeStuds
+		local correctedSize = Vector3.new(
+			math.max(0.05, wantedSize.X),
+			math.max(0.05, wantedSize.Y),
+			math.max(0.05, wantedSize.Z)
+		)
+		local effectiveDelta = correctedSize - active.startSize
+		local shiftLocal = Vector3.new(
+			active.dirLocal.X * effectiveDelta.X / 2,
+			active.dirLocal.Y * effectiveDelta.Y / 2,
+			active.dirLocal.Z * effectiveDelta.Z / 2
+		)
+		local changedTicks = sizeTicks ~= active.ticks
+		active.ticks = sizeTicks
+		active.deltaSize = effectiveDelta
+		active.shiftLocal = shiftLocal
+		active.correctedSize = correctedSize
+		active.correctedPos = active.startPos + active.rotCF:VectorToWorldSpace(shiftLocal)
+		active.correctedCF = CFrame.new(active.correctedPos + active.pivotOffset) * active.rotation
+		active.changed = sizeTicks.Magnitude > 0
+		applyResizeLocal(active)
+		blockState[container] = {
+			gamePos = active.gameStartPos + active.rotCF:VectorToWorldSpace(Vector3.new(active.dirLocal.X * sizeTicks.X * gridStep / 2, active.dirLocal.Y * sizeTicks.Y * gridStep / 2, active.dirLocal.Z * sizeTicks.Z * gridStep / 2)),
+			gameSize = active.gameStartSize + sizeTicks * gridStep,
+			correctedPos = active.correctedPos,
+			correctedSize = active.correctedSize,
+		}
+		if changedTicks then
+			log("resize corrigido: saltos", fmtVector(sizeTicks), "passo", tostring(resizeStuds), "direção", fmtVector(active.dirLocal), "tamanho", fmtVector(active.correctedSize), "pos", fmtVector(active.correctedPos))
+		end
+	else
+		active.kind = "move"
+		local localGameDelta = active.rotCF:VectorToObjectSpace(gamePos - active.gameStartPos)
+		local ticks = Vector3.new(
+			math.round(localGameDelta.X / gridStep),
+			math.round(localGameDelta.Y / gridStep),
+			math.round(localGameDelta.Z / gridStep)
+		)
+		local changedTicks = ticks ~= active.ticks
+		active.ticks = ticks
+		active.deltaSize = Vector3.zero
+		active.shiftLocal = Vector3.zero
+		active.correctedSize = active.startSize
+		active.correctedPos = active.startPos + active.rotCF:VectorToWorldSpace(ticks * moveStuds)
+		active.correctedCF = CFrame.new(active.correctedPos + active.pivotOffset) * active.rotation
+		active.changed = ticks.Magnitude > 0
+		applyMoveLocal(container, active.correctedCF)
+		blockState[container] = {
+			gamePos = active.gameStartPos + active.rotCF:VectorToWorldSpace(ticks * gridStep),
+			gameSize = active.gameStartSize,
+			correctedPos = active.correctedPos,
+			correctedSize = active.correctedSize,
+		}
+		if changedTicks then
+			log("move corrigido: saltos", fmtVector(ticks), "passo", tostring(moveStuds), "pos", fmtVector(active.correctedPos))
+		end
+	end
+	lastKnown[filter] = {pos = filter.Position, size = filter.Size}
 end
 local function processEvent(event)
 	local container = event.container
@@ -483,7 +595,7 @@ local function processEvent(event)
 	if not container.Parent or not filter.Parent then
 		return
 	end
-	local active = session
+	local active = session or graceSession
 	if active and active.container ~= container then
 		log("ignorando mudança de outra peça durante o arrasto:", container:GetFullName())
 		return
@@ -491,61 +603,10 @@ local function processEvent(event)
 	if not active then
 		active = startSession(container, filter, event.prevPos, event.prevSize, event.gamePos, event.gameSize)
 	end
-	local sizeDeltaGrid = event.gameSize - active.startSize
-	local posDeltaGrid = event.gamePos - active.startPos
-	if sizeDeltaGrid.Magnitude > 0.001 or active.kind == "resize" then
-		active.kind = "resize"
-		local ticks = Vector3.new(
-			math.round(sizeDeltaGrid.X / gridStep),
-			math.round(sizeDeltaGrid.Y / gridStep),
-			math.round(sizeDeltaGrid.Z / gridStep)
-		)
-		local deltaSize = ticks * resizeStuds
-		local localCenterDelta = active.startPivot:VectorToObjectSpace(posDeltaGrid)
-		local shiftLocal = Vector3.new(
-			signOf(localCenterDelta.X) * deltaSize.X / 2,
-			signOf(localCenterDelta.Y) * deltaSize.Y / 2,
-			signOf(localCenterDelta.Z) * deltaSize.Z / 2
-		)
-		local changedTicks = ticks ~= active.ticks
-		active.ticks = ticks
-		active.deltaSize = deltaSize
-		active.shiftLocal = shiftLocal
-		active.correctedSize = active.startSize + deltaSize
-		active.correctedPos = active.startPos + active.startPivot:VectorToWorldSpace(shiftLocal)
-		active.correctedCF = CFrame.new(active.correctedPos) * active.startPivot.Rotation
-		active.changed = ticks.Magnitude > 0
-		applyResizeLocal(active)
-		if changedTicks then
-			log("resize corrigido: saltos", fmtVector(ticks), "passo", tostring(resizeStuds), "tamanho", fmtVector(active.correctedSize), "pos", fmtVector(active.correctedPos))
-		end
-	else
-		active.kind = "move"
-		local localDeltaGrid = active.startPivot:VectorToObjectSpace(posDeltaGrid)
-		local ticks = Vector3.new(
-			math.round(localDeltaGrid.X / gridStep),
-			math.round(localDeltaGrid.Y / gridStep),
-			math.round(localDeltaGrid.Z / gridStep)
-		)
-		local correctedLocal = ticks * moveStuds
-		local changedTicks = ticks ~= active.ticks
-		active.ticks = ticks
-		active.deltaSize = Vector3.zero
-		active.shiftLocal = Vector3.zero
-		active.correctedSize = active.startSize
-		active.correctedPos = active.startPos + active.startPivot:VectorToWorldSpace(correctedLocal)
-		active.correctedCF = CFrame.new(active.correctedPos) * active.startPivot.Rotation
-		active.changed = ticks.Magnitude > 0
-		applyMoveLocal(container, active.correctedCF)
-		if changedTicks then
-			log("move corrigido: saltos", fmtVector(ticks), "passo", tostring(moveStuds), "pos", fmtVector(active.correctedPos))
-		end
-	end
-	lastKnown[filter] = {pos = filter.Position, size = filter.Size}
-	if not mouseHeld then
-		local finished = active
+	processGameState(active, event.gamePos, event.gameSize)
+	if not mouseHeld and session == active then
 		session = nil
-		finalizeSession(finished)
+		finalizeSession(active)
 	end
 end
 local function scheduleProcess()
@@ -553,7 +614,8 @@ local function scheduleProcess()
 		return
 	end
 	processScheduled = true
-	task.defer(function()
+	task.spawn(function()
+		task.wait()
 		processScheduled = false
 		local event = pendingEvent
 		pendingEvent = nil
@@ -575,11 +637,21 @@ local function onFilterChanged(filter)
 		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
 		return
 	end
-	if not mouseHeld or ignorePointer then
+	if ignorePointer then
 		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
 		return
 	end
-	if session and session.container ~= container then
+	if not mouseHeld and not (graceSession and graceSession.container == container) then
+		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
+		blockState[container] = {gamePos = filter.Position, gameSize = filter.Size, correctedPos = filter.Position, correctedSize = filter.Size}
+		return
+	end
+	local current = session or graceSession
+	if current and current.container == container and (filter.Position - current.correctedPos).Magnitude < 0.02 and (filter.Size - current.correctedSize).Magnitude < 0.02 then
+		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
+		return
+	end
+	if (session or graceSession) and (session or graceSession).container ~= container then
 		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
 		return
 	end
@@ -648,6 +720,22 @@ connect(Workspace.ChildAdded, function(child)
 		end)
 	end
 end)
+connect(RunService.Heartbeat, function()
+	local active = session or graceSession
+	if not active then
+		return
+	end
+	if not mouseHeld and tick() > enforceUntil then
+		return
+	end
+	local filter = active.filter
+	if not filter or not filter.Parent or correcting[active.container] then
+		return
+	end
+	if (filter.Position - active.correctedPos).Magnitude > 0.02 or (filter.Size - active.correctedSize).Magnitude > 0.02 then
+		processGameState(active, filter.Position, filter.Size)
+	end
+end)
 local function pointerOverFrame(position)
 	local framePosition = frame.AbsolutePosition
 	local frameSize = frame.AbsoluteSize
@@ -709,6 +797,7 @@ local closeButton = makeButton(frame, "X", UDim2.fromOffset(34, 30), UDim2.fromO
 env.DevHubBuildModeTesteCleanup = function()
 	finalizeToken = finalizeToken + 1
 	session = nil
+	graceSession = nil
 	pendingEvent = nil
 	for _, connection in ipairs(connections) do
 		pcall(function()
