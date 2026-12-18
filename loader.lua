@@ -47,7 +47,6 @@ local screenGui = Instance.new("ScreenGui")
 screenGui.Name = GUI_NAME
 screenGui.IgnoreGuiInset = true
 screenGui.ResetOnSpawn = false
-screenGui.Parent = guiParent
  
 local darkOverlay = Instance.new("Frame")
 darkOverlay.Size = UDim2.new(1, 0, 1, 0)
@@ -192,10 +191,17 @@ confirmCorner.Parent = confirmBtn
  
 local tweenInfoSelect = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
  
-local function selectPlatform(mode)
+local function selectPlatform(mode, instant)
 	selectedPlatform = mode
 	for key, data in pairs(platformElements) do
 		local isSelected = (key == mode)
+		if instant then
+			data.Button.BackgroundColor3 = isSelected and Color3.fromRGB(45, 20, 75) or Color3.fromRGB(20, 10, 35)
+			data.Stroke.Color = isSelected and Color3.fromRGB(180, 80, 255) or Color3.fromRGB(70, 35, 110)
+			data.Stroke.Thickness = isSelected and 3 or 1.5
+			data.Icon.ImageColor3 = isSelected and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(140, 120, 165)
+			data.Label.TextColor3 = isSelected and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(150, 120, 185)
+		else
 		TweenService:Create(data.Button, tweenInfoSelect, {
 			BackgroundColor3 = isSelected and Color3.fromRGB(45, 20, 75) or Color3.fromRGB(20, 10, 35)
 		}):Play()
@@ -209,14 +215,15 @@ local function selectPlatform(mode)
 		TweenService:Create(data.Label, tweenInfoSelect, {
 			TextColor3 = isSelected and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(150, 120, 185)
 		}):Play()
+		end
 	end
 end
  
 local isMobileDevice = UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled
 if isMobileDevice then
-	selectPlatform("Mobile")
+	selectPlatform("Mobile", true)
 else
-	selectPlatform("PC")
+	selectPlatform("PC", true)
 end
  
 platformElements.Mobile.Button.MouseButton1Click:Connect(function()
@@ -246,6 +253,7 @@ local function enableControls()
 	end
 end
  
+screenGui.Parent = guiParent
 disableControls()
  
 local openTween = TweenService:Create(
@@ -285,7 +293,8 @@ end
 local envRunner = (getgenv and getgenv()) or _G
 envRunner.DevHubUrlQueue = envRunner.DevHubUrlQueue or {}
  
-if not envRunner.DevHubRunnerStarted then
+local function startRunner()
+	if envRunner.DevHubRunnerStarted then return end
 	envRunner.DevHubRunnerStarted = true
  
 	task.spawn(function()
@@ -317,7 +326,7 @@ if not envRunner.DevHubRunnerStarted then
 					end
 				end
 			end
-			task.wait(0.1)
+			task.wait(0.2)
 		end
 	end)
 end
@@ -325,6 +334,7 @@ end
 envRunner.DevHubExecuteUrl = function(url)
 	if type(url) == "string" and #url > 0 then
 		table.insert(envRunner.DevHubUrlQueue, url)
+		startRunner()
 	end
 end
  
@@ -344,9 +354,10 @@ confirmBtn.MouseButton1Click:Connect(function()
 	local detectedPlatform = (UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled) and "Mobile" or "PC"
 	local chosenShort = (selectedPlatform == "Mobile") and "MBL" or "PC"
 	local platformString = detectedPlatform .. " (" .. chosenShort .. ")"
-	local execCount = getExecutionCount()
  
 	task.spawn(function()
+	task.wait(5)
+	local execCount = getExecutionCount()
 	local httpRequest = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
 	if httpRequest then
 		local MarketplaceService = game:GetService("MarketplaceService")

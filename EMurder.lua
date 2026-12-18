@@ -162,7 +162,7 @@ if devHubGuiParent ~= playerGui then
 	end)
 end
 
-local masterESP = true
+local masterESP = false
 local subStates = {
 	Players = true,
 	Arma = true
@@ -184,7 +184,6 @@ local COLORS = {
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name = "MiniHub_Hender"
 ScreenGui.ResetOnSpawn = false
-ScreenGui.Parent = devHubGuiParent
 
 local MainFrame = Instance.new("Frame")
 MainFrame.Name = "MainFrame"
@@ -425,7 +424,7 @@ local function createSwitchRow(id, labelText, order)
 
 	local Knob = Instance.new("Frame")
 	Knob.Size = UDim2.new(0, 18, 0, 18)
-	Knob.Position = UDim2.new(1, -21, 0.5, -9)
+	Knob.Position = (id == "ESP") and UDim2.new(0, 3, 0.5, -9) or UDim2.new(1, -21, 0.5, -9)
 	Knob.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 	Knob.BorderSizePixel = 0
 	Knob.Parent = SwitchBg
@@ -614,6 +613,8 @@ hook(UserInputService.InputBegan, function(input, gameProcessed)
 	end
 end)
 
+ScreenGui.Parent = devHubGuiParent
+
 local function isDroppedGunObject(obj)
 	return obj.Name == "GunDrop" or obj.Name == "DroppedGun"
 end
@@ -706,7 +707,7 @@ iniciarESP = function()
 	if espInicializado or not sessionAlive then return end
 	espInicializado = true
 	hook(Players.PlayerAdded, setupPlayerESP)
-	hook(Workspace.DescendantAdded, function(obj)
+	hook(Workspace.ChildAdded, function(obj)
 		if (obj.Name == "GunDrop" or obj.Name == "DroppedGun") and (obj:IsA("BasePart") or obj:IsA("Model")) then
 			task.spawn(function()
 				task.wait(0.1)
@@ -720,15 +721,21 @@ iniciarESP = function()
 		setupPlayerESP(player)
 	end
 	task.spawn(function()
-		local descendants = Workspace:GetDescendants()
+		for _, gunName in ipairs({"GunDrop", "DroppedGun"}) do
+			local obj = Workspace:FindFirstChild(gunName)
+			if obj and (obj:IsA("BasePart") or obj:IsA("Model")) then
+				setupObjectESP(obj)
+			end
+		end
+		local children = Workspace:GetChildren()
 		local checked = 0
-		for _, obj in ipairs(descendants) do
+		for _, obj in ipairs(children) do
 			if not sessionAlive then return end
 			if (obj.Name == "GunDrop" or obj.Name == "DroppedGun") and (obj:IsA("BasePart") or obj:IsA("Model")) then
 				setupObjectESP(obj)
 			end
 			checked = checked + 1
-			if checked >= 400 then
+			if checked >= 100 then
 				checked = 0
 				task.wait(0.03)
 			end
@@ -744,13 +751,6 @@ iniciarESP = function()
 end
 
 iniciarESPRef = iniciarESP
-
-task.spawn(function()
-	task.wait(2.5)
-	if sessionAlive and masterESP then
-		iniciarESP()
-	end
-end)
 
 local function cleanupAll()
 	if not sessionAlive then return end
