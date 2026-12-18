@@ -1,10 +1,11 @@
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local UserInputService = game:GetService("UserInputService")
+local ContextActionService = game:GetService("ContextActionService")
 local Workspace = game:GetService("Workspace")
-local RunService = game:GetService("RunService")
 local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
+local mouse = player:GetMouse()
 local env = getgenv and getgenv() or _G
 for _, key in ipairs({"DevHubBuildModeTesteCleanup", "DevHubBuildModeDiagCleanup"}) do
 	if env[key] then
@@ -19,7 +20,7 @@ local function connect(signal, callback)
 	return connection
 end
 local function log(...)
-	print("[BuildModeDiag7]", ...)
+	print("[BuildModeDiag8]", ...)
 end
 local functionsFolder = ReplicatedStorage:FindFirstChild("Functions") or ReplicatedStorage:FindFirstChild("Functions", true)
 local commitMove = functionsFolder and functionsFolder:FindFirstChild("CommitMove")
@@ -27,19 +28,16 @@ local commitResize = functionsFolder and functionsFolder:FindFirstChild("CommitR
 local presets = {0.1, 0.25, 0.5, 1, 2, 4.5, 9}
 local moveStuds = 1
 local resizeStuds = 1
-local gridStep = 4.5
-local mouseHeld = false
-local ignorePointer = false
-local session = nil
-local pendingEvent = nil
-local processScheduled = false
-local finalizeToken = 0
-local watched = setmetatable({}, {__mode = "k"})
-local correcting = setmetatable({}, {__mode = "k"})
-local lastKnown = setmetatable({}, {__mode = "k"})
-local blockState = setmetatable({}, {__mode = "k"})
-local graceSession = nil
-local enforceUntil = 0
+local mode = nil
+local selected = nil
+local dragStart = nil
+local dragFace = nil
+local actionSeq = 0
+local commitBusy = false
+local clickActionName = "DevHubBuildModeLivreClick"
+local function fmtVector(value)
+	return string.format("(%.3f, %.3f, %.3f)", value.X, value.Y, value.Z)
+end
 local function clampStuds(value)
 	value = tonumber(value) or 1
 	return math.clamp(value, 0.1, 50)
@@ -65,18 +63,6 @@ local function nextPreset(value, direction)
 		end
 	end
 	return presets[#presets]
-end
-local function fmtVector(value)
-	return string.format("(%.3f, %.3f, %.3f)", value.X, value.Y, value.Z)
-end
-local function signOf(value)
-	if value > 0.001 then
-		return 1
-	end
-	if value < -0.001 then
-		return -1
-	end
-	return 0
 end
 local function pivotOf(container)
 	if container:IsA("Model") then
@@ -125,6 +111,14 @@ local function largestSolid(container)
 	end
 	return best
 end
+local function referencePart(container)
+	return filterPart(container) or largestSolid(container)
+end
+local function describe(container)
+	local reference = referencePart(container)
+	local sizeText = reference and fmtVector(reference.Size) or "sem parte"
+	return "pos=" .. fmtVector(pivotOf(container).Position) .. " tamanho=" .. sizeText
+end
 local function syncFilter(container)
 	local filter = filterPart(container)
 	local reference = largestSolid(container)
@@ -132,6 +126,15 @@ local function syncFilter(container)
 		filter.Size = reference.Size
 		filter.CFrame = reference.CFrame
 	end
+end
+local function snapshot(container)
+	local data = {pivot = pivotOf(container), parts = {}}
+	local reference = referencePart(container)
+	data.refSize = reference and reference.Size or Vector3.new(4.5, 4.5, 4.5)
+	for _, part in ipairs(solidParts(container)) do
+		table.insert(data.parts, {part = part, cframe = part.CFrame, size = part.Size})
+	end
+	return data
 end
 local function resizeArgs(container)
 	local args = {}
@@ -142,19 +145,33 @@ local function resizeArgs(container)
 	end
 	return args
 end
-local function resolveContainer(target)
-	local current = target
-	while current and current ~= Workspace do
-		local parent = current.Parent
-		if parent and parent.Name == "BuildModel" then
-			return current
-		end
-		if current.Name == "Block" and (current:IsA("Model") or current:IsA("BasePart")) then
-			return current
-		end
-		current = parent
+local function axisOf(face)
+	local vector = Vector3.FromNormalId(face)
+	if vector.X ~= 0 then
+		return "X"
 	end
-	return nil
+	if vector.Y ~= 0 then
+		return "Y"
+	end
+	return "Z"
+end
+local function componentOf(vector, axis)
+	if axis == "X" then
+		return vector.X
+	end
+	if axis == "Y" then
+		return vector.Y
+	end
+	return vector.Z
+end
+local function sizeWith(size, axis, value)
+	if axis == "X" then
+		return Vector3.new(value, size.Y, size.Z)
+	end
+	if axis == "Y" then
+		return Vector3.new(size.X, value, size.Z)
+	end
+	return Vector3.new(size.X, size.Y, value)
 end
 local gui = Instance.new("ScreenGui")
 gui.Name = "DevHubBuildModeTeste"
@@ -197,7 +214,7 @@ local function makeButton(parent, text, size, position, background)
 	button.Position = position
 	button.Text = text
 	button.TextColor3 = Color3.fromRGB(255, 255, 255)
-	button.TextSize = 15
+	button.TextSize = 14
 	button.Font = Enum.Font.GothamBold
 	button.AutoButtonColor = true
 	button.Parent = parent
@@ -207,30 +224,23 @@ end
 local frame = Instance.new("Frame")
 frame.Name = "MainFrame"
 frame.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
-frame.Size = UDim2.fromOffset(310, 330)
-frame.Position = UDim2.new(0.5, -155, 0.5, -165)
+frame.Size = UDim2.fromOffset(320, 540)
+frame.Position = UDim2.new(0, 16, 0.5, -270)
 frame.BorderSizePixel = 0
 frame.Parent = gui
 makeCorner(frame, 14)
 makeStroke(frame, Color3.fromRGB(100, 40, 180), 2)
-local title = makeLabel(frame, "Build Mode Livre 7", UDim2.new(1, -44, 0, 34), UDim2.fromOffset(0, 2), 18, Color3.fromRGB(255, 255, 255), true)
-title.Name = "Title"
+local title = makeLabel(frame, "Build Mode Livre (teste 8)", UDim2.new(1, -44, 0, 34), UDim2.fromOffset(0, 2), 17, Color3.fromRGB(255, 255, 255), true)
 title.Active = true
-local hint = makeLabel(frame, "Use as ferramentas 5 e 6 do Piggy", UDim2.new(1, -20, 0, 20), UDim2.fromOffset(10, 34), 12, Color3.fromRGB(200, 150, 255), false)
-hint.Name = "Hint"
-local status = makeLabel(frame, "Deixe mover 1 e redimensionar 1. Arraste com a ferramenta 6, depois com a 5.", UDim2.new(1, -24, 0, 72), UDim2.fromOffset(12, 246), 12, Color3.fromRGB(220, 180, 255), false)
-status.Name = "Status"
-status.TextWrapped = true
-status.TextXAlignment = Enum.TextXAlignment.Left
-status.TextYAlignment = Enum.TextYAlignment.Top
-local function setStatus(text)
-	status.Text = text
-end
+local closeButton = makeButton(frame, "X", UDim2.fromOffset(32, 32), UDim2.fromOffset(280, 6), Color3.fromRGB(65, 35, 95))
+local modeLabel = makeLabel(frame, "Modo: nenhum. Aperte 5 ou 6.", UDim2.new(1, -20, 0, 22), UDim2.fromOffset(10, 38), 13, Color3.fromRGB(200, 150, 255), true)
+local resizeModeButton = makeButton(frame, "5  Redimensionar", UDim2.fromOffset(144, 38), UDim2.fromOffset(14, 64), Color3.fromRGB(65, 35, 95))
+local moveModeButton = makeButton(frame, "6  Mover", UDim2.fromOffset(144, 38), UDim2.fromOffset(162, 64), Color3.fromRGB(65, 35, 95))
 local editor = Instance.new("Frame")
 editor.Name = "Editor"
 editor.BackgroundColor3 = Color3.fromRGB(20, 10, 35)
 editor.Size = UDim2.fromOffset(260, 132)
-editor.Position = UDim2.fromOffset(25, 80)
+editor.Position = UDim2.fromOffset(30, 150)
 editor.BorderSizePixel = 0
 editor.Visible = false
 editor.ZIndex = 10
@@ -239,7 +249,7 @@ makeCorner(editor, 12)
 makeStroke(editor, Color3.fromRGB(150, 50, 255), 2)
 local editorTitle = makeLabel(editor, "Studs", UDim2.new(1, 0, 0, 30), UDim2.fromOffset(0, 6), 16, Color3.fromRGB(255, 255, 255), true)
 editorTitle.ZIndex = 11
-local editorHint = makeLabel(editor, "Mínimo 0.1, máximo 50", UDim2.new(1, 0, 0, 22), UDim2.fromOffset(0, 34), 12, Color3.fromRGB(200, 150, 255), false)
+local editorHint = makeLabel(editor, "Mínimo 0.1  •  Máximo 50", UDim2.new(1, 0, 0, 22), UDim2.fromOffset(0, 34), 12, Color3.fromRGB(200, 150, 255), false)
 editorHint.ZIndex = 11
 local editorBox = Instance.new("TextBox")
 editorBox.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
@@ -259,6 +269,249 @@ local editorOk = makeButton(editor, "OK", UDim2.fromOffset(90, 32), UDim2.fromOf
 editorOk.ZIndex = 11
 local editorCancel = makeButton(editor, "Cancelar", UDim2.fromOffset(90, 32), UDim2.fromOffset(135, 104), Color3.fromRGB(65, 35, 95))
 editorCancel.ZIndex = 11
+local status = makeLabel(frame, "Aperte 6 para mover ou 5 para redimensionar, depois clique numa peça.", UDim2.new(1, -24, 0, 74), UDim2.fromOffset(12, 456), 12, Color3.fromRGB(220, 180, 255), false)
+status.TextWrapped = true
+status.TextXAlignment = Enum.TextXAlignment.Left
+status.TextYAlignment = Enum.TextYAlignment.Top
+local function setStatus(text)
+	status.Text = text
+end
+local highlight = Instance.new("Highlight")
+highlight.Name = "DevHubBuildModeHighlight"
+highlight.FillColor = Color3.fromRGB(150, 50, 255)
+highlight.FillTransparency = 0.7
+highlight.OutlineColor = Color3.fromRGB(200, 150, 255)
+highlight.OutlineTransparency = 0
+highlight.DepthMode = Enum.HighlightDepthMode.Occluded
+highlight.Parent = parentGui
+local handles = nil
+local handlesOk = pcall(function()
+	handles = Instance.new("Handles")
+	handles.Name = "DevHubBuildModeHandles"
+	handles.Faces = Faces.new(Enum.NormalId.Right, Enum.NormalId.Left, Enum.NormalId.Top, Enum.NormalId.Bottom, Enum.NormalId.Back, Enum.NormalId.Front)
+	handles.Style = Enum.HandlesStyle.Movement
+	handles.Color3 = Color3.fromRGB(150, 50, 255)
+	handles.Transparency = 0
+	handles.Parent = parentGui
+end)
+if not handlesOk then
+	handles = nil
+	log("Handles não criou neste executor. Use os botões de direção do painel.")
+end
+local function refreshHandles()
+	if not handles then
+		return
+	end
+	if mode == "resize" then
+		handles.Style = Enum.HandlesStyle.Resize
+	else
+		handles.Style = Enum.HandlesStyle.Movement
+	end
+	if mode and selected and selected.Parent then
+		handles.Adornee = referencePart(selected)
+	else
+		handles.Adornee = nil
+	end
+end
+local function checkLater(container, actionName, expectedPivot, expectedSize, seq)
+	task.spawn(function()
+		task.wait(0.6)
+		if seq ~= actionSeq then
+			return
+		end
+		if not container or not container.Parent then
+			log(actionName, "depois de 0.6s: peça sumiu")
+			return
+		end
+		log(actionName, "depois de 0.6s:", describe(container))
+		if expectedPivot then
+			local distance = (pivotOf(container).Position - expectedPivot.Position).Magnitude
+			if distance < 0.15 then
+				log(actionName, "servidor MANTEVE a posição nova")
+			else
+				log(actionName, "servidor REVERTEU a posição, distância do alvo =", string.format("%.3f", distance))
+				setStatus(actionName .. ": servidor reverteu a posição. Veja o F9.")
+			end
+		end
+		if expectedSize then
+			local reference = referencePart(container)
+			if reference then
+				local difference = (reference.Size - expectedSize).Magnitude
+				if difference < 0.15 then
+					log(actionName, "servidor MANTEVE o tamanho novo")
+				else
+					log(actionName, "servidor REVERTEU o tamanho, diferença =", string.format("%.3f", difference))
+					setStatus(actionName .. ": servidor reverteu o tamanho. Veja o F9.")
+				end
+			end
+		end
+	end)
+end
+local function commitCurrent(actionName)
+	if not selected or not selected.Parent then
+		return
+	end
+	local container = selected
+	local expectedPivot = pivotOf(container)
+	local reference = referencePart(container)
+	local expectedSize = reference and reference.Size or nil
+	actionSeq += 1
+	local seq = actionSeq
+	log(actionName, "confirmando:", describe(container))
+	task.spawn(function()
+		while commitBusy do
+			task.wait(0.05)
+		end
+		commitBusy = true
+		if mode == "resize" or actionName == "Resize" then
+			if commitResize then
+				local args = resizeArgs(container)
+				local ok, response = pcall(function()
+					return commitResize:InvokeServer(container, args)
+				end)
+				log(actionName, "CommitResize", ok and "resposta:" or "erro:", tostring(response))
+			else
+				log(actionName, "CommitResize não encontrado")
+			end
+		else
+			if commitMove then
+				local ok, response = pcall(function()
+					return commitMove:InvokeServer(container, expectedPivot)
+				end)
+				log(actionName, "CommitMove", ok and "resposta:" or "erro:", tostring(response))
+			else
+				log(actionName, "CommitMove não encontrado")
+			end
+		end
+		commitBusy = false
+		checkLater(container, actionName, expectedPivot, mode == "resize" and expectedSize or nil, seq)
+	end)
+end
+local function applyMoveFrom(start, face, snapped)
+	local container = selected
+	local worldDir = start.pivot:VectorToWorldSpace(Vector3.FromNormalId(face))
+	local target = start.pivot + worldDir * snapped
+	if container:IsA("Model") then
+		container:PivotTo(target)
+	else
+		container.CFrame = target
+	end
+	syncFilter(container)
+end
+local function applyResizeFrom(start, face, delta)
+	local container = selected
+	local axis = axisOf(face)
+	local effective = delta
+	local refAxis = componentOf(start.refSize, axis)
+	if refAxis + effective < 0.1 then
+		effective = 0.1 - refAxis
+	end
+	local worldDir = start.pivot:VectorToWorldSpace(Vector3.FromNormalId(face))
+	for _, entry in ipairs(start.parts) do
+		if entry.part and entry.part.Parent then
+			local newAxis = math.max(0.1, componentOf(entry.size, axis) + effective)
+			entry.part.Size = sizeWith(entry.size, axis, newAxis)
+			entry.part.CFrame = entry.cframe + worldDir * (effective / 2)
+		end
+	end
+	syncFilter(container)
+	return effective
+end
+local function setSelected(container)
+	selected = container
+	highlight.Adornee = container
+	refreshHandles()
+	log("selecionado:", container:GetFullName(), describe(container))
+	setStatus("Peça selecionada. Arraste as setas pela ponta ou use os botões de direção.")
+end
+local function resolveContainer(target)
+	local buildModel = Workspace:FindFirstChild("BuildModel")
+	if not buildModel then
+		return nil
+	end
+	local current = target
+	while current and current ~= Workspace do
+		if current.Parent == buildModel then
+			return current
+		end
+		current = current.Parent
+	end
+	return nil
+end
+local function mouseOverPanel(x, y)
+	local pos = frame.AbsolutePosition
+	local size = frame.AbsoluteSize
+	return x >= pos.X - 6 and x <= pos.X + size.X + 6 and y >= pos.Y - 6 and y <= pos.Y + size.Y + 6
+end
+local function onOurClick(actionName, inputState, inputObject)
+	if inputState ~= Enum.UserInputState.Begin then
+		return Enum.ContextActionResult.Pass
+	end
+	if not mode then
+		return Enum.ContextActionResult.Pass
+	end
+	local x = inputObject.Position.X
+	local y = inputObject.Position.Y
+	if mouseOverPanel(x, y) then
+		return Enum.ContextActionResult.Pass
+	end
+	local camera = Workspace.CurrentCamera
+	if not camera then
+		return Enum.ContextActionResult.Pass
+	end
+	local ray = camera:ViewportPointToRay(x, y)
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	local exclude = {}
+	if player.Character then
+		table.insert(exclude, player.Character)
+	end
+	params.FilterDescendantsInstances = exclude
+	local result = Workspace:Raycast(ray.Origin, ray.Direction * 1000, params)
+	if not result then
+		return Enum.ContextActionResult.Pass
+	end
+	local container = resolveContainer(result.Instance)
+	if not container then
+		return Enum.ContextActionResult.Pass
+	end
+	setSelected(container)
+	return Enum.ContextActionResult.Sink
+end
+local clickBound = false
+local function setMode(newMode)
+	if mode == newMode then
+		newMode = nil
+	end
+	mode = newMode
+	resizeModeButton.BackgroundColor3 = mode == "resize" and Color3.fromRGB(150, 50, 255) or Color3.fromRGB(65, 35, 95)
+	moveModeButton.BackgroundColor3 = mode == "move" and Color3.fromRGB(150, 50, 255) or Color3.fromRGB(65, 35, 95)
+	if mode == "resize" then
+		modeLabel.Text = "Modo: REDIMENSIONAR (5). Clique numa peça."
+		setStatus("Redimensionar: clique numa peça e arraste as setas pela ponta. Passo atual " .. formatStuds(resizeStuds) .. ".")
+	elseif mode == "move" then
+		modeLabel.Text = "Modo: MOVER (6). Clique numa peça."
+		setStatus("Mover: clique numa peça e arraste as setas pela ponta. Passo atual " .. formatStuds(moveStuds) .. ".")
+	else
+		modeLabel.Text = "Modo: nenhum. Aperte 5 ou 6."
+		setStatus("Modo nosso desligado. Aperte 6 para mover ou 5 para redimensionar.")
+	end
+	if mode and not clickBound then
+		ContextActionService:BindActionAtPriority(clickActionName, onOurClick, false, Enum.ContextActionPriority.High.Value + 1000, Enum.UserInputType.MouseButton1, Enum.UserInputType.Touch)
+		clickBound = true
+	elseif not mode and clickBound then
+		ContextActionService:UnbindAction(clickActionName)
+		clickBound = false
+	end
+	refreshHandles()
+	log("modo:", tostring(mode))
+end
+connect(resizeModeButton.MouseButton1Click, function()
+	setMode("resize")
+end)
+connect(moveModeButton.MouseButton1Click, function()
+	setMode("move")
+end)
 local editing = nil
 local refreshValues = nil
 local function closeEditor()
@@ -281,14 +534,14 @@ local function applyEditor()
 	local value = clampStuds(editorBox.Text)
 	if editing == "move" then
 		moveStuds = value
+		log("passo de mover =", tostring(value))
 	elseif editing == "resize" then
 		resizeStuds = value
+		log("passo de redimensionar =", tostring(value))
 	end
 	if refreshValues then
 		refreshValues()
 	end
-	log("passo alterado: mover =", tostring(moveStuds), "redimensionar =", tostring(resizeStuds))
-	setStatus("Mover " .. formatStuds(moveStuds) .. " por salto, redimensionar " .. formatStuds(resizeStuds) .. " por salto.")
 	closeEditor()
 end
 connect(editorOk.MouseButton1Click, applyEditor)
@@ -299,11 +552,11 @@ connect(editorBox.FocusLost, function(enterPressed)
 	end
 end)
 local function makeControl(y, labelText, kind)
-	local label = makeLabel(frame, labelText, UDim2.new(1, -20, 0, 24), UDim2.fromOffset(10, y), 14, Color3.fromRGB(255, 255, 255), true)
+	local label = makeLabel(frame, labelText, UDim2.new(1, -20, 0, 22), UDim2.fromOffset(10, y), 13, Color3.fromRGB(255, 255, 255), true)
 	label.TextXAlignment = Enum.TextXAlignment.Left
-	local left = makeButton(frame, "◀", UDim2.fromOffset(58, 38), UDim2.fromOffset(14, y + 26), Color3.fromRGB(100, 40, 180))
-	local middle = makeButton(frame, "1 studs", UDim2.fromOffset(154, 38), UDim2.fromOffset(78, y + 26), Color3.fromRGB(65, 35, 95))
-	local right = makeButton(frame, "▶", UDim2.fromOffset(58, 38), UDim2.fromOffset(238, y + 26), Color3.fromRGB(100, 40, 180))
+	local left = makeButton(frame, "◀", UDim2.fromOffset(54, 36), UDim2.fromOffset(14, y + 24), Color3.fromRGB(100, 40, 180))
+	local middle = makeButton(frame, "1 studs", UDim2.fromOffset(176, 36), UDim2.fromOffset(72, y + 24), Color3.fromRGB(65, 35, 95))
+	local right = makeButton(frame, "▶", UDim2.fromOffset(54, 36), UDim2.fromOffset(252, y + 24), Color3.fromRGB(100, 40, 180))
 	connect(left.MouseButton1Click, function()
 		if kind == "move" then
 			moveStuds = nextPreset(moveStuds, -1)
@@ -311,7 +564,6 @@ local function makeControl(y, labelText, kind)
 			resizeStuds = nextPreset(resizeStuds, -1)
 		end
 		refreshValues()
-		log("passo alterado: mover =", tostring(moveStuds), "redimensionar =", tostring(resizeStuds))
 	end)
 	connect(right.MouseButton1Click, function()
 		if kind == "move" then
@@ -320,498 +572,178 @@ local function makeControl(y, labelText, kind)
 			resizeStuds = nextPreset(resizeStuds, 1)
 		end
 		refreshValues()
-		log("passo alterado: mover =", tostring(moveStuds), "redimensionar =", tostring(resizeStuds))
 	end)
 	connect(middle.MouseButton1Click, function()
 		openEditor(kind)
 	end)
 	return middle
 end
-local moveValue = makeControl(58, "MOVER (ferramenta 6)", "move")
-local resizeValue = makeControl(132, "REDIMENSIONAR (ferramenta 5)", "resize")
+local moveValue = makeControl(108, "MOVER (tecla 6)", "move")
+local resizeValue = makeControl(176, "REDIMENSIONAR (tecla 5)", "resize")
 refreshValues = function()
 	moveValue.Text = formatStuds(moveStuds)
 	resizeValue.Text = formatStuds(resizeStuds)
 end
 refreshValues()
-local function applyMoveLocal(container, targetCF)
-	correcting[container] = true
-	if container:IsA("Model") then
-		container:PivotTo(targetCF)
-	else
-		container.CFrame = targetCF
-	end
-	correcting[container] = nil
-end
-local function applyResizeLocal(active)
-	local container = active.container
-	correcting[container] = true
-	local worldShift = active.rotCF:VectorToWorldSpace(active.shiftLocal)
-	for _, entry in ipairs(active.startParts) do
-		if entry.part.Parent and entry.part.Name ~= "MouseFilterPart" then
-			local newSize = Vector3.new(
-				math.max(0.05, entry.size.X + active.deltaSize.X),
-				math.max(0.05, entry.size.Y + active.deltaSize.Y),
-				math.max(0.05, entry.size.Z + active.deltaSize.Z)
-			)
-			entry.part.Size = newSize
-			entry.part.CFrame = CFrame.new(entry.cframe.Position + worldShift) * entry.cframe.Rotation
-		end
-	end
-	syncFilter(container)
-	correcting[container] = nil
-end
-local function commitSession(active)
-	local container = active.container
-	if not container or not container.Parent then
-		log("confirmar: peça sumiu")
+local padLabel = makeLabel(frame, "Direção: 1 passo por clique", UDim2.new(1, -20, 0, 22), UDim2.fromOffset(10, 244), 13, Color3.fromRGB(255, 255, 255), true)
+padLabel.TextXAlignment = Enum.TextXAlignment.Left
+local padHint = makeLabel(frame, "No redimensionar, + estica e o sinal oposto encolhe.", UDim2.new(1, -20, 0, 20), UDim2.fromOffset(10, 266), 11, Color3.fromRGB(200, 150, 255), false)
+padHint.TextXAlignment = Enum.TextXAlignment.Left
+local function padStep(axis, sign)
+	if not mode then
+		setStatus("Aperte 6 para mover ou 5 para redimensionar primeiro.")
 		return
 	end
-	if active.kind == "resize" then
-		applyResizeLocal(active)
-		if commitResize then
-			local ok, response = pcall(function()
-				return commitResize:InvokeServer(container, resizeArgs(container))
-			end)
-			log("CommitResize", ok and "resposta:" or "erro:", tostring(response), "tamanho alvo", fmtVector(active.correctedSize), "pos alvo", fmtVector(active.correctedPos))
+	if not selected or not selected.Parent then
+		setStatus("Clique numa peça primeiro.")
+		return
+	end
+	local start = snapshot(selected)
+	if mode == "move" then
+		local face = Enum.NormalId.Right
+		if axis == "Y" then
+			face = Enum.NormalId.Top
+		elseif axis == "Z" then
+			face = Enum.NormalId.Back
+		end
+		applyMoveFrom(start, face, sign * moveStuds)
+		log("Mover botão", axis, tostring(sign * moveStuds), describe(selected))
+		commitCurrent("Mover")
+	else
+		local face = Enum.NormalId.Right
+		if axis == "Y" then
+			face = Enum.NormalId.Top
+		elseif axis == "Z" then
+			face = Enum.NormalId.Back
+		end
+		local effective = applyResizeFrom(start, face, sign * resizeStuds)
+		log("Resize botão", axis, tostring(effective), describe(selected))
+		commitCurrent("Resize")
+	end
+	refreshHandles()
+end
+local padButtons = {
+	{"X-", "X", -1, 14, 292},
+	{"X+", "X", 1, 162, 292},
+	{"Y-", "Y", -1, 14, 336},
+	{"Y+", "Y", 1, 162, 336},
+	{"Z-", "Z", -1, 14, 380},
+	{"Z+", "Z", 1, 162, 380},
+}
+for _, data in ipairs(padButtons) do
+	local button = makeButton(frame, data[1], UDim2.fromOffset(144, 38), UDim2.fromOffset(data[4], data[5]), Color3.fromRGB(100, 40, 180))
+	local axis = data[2]
+	local sign = data[3]
+	connect(button.MouseButton1Click, function()
+		padStep(axis, sign)
+	end)
+end
+if handles then
+	connect(handles.MouseButton1Down, function(face)
+		if not mode or not selected or not selected.Parent then
+			return
+		end
+		dragFace = face
+		dragStart = snapshot(selected)
+		log("arrasto começou, modo =", mode, "face =", tostring(face), describe(selected))
+	end)
+	connect(handles.MouseDrag, function(face, distance)
+		if not mode or not selected or not selected.Parent or not dragStart then
+			return
+		end
+		if mode == "move" then
+			local snapped = math.round(distance / moveStuds) * moveStuds
+			applyMoveFrom(dragStart, face, snapped)
 		else
-			log("CommitResize não encontrado")
-		end
-	else
-		applyMoveLocal(container, active.correctedCF)
-		if commitMove then
-			local ok, response = pcall(function()
-				return commitMove:InvokeServer(container, active.correctedCF)
-			end)
-			log("CommitMove", ok and "resposta:" or "erro:", tostring(response), "pos alvo", fmtVector(active.correctedPos))
-		else
-			log("CommitMove não encontrado")
-		end
-	end
-end
-local function checkFinal(active, attempt)
-	task.spawn(function()
-		task.wait(0.6)
-		if session then
-			return
-		end
-		local container = active.container
-		if not container or not container.Parent then
-			log("checagem final: peça sumiu")
-			graceSession = nil
-			return
-		end
-		local filter = filterPart(container)
-		if not filter then
-			log("checagem final: sem MouseFilterPart")
-			graceSession = nil
-			return
-		end
-		local posDiff = (filter.Position - active.correctedPos).Magnitude
-		local sizeDiff = (filter.Size - active.correctedSize).Magnitude
-		log("checagem final: pos", fmtVector(filter.Position), "tamanho", fmtVector(filter.Size), "dif pos", string.format("%.3f", posDiff), "dif tamanho", string.format("%.3f", sizeDiff))
-		if posDiff < 0.15 and sizeDiff < 0.15 then
-			log("servidor MANTEVE fora da grade")
-			setStatus("Funcionou: servidor manteve fora da grade. Testa a outra ferramenta.")
-			graceSession = nil
-			return
-		end
-		if attempt < 2 then
-			log("servidor mudou, reaplicando e confirmando de novo")
-			setStatus("Servidor mudou a peça, reaplicando uma vez. Olhe o F9.")
-			graceSession = active
-			enforceUntil = tick() + 1.2
-			commitSession(active)
-			checkFinal(active, attempt + 1)
-		else
-			log("servidor REVERTEU mesmo reaplicando")
-			setStatus("Servidor reverteu mesmo reaplicando. Manda foto do F9.")
-			graceSession = nil
+			local snapped = math.round(distance / resizeStuds) * resizeStuds
+			applyResizeFrom(dragStart, face, snapped)
 		end
 	end)
-end
-local function finalizeSession(active)
-	finalizeToken = finalizeToken + 1
-	local token = finalizeToken
-	graceSession = active
-	enforceUntil = tick() + 1.4
-	task.spawn(function()
-		task.wait(0.35)
-		if token ~= finalizeToken or session then
+	connect(handles.MouseButton1Up, function(face)
+		if not mode or not selected or not selected.Parent or not dragStart then
+			dragStart = nil
+			dragFace = nil
 			return
 		end
-		if not active.changed then
-			log("arrasto sem salto de grade, nada para confirmar")
-			graceSession = nil
-			return
-		end
-		log("soltou, confirmando", active.kind, "saltos", fmtVector(active.ticks), "pos alvo", fmtVector(active.correctedPos), "tamanho alvo", fmtVector(active.correctedSize))
-		setStatus("Confirmando no servidor...")
-		commitSession(active)
-		checkFinal(active, 1)
+		local actionName = mode == "resize" and "Resize" or "Mover"
+		log("arrasto soltou, modo =", mode, "face =", tostring(face), describe(selected))
+		dragStart = nil
+		dragFace = nil
+		commitCurrent(actionName)
+		refreshHandles()
 	end)
 end
-local function startSession(container, filter, prevPos, prevSize, gamePos, gameSize)
-	graceSession = nil
-	local stored = blockState[container]
-	local gameStartPos = prevPos
-	local gameStartSize = prevSize
-	if stored and (stored.correctedPos - prevPos).Magnitude < 0.2 and (stored.correctedSize - prevSize).Magnitude < 0.2 then
-		gameStartPos = stored.gamePos
-		gameStartSize = stored.gameSize
-	end
-	local rotation = filter.CFrame.Rotation
-	local startParts = {}
-	for _, part in ipairs(partsOf(container)) do
-		local startSize = Vector3.new(
-			math.max(0.05, part.Size.X - (gameSize.X - prevSize.X)),
-			math.max(0.05, part.Size.Y - (gameSize.Y - prevSize.Y)),
-			math.max(0.05, part.Size.Z - (gameSize.Z - prevSize.Z))
-		)
-		table.insert(startParts, {
-			part = part,
-			cframe = CFrame.new(part.CFrame.Position - (gamePos - prevPos)) * part.CFrame.Rotation,
-			size = startSize,
-		})
-	end
-	local active = {
-		container = container,
-		filter = filter,
-		kind = "move",
-		startPos = prevPos,
-		startSize = prevSize,
-		gameStartPos = gameStartPos,
-		gameStartSize = gameStartSize,
-		rotation = rotation,
-		rotCF = CFrame.new(Vector3.zero) * rotation,
-		pivotOffset = pivotOf(container).Position - gamePos,
-		startParts = startParts,
-		ticks = Vector3.zero,
-		deltaSize = Vector3.zero,
-		shiftLocal = Vector3.zero,
-		dirLocal = Vector3.zero,
-		dirSet = {},
-		correctedPos = prevPos,
-		correctedSize = prevSize,
-		correctedCF = CFrame.new(prevPos + (pivotOf(container).Position - gamePos)) * rotation,
-		changed = false,
-	}
-	session = active
-	log("arrasto começou em", container:GetFullName(), "pos inicial", fmtVector(prevPos), "tamanho inicial", fmtVector(prevSize), "grade inicial", fmtVector(gameStartPos), fmtVector(gameStartSize))
-	setStatus("Arrastando: corrigindo para o passo escolhido...")
-	return active
-end
-local function processGameState(active, gamePos, gameSize)
-	local container = active.container
-	local filter = active.filter
-	if not container.Parent or not filter.Parent then
+connect(UserInputService.InputBegan, function(input, gameProcessed)
+	if UserInputService:GetFocusedTextBox() then
 		return
 	end
-	local sizeTicks = Vector3.new(
-		math.round((gameSize.X - active.gameStartSize.X) / gridStep),
-		math.round((gameSize.Y - active.gameStartSize.Y) / gridStep),
-		math.round((gameSize.Z - active.gameStartSize.Z) / gridStep)
-	)
-	if sizeTicks.Magnitude > 0 or active.kind == "resize" then
-		active.kind = "resize"
-		local centerLocalDelta = active.rotCF:VectorToObjectSpace(gamePos - active.gameStartPos)
-		local dir = active.dirLocal
-		local dirX, dirY, dirZ = dir.X, dir.Y, dir.Z
-		if sizeTicks.X ~= 0 and not active.dirSet.X then
-			dirX = signOf(centerLocalDelta.X)
-			active.dirSet.X = true
+	if input.UserInputType ~= Enum.UserInputType.Keyboard then
+		return
+	end
+	local key = input.KeyCode
+	if key == Enum.KeyCode.Five or key == Enum.KeyCode.KeypadFive then
+		setMode("resize")
+	elseif key == Enum.KeyCode.Six or key == Enum.KeyCode.KeypadSix then
+		setMode("move")
+	elseif key == Enum.KeyCode.One or key == Enum.KeyCode.Two or key == Enum.KeyCode.Three or key == Enum.KeyCode.Four or key == Enum.KeyCode.Escape then
+		if mode then
+			setMode(mode)
 		end
-		if sizeTicks.Y ~= 0 and not active.dirSet.Y then
-			dirY = signOf(centerLocalDelta.Y)
-			active.dirSet.Y = true
-		end
-		if sizeTicks.Z ~= 0 and not active.dirSet.Z then
-			dirZ = signOf(centerLocalDelta.Z)
-			active.dirSet.Z = true
-		end
-		active.dirLocal = Vector3.new(dirX, dirY, dirZ)
-		local wantedSize = active.startSize + sizeTicks * resizeStuds
-		local correctedSize = Vector3.new(
-			math.max(0.05, wantedSize.X),
-			math.max(0.05, wantedSize.Y),
-			math.max(0.05, wantedSize.Z)
-		)
-		local effectiveDelta = correctedSize - active.startSize
-		local shiftLocal = Vector3.new(
-			active.dirLocal.X * effectiveDelta.X / 2,
-			active.dirLocal.Y * effectiveDelta.Y / 2,
-			active.dirLocal.Z * effectiveDelta.Z / 2
-		)
-		local changedTicks = sizeTicks ~= active.ticks
-		active.ticks = sizeTicks
-		active.deltaSize = effectiveDelta
-		active.shiftLocal = shiftLocal
-		active.correctedSize = correctedSize
-		active.correctedPos = active.startPos + active.rotCF:VectorToWorldSpace(shiftLocal)
-		active.correctedCF = CFrame.new(active.correctedPos + active.pivotOffset) * active.rotation
-		active.changed = sizeTicks.Magnitude > 0
-		applyResizeLocal(active)
-		blockState[container] = {
-			gamePos = active.gameStartPos + active.rotCF:VectorToWorldSpace(Vector3.new(active.dirLocal.X * sizeTicks.X * gridStep / 2, active.dirLocal.Y * sizeTicks.Y * gridStep / 2, active.dirLocal.Z * sizeTicks.Z * gridStep / 2)),
-			gameSize = active.gameStartSize + sizeTicks * gridStep,
-			correctedPos = active.correctedPos,
-			correctedSize = active.correctedSize,
-		}
-		if changedTicks then
-			log("resize corrigido: saltos", fmtVector(sizeTicks), "passo", tostring(resizeStuds), "direção", fmtVector(active.dirLocal), "tamanho", fmtVector(active.correctedSize), "pos", fmtVector(active.correctedPos))
-		end
-	else
-		active.kind = "move"
-		local localGameDelta = active.rotCF:VectorToObjectSpace(gamePos - active.gameStartPos)
-		local ticks = Vector3.new(
-			math.round(localGameDelta.X / gridStep),
-			math.round(localGameDelta.Y / gridStep),
-			math.round(localGameDelta.Z / gridStep)
-		)
-		local changedTicks = ticks ~= active.ticks
-		active.ticks = ticks
-		active.deltaSize = Vector3.zero
-		active.shiftLocal = Vector3.zero
-		active.correctedSize = active.startSize
-		active.correctedPos = active.startPos + active.rotCF:VectorToWorldSpace(ticks * moveStuds)
-		active.correctedCF = CFrame.new(active.correctedPos + active.pivotOffset) * active.rotation
-		active.changed = ticks.Magnitude > 0
-		applyMoveLocal(container, active.correctedCF)
-		blockState[container] = {
-			gamePos = active.gameStartPos + active.rotCF:VectorToWorldSpace(ticks * gridStep),
-			gameSize = active.gameStartSize,
-			correctedPos = active.correctedPos,
-			correctedSize = active.correctedSize,
-		}
-		if changedTicks then
-			log("move corrigido: saltos", fmtVector(ticks), "passo", tostring(moveStuds), "pos", fmtVector(active.correctedPos))
-		end
-	end
-	lastKnown[filter] = {pos = filter.Position, size = filter.Size}
-end
-local function processEvent(event)
-	local container = event.container
-	local filter = event.filter
-	if not container.Parent or not filter.Parent then
+	elseif gameProcessed then
 		return
-	end
-	local active = session or graceSession
-	if active and active.container ~= container then
-		log("ignorando mudança de outra peça durante o arrasto:", container:GetFullName())
-		return
-	end
-	if not active then
-		active = startSession(container, filter, event.prevPos, event.prevSize, event.gamePos, event.gameSize)
-	end
-	processGameState(active, event.gamePos, event.gameSize)
-	if not mouseHeld and session == active then
-		session = nil
-		finalizeSession(active)
-	end
-end
-local function scheduleProcess()
-	if processScheduled then
-		return
-	end
-	processScheduled = true
-	task.spawn(function()
-		task.wait()
-		processScheduled = false
-		local event = pendingEvent
-		pendingEvent = nil
-		if event then
-			processEvent(event)
-		end
-	end)
-end
-local function onFilterChanged(filter)
-	local container = resolveContainer(filter)
-	if not container then
-		return
-	end
-	if correcting[container] then
-		return
-	end
-	local known = lastKnown[filter]
-	if not known then
-		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
-		return
-	end
-	if ignorePointer then
-		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
-		return
-	end
-	if not mouseHeld and not (graceSession and graceSession.container == container) then
-		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
-		blockState[container] = {gamePos = filter.Position, gameSize = filter.Size, correctedPos = filter.Position, correctedSize = filter.Size}
-		return
-	end
-	local current = session or graceSession
-	if current and current.container == container and (filter.Position - current.correctedPos).Magnitude < 0.02 and (filter.Size - current.correctedSize).Magnitude < 0.02 then
-		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
-		return
-	end
-	if (session or graceSession) and (session or graceSession).container ~= container then
-		lastKnown[filter] = {pos = filter.Position, size = filter.Size}
-		return
-	end
-	if pendingEvent and pendingEvent.container == container then
-		pendingEvent.gamePos = filter.Position
-		pendingEvent.gameSize = filter.Size
-	else
-		pendingEvent = {
-			container = container,
-			filter = filter,
-			prevPos = known.pos,
-			prevSize = known.size,
-			gamePos = filter.Position,
-			gameSize = filter.Size,
-		}
-	end
-	scheduleProcess()
-end
-local watchedCount = 0
-local function watchFilter(filter)
-	if watched[filter] then
-		return
-	end
-	watched[filter] = true
-	watchedCount = watchedCount + 1
-	lastKnown[filter] = {pos = filter.Position, size = filter.Size}
-	connect(filter:GetPropertyChangedSignal("Position"), function()
-		onFilterChanged(filter)
-	end)
-	connect(filter:GetPropertyChangedSignal("Size"), function()
-		onFilterChanged(filter)
-	end)
-end
-local function scanBuildModel(buildModel)
-	for _, object in ipairs(buildModel:GetDescendants()) do
-		if object.Name == "MouseFilterPart" and object:IsA("BasePart") then
-			watchFilter(object)
-		end
-	end
-end
-local function hookBuildModel(buildModel)
-	scanBuildModel(buildModel)
-	connect(buildModel.DescendantAdded, function(object)
-		if object.Name == "MouseFilterPart" and object:IsA("BasePart") then
-			task.defer(function()
-				if object.Parent then
-					watchFilter(object)
-				end
-			end)
-		end
-	end)
-	log("observando BuildModel, peças com MouseFilterPart:", tostring(watchedCount))
-end
-local buildModel = Workspace:FindFirstChild("BuildModel")
-if buildModel then
-	hookBuildModel(buildModel)
-else
-	log("BuildModel ainda não existe, aguardando aparecer")
-end
-connect(Workspace.ChildAdded, function(child)
-	if child.Name == "BuildModel" then
-		task.defer(function()
-			if child.Parent then
-				hookBuildModel(child)
-			end
-		end)
 	end
 end)
-connect(RunService.Heartbeat, function()
-	local active = session or graceSession
-	if not active then
-		return
-	end
-	if not mouseHeld and tick() > enforceUntil then
-		return
-	end
-	local filter = active.filter
-	if not filter or not filter.Parent or correcting[active.container] then
-		return
-	end
-	if (filter.Position - active.correctedPos).Magnitude > 0.02 or (filter.Size - active.correctedSize).Magnitude > 0.02 then
-		processGameState(active, filter.Position, filter.Size)
-	end
-end)
-local function pointerOverFrame(position)
-	local framePosition = frame.AbsolutePosition
-	local frameSize = frame.AbsoluteSize
-	return position.X >= framePosition.X and position.X <= framePosition.X + frameSize.X and position.Y >= framePosition.Y and position.Y <= framePosition.Y + frameSize.Y
-end
-connect(UserInputService.InputBegan, function(input)
-	if input.UserInputType ~= Enum.UserInputType.MouseButton1 and input.UserInputType ~= Enum.UserInputType.Touch then
-		return
-	end
-	if pointerOverFrame(input.Position) then
-		ignorePointer = true
-		mouseHeld = false
-	else
-		ignorePointer = false
-		mouseHeld = true
-		finalizeToken = finalizeToken + 1
-	end
-end)
-connect(UserInputService.InputEnded, function(input)
-	if input.UserInputType ~= Enum.UserInputType.MouseButton1 and input.UserInputType ~= Enum.UserInputType.Touch then
-		return
-	end
-	mouseHeld = false
-	ignorePointer = false
-	task.delay(0.05, function()
-		if session and not mouseHeld then
-			local finished = session
-			session = nil
-			finalizeSession(finished)
-		end
-	end)
-end)
-local dragging = false
-local dragStart = nil
+local draggingPanel = false
+local dragPanelStart = nil
 local frameStart = nil
 connect(title.InputBegan, function(input)
 	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
-		dragging = true
-		dragStart = input.Position
+		draggingPanel = true
+		dragPanelStart = input.Position
 		frameStart = frame.Position
 	end
 end)
 connect(UserInputService.InputChanged, function(input)
-	if not dragging then
+	if not draggingPanel then
 		return
 	end
 	if input.UserInputType ~= Enum.UserInputType.MouseMovement and input.UserInputType ~= Enum.UserInputType.Touch then
 		return
 	end
-	local delta = input.Position - dragStart
+	local delta = input.Position - dragPanelStart
 	frame.Position = UDim2.new(frameStart.X.Scale, frameStart.X.Offset + delta.X, frameStart.Y.Scale, frameStart.Y.Offset + delta.Y)
 end)
 connect(UserInputService.InputEnded, function(input)
 	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
-		dragging = false
+		draggingPanel = false
 	end
 end)
-local closeButton = makeButton(frame, "X", UDim2.fromOffset(34, 30), UDim2.fromOffset(266, 4), Color3.fromRGB(65, 35, 95))
-env.DevHubBuildModeTesteCleanup = function()
-	finalizeToken = finalizeToken + 1
-	session = nil
-	graceSession = nil
-	pendingEvent = nil
+local function cleanup()
+	if clickBound then
+		pcall(function()
+			ContextActionService:UnbindAction(clickActionName)
+		end)
+		clickBound = false
+	end
 	for _, connection in ipairs(connections) do
 		pcall(function()
 			connection:Disconnect()
 		end)
 	end
 	table.clear(connections)
-	if gui then
-		gui:Destroy()
+	if handles then
+		pcall(function()
+			handles:Destroy()
+		end)
 	end
+	pcall(function()
+		highlight:Destroy()
+	end)
+	pcall(function()
+		gui:Destroy()
+	end)
 end
-connect(closeButton.MouseButton1Click, function()
-	log("fechado pelo botão X")
-	env.DevHubBuildModeTesteCleanup()
-end)
-log("iniciado. CommitMove =", tostring(commitMove ~= nil), "CommitResize =", tostring(commitResize ~= nil), "mover =", tostring(moveStuds), "redimensionar =", tostring(resizeStuds))
-log("deixe 1 e 1, arraste com a ferramenta 6 e depois redimensione com a 5")
+env.DevHubBuildModeTesteCleanup = cleanup
+connect(closeButton.MouseButton1Click, cleanup)
+log("iniciado. CommitMove =", tostring(commitMove ~= nil), "CommitResize =", tostring(commitResize ~= nil), "Handles =", tostring(handles ~= nil))
+log("aperte 6 para mover ou 5 para redimensionar, clique numa peça e arraste as setas pela ponta")
