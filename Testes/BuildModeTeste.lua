@@ -5,7 +5,7 @@ local Workspace = game:GetService("Workspace")
 local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 local env = getgenv and getgenv() or _G
-for _, key in ipairs({"DevHubBuildModeTesteCleanup", "DevHubBuildModeDiagCleanup", "DevHubBuildModeDiag2Cleanup", "DevHubBuildModeDiag3Cleanup"}) do
+for _, key in ipairs({"DevHubBuildModeTesteCleanup", "DevHubBuildModeDiagCleanup", "DevHubBuildModeDiag2Cleanup", "DevHubBuildModeDiag3Cleanup", "DevHubBuildModeDiag4Cleanup"}) do
 	if env[key] then
 		pcall(env[key])
 	end
@@ -50,7 +50,7 @@ local functionsFolder = ReplicatedStorage:WaitForChild("Functions", 10)
 local commitMove = functionsFolder and functionsFolder:WaitForChild("CommitMove", 10) or nil
 local commitResize = functionsFolder and functionsFolder:WaitForChild("CommitResize", 10) or nil
 local gui = Instance.new("ScreenGui")
-gui.Name = "DevHubBuildModeDiag3"
+gui.Name = "DevHubBuildModeDiag4"
 gui.ResetOnSpawn = false
 gui.DisplayOrder = 50
 local parentGui = playerGui
@@ -61,7 +61,7 @@ pcall(function()
 end)
 gui.Parent = parentGui
 local highlight = Instance.new("SelectionBox")
-highlight.Name = "DevHubBuildModeDiag3Highlight"
+highlight.Name = "DevHubBuildModeDiag4Highlight"
 highlight.Color3 = Color3.fromRGB(150, 50, 255)
 highlight.LineThickness = 0.08
 highlight.SurfaceColor3 = Color3.fromRGB(150, 50, 255)
@@ -70,8 +70,8 @@ highlight.Parent = Workspace
 local frame = Instance.new("Frame")
 frame.Name = "MainFrame"
 frame.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
-frame.Size = UDim2.fromOffset(320, 372)
-frame.Position = UDim2.new(0.5, -160, 0.12, 0)
+frame.Size = UDim2.fromOffset(340, 452)
+frame.Position = UDim2.new(0.5, -170, 0.08, 0)
 frame.BorderSizePixel = 0
 frame.Parent = gui
 local corner = Instance.new("UICorner")
@@ -85,30 +85,30 @@ local title = Instance.new("TextLabel")
 title.BackgroundTransparency = 1
 title.Size = UDim2.new(1, 0, 0, 34)
 title.Position = UDim2.fromOffset(0, 2)
-title.Text = "Build Mode Diag 3"
+title.Text = "Build Mode Diag 4"
 title.TextColor3 = Color3.fromRGB(255, 255, 255)
 title.TextSize = 18
 title.Font = Enum.Font.GothamBold
 title.Parent = frame
 local info = Instance.new("TextLabel")
 info.BackgroundTransparency = 1
-info.Size = UDim2.new(1, -24, 0, 72)
+info.Size = UDim2.new(1, -24, 0, 66)
 info.Position = UDim2.fromOffset(12, 38)
-info.Text = "Selecione uma peça descartável. Cada clique em Mover ou Redimensionar tenta UM formato novo, sempre mirando o mesmo alvo fora da grade."
+info.Text = "Selecione uma peça descartável. Primeiro teste Mover +4.5 X (grade). Se mexer, o formato está certo e o servidor barra fora da grade."
 info.TextColor3 = Color3.fromRGB(220, 180, 255)
 info.TextSize = 13
 info.Font = Enum.Font.Gotham
 info.TextWrapped = true
 info.TextYAlignment = Enum.TextYAlignment.Top
 info.Parent = frame
-local function makeButton(text, y, color)
+local function makeButton(text, x, y, width, color)
 	local button = Instance.new("TextButton")
 	button.BackgroundColor3 = color or Color3.fromRGB(100, 40, 180)
-	button.Size = UDim2.fromOffset(284, 40)
-	button.Position = UDim2.fromOffset(18, y)
+	button.Size = UDim2.fromOffset(width, 40)
+	button.Position = UDim2.fromOffset(x, y)
 	button.Text = text
 	button.TextColor3 = Color3.fromRGB(255, 255, 255)
-	button.TextSize = 15
+	button.TextSize = 14
 	button.Font = Enum.Font.GothamBold
 	button.AutoButtonColor = true
 	button.Parent = frame
@@ -117,14 +117,17 @@ local function makeButton(text, y, color)
 	buttonCorner.Parent = button
 	return button
 end
-local selectButton = makeButton("Selecionar peça clicada", 116)
-local moveButton = makeButton("Mover +1 X (teste)", 164)
-local resizeButton = makeButton("Redimensionar +1 X (teste)", 212)
-local backButton = makeButton("Voltar", 260, Color3.fromRGB(65, 35, 95))
+local selectButton = makeButton("Selecionar peça clicada", 18, 108, 304)
+local moveGridButton = makeButton("Mover +4.5 X (grade)", 18, 156, 148)
+local moveOffButton = makeButton("Mover +1 X (fora)", 174, 156, 148)
+local moveHalfButton = makeButton("Mover +2.25 X", 18, 204, 148)
+local backButton = makeButton("Voltar", 174, 204, 148, Color3.fromRGB(65, 35, 95))
+local resizeGridButton = makeButton("Resize +4.5 X", 18, 252, 148)
+local resizeOffButton = makeButton("Resize +1 X", 174, 252, 148)
 local status = Instance.new("TextLabel")
 status.BackgroundTransparency = 1
-status.Size = UDim2.new(1, -24, 0, 54)
-status.Position = UDim2.fromOffset(12, 308)
+status.Size = UDim2.new(1, -24, 0, 132)
+status.Position = UDim2.fromOffset(12, 302)
 status.Text = "Abra o F9 e selecione uma peça descartável."
 status.TextColor3 = Color3.fromRGB(200, 150, 255)
 status.TextSize = 12
@@ -136,28 +139,15 @@ local arming = false
 local busy = false
 local selectedBlock = nil
 local selectedPart = nil
-local blockId = nil
-local blockIdLabel = nil
 local originalPosition = nil
 local originalSize = nil
 local originalCFrame = nil
-local moveTargetPosition = nil
-local moveTargetCFrame = nil
-local resizeTargetSize = nil
-local resizeTargetPosition = nil
-local resizeTargetCFrame = nil
-local moveAttempt = 0
 local resizeAttempt = 0
-local backMoveAttempt = 0
-local backResizeAttempt = 0
-local moveSuccessFormat = nil
-local resizeSuccessFormat = nil
 local function refreshInfo()
 	if not selectedPart then
 		return
 	end
-	local idText = blockIdLabel and (blockIdLabel .. "=" .. tostring(blockId)) or "sem id visível"
-	info.Text = "Bloco: " .. selectedBlock:GetFullName() .. "\nParte: " .. selectedPart.Name .. " | " .. idText .. "\nPosição: " .. fmtVector(selectedPart.Position) .. "\nTamanho: " .. fmtVector(selectedPart.Size)
+	info.Text = "Bloco: " .. selectedBlock:GetFullName() .. "\nParte: " .. selectedPart.Name .. "\nPosição: " .. fmtVector(selectedPart.Position) .. "\nTamanho: " .. fmtVector(selectedPart.Size)
 end
 local function stopWatching()
 	for _, connection in ipairs(watchConnections) do
@@ -166,38 +156,6 @@ local function stopWatching()
 		end)
 	end
 	table.clear(watchConnections)
-end
-local function findBlockId(block, part)
-	local candidates = {}
-	local function scanAttributes(object)
-		local ok, attributes = pcall(function()
-			return object:GetAttributes()
-		end)
-		if ok and attributes then
-			for name, value in pairs(attributes) do
-				local lower = string.lower(name)
-				print("[BuildModeDiag3] atributo " .. object.Name .. "." .. name .. " = " .. fmtValue(value))
-				if string.find(lower, "id", 1, true) or string.find(lower, "guid", 1, true) or string.find(lower, "uuid", 1, true) then
-					table.insert(candidates, {label = object.Name .. "@" .. name, value = value})
-				end
-			end
-		end
-	end
-	scanAttributes(block)
-	if part ~= block then
-		scanAttributes(part)
-	end
-	for _, child in ipairs(block:GetChildren()) do
-		print("[BuildModeDiag3] filho do bloco: " .. child.Name .. " (" .. child.ClassName .. ")")
-		local lower = string.lower(child.Name)
-		if (child:IsA("StringValue") or child:IsA("IntValue") or child:IsA("NumberValue")) and (string.find(lower, "id", 1, true) or string.find(lower, "guid", 1, true) or string.find(lower, "uuid", 1, true)) then
-			table.insert(candidates, {label = child.Name, value = child.Value})
-		end
-	end
-	if candidates[1] then
-		return candidates[1].value, candidates[1].label
-	end
-	return nil, nil
 end
 local function selectPart(clicked)
 	local block = clicked
@@ -219,31 +177,28 @@ local function selectPart(clicked)
 	stopWatching()
 	selectedBlock = block
 	selectedPart = part
-	blockId, blockIdLabel = findBlockId(block, part)
 	originalPosition = part.Position
 	originalSize = part.Size
 	originalCFrame = part.CFrame
-	moveTargetPosition = nil
-	moveTargetCFrame = nil
-	resizeTargetSize = nil
-	resizeTargetPosition = nil
-	resizeTargetCFrame = nil
-	moveAttempt = 0
 	resizeAttempt = 0
-	backMoveAttempt = 0
-	backResizeAttempt = 0
-	moveSuccessFormat = nil
-	resizeSuccessFormat = nil
 	highlight.Adornee = part
 	refreshInfo()
-	status.Text = "Peça selecionada. Clique em Mover +1 X uma vez e olhe o F9 e a peça."
-	print("[BuildModeDiag3] selecionado bloco=" .. block:GetFullName() .. " parte=" .. part:GetFullName())
-	print("[BuildModeDiag3] posição original=" .. fmtVector(originalPosition) .. " tamanho original=" .. fmtVector(originalSize) .. " id=" .. tostring(blockIdLabel) .. ":" .. tostring(blockId))
+	status.Text = "Peça selecionada. Clique em Mover +4.5 X (grade) uma vez e olhe o F9 e a peça."
+	print("[BuildModeDiag4] selecionado bloco=" .. block:GetFullName() .. " parte=" .. part:GetFullName())
+	print("[BuildModeDiag4] posição original=" .. fmtVector(originalPosition) .. " tamanho original=" .. fmtVector(originalSize))
+	local okAttrs, attributes = pcall(function()
+		return block:GetAttributes()
+	end)
+	if okAttrs and attributes then
+		for name, value in pairs(attributes) do
+			print("[BuildModeDiag4] atributo Block." .. name .. " = " .. fmtValue(value))
+		end
+	end
 	connect(watchConnections, part:GetPropertyChangedSignal("Position"), refreshInfo)
 	connect(watchConnections, part:GetPropertyChangedSignal("Size"), refreshInfo)
 	connect(watchConnections, part.AncestryChanged, function(_, newParent)
 		if not newParent then
-			print("[BuildModeDiag3] peça selecionada saiu do mapa")
+			print("[BuildModeDiag4] peça selecionada saiu do mapa")
 			status.Text = "A peça saiu do mapa. Selecione outra descartável."
 			highlight.Adornee = nil
 			selectedBlock = nil
@@ -252,241 +207,140 @@ local function selectPart(clicked)
 		end
 	end)
 end
-local function moveFormats(targetPosition, targetCFrame)
-	local formats = {
-		{name = "(block, cframe)", args = {selectedBlock, targetCFrame}},
-		{name = "(block, position)", args = {selectedBlock, targetPosition}},
-		{name = "(mouseFilterPart, cframe)", args = {selectedPart, targetCFrame}},
-		{name = "(mouseFilterPart, position)", args = {selectedPart, targetPosition}},
-		{name = "(cframe, block)", args = {targetCFrame, selectedBlock}},
-		{name = "({Block=block, CFrame=cframe})", args = {{Block = selectedBlock, CFrame = targetCFrame}}},
-	}
-	if blockId ~= nil then
-		table.insert(formats, 4, {name = "(blockId, cframe)", args = {blockId, targetCFrame}})
-		table.insert(formats, {name = "(blockId, position)", args = {blockId, targetPosition}})
-	end
-	return formats
-end
-local function resizeFormats(targetSize, targetPosition, targetCFrame)
-	local formats = {
-		{name = "(block, size, cframe)", args = {selectedBlock, targetSize, targetCFrame}},
-		{name = "(block, size, position)", args = {selectedBlock, targetSize, targetPosition}},
-		{name = "(block, cframe, size)", args = {selectedBlock, targetCFrame, targetSize}},
-		{name = "(mouseFilterPart, size, cframe)", args = {selectedPart, targetSize, targetCFrame}},
-		{name = "(block, size)", args = {selectedBlock, targetSize}},
-		{name = "({Block=block, Size=size, CFrame=cframe})", args = {{Block = selectedBlock, Size = targetSize, CFrame = targetCFrame}}},
-	}
-	if blockId ~= nil then
-		table.insert(formats, 4, {name = "(blockId, size, cframe)", args = {blockId, targetSize, targetCFrame}})
-	end
-	return formats
-end
-local function invokeOnce(remote, remoteName, format, attemptNumber, totalFormats)
-	print("[BuildModeDiag3] tentativa " .. tostring(attemptNumber) .. "/" .. tostring(totalFormats) .. " " .. remoteName .. ":InvokeServer" .. format.name)
-	for index, arg in ipairs(format.args) do
-		print("[BuildModeDiag3] arg" .. tostring(index) .. " = " .. fmtValue(arg))
+local function invokePrint(remote, label, args)
+	print("[BuildModeDiag4] chamando " .. label)
+	for index, arg in ipairs(args) do
+		print("[BuildModeDiag4] arg" .. tostring(index) .. " = " .. fmtValue(arg))
 	end
 	local results = {pcall(function()
-		return remote:InvokeServer(table.unpack(format.args))
+		return remote:InvokeServer(table.unpack(args))
 	end)}
 	local ok = table.remove(results, 1)
 	if ok then
 		if #results == 0 then
-			print("[BuildModeDiag3] resposta: sem retorno")
+			print("[BuildModeDiag4] resposta: sem retorno")
 		else
 			for index, value in ipairs(results) do
-				print("[BuildModeDiag3] resposta" .. tostring(index) .. " = " .. fmtValue(value))
+				print("[BuildModeDiag4] resposta" .. tostring(index) .. " = " .. fmtValue(value))
 			end
 		end
 	else
-		print("[BuildModeDiag3] erro: " .. tostring(results[1]))
+		print("[BuildModeDiag4] erro: " .. tostring(results[1]))
 	end
 	return ok
 end
 local function nearVector(a, b, tolerance)
 	return (a - b).Magnitude <= tolerance
 end
-local function tryMove()
+local function ready(remote, remoteName)
 	if busy then
-		return
+		return false
 	end
 	if not selectedPart then
 		status.Text = "Selecione uma peça descartável primeiro."
+		return false
+	end
+	if not remote then
+		status.Text = "Não achei " .. remoteName .. " em ReplicatedStorage.Functions."
+		print("[BuildModeDiag4] " .. remoteName .. " não encontrado")
+		return false
+	end
+	return true
+end
+local function tryMove(deltaX, label)
+	if not ready(commitMove, "CommitMove") then
 		return
 	end
-	if not commitMove then
-		status.Text = "Não achei CommitMove em ReplicatedStorage.Functions."
-		print("[BuildModeDiag3] CommitMove não encontrado")
-		return
-	end
-	if moveSuccessFormat then
-		status.Text = "Mover já deu certo com " .. moveSuccessFormat .. ". Use Voltar ou selecione outra peça."
-		print("[BuildModeDiag3] mover já confirmado, não vou repetir")
-		return
-	end
-	if not moveTargetPosition then
-		moveTargetPosition = originalPosition + Vector3.new(1, 0, 0)
-		moveTargetCFrame = CFrame.new(moveTargetPosition) * originalCFrame.Rotation
-		print("[BuildModeDiag3] alvo fixo de mover=" .. fmtVector(moveTargetPosition) .. " (original + 1 X, fora da grade)")
-	end
-	local formats = moveFormats(moveTargetPosition, moveTargetCFrame)
-	if moveAttempt >= #formats then
-		status.Text = "Acabaram os formatos de mover. Manda foto do F9."
-		print("[BuildModeDiag3] acabaram os formatos de mover")
-		return
-	end
-	moveAttempt = moveAttempt + 1
-	local format = formats[moveAttempt]
+	local beforePosition = selectedPart.Position
+	local targetPosition = beforePosition + Vector3.new(deltaX, 0, 0)
+	local targetCFrame = CFrame.new(targetPosition) * selectedPart.CFrame.Rotation
 	busy = true
-	status.Text = "Tentando mover, formato " .. tostring(moveAttempt) .. "/" .. tostring(#formats) .. ": " .. format.name
+	status.Text = label .. ": alvo " .. fmtVector(targetPosition)
+	print("[BuildModeDiag4] " .. label .. " antes=" .. fmtVector(beforePosition) .. " alvo=" .. fmtVector(targetPosition))
 	task.spawn(function()
-		local before = selectedPart.Position
-		invokeOnce(commitMove, "CommitMove", format, moveAttempt, #formats)
+		invokePrint(commitMove, "CommitMove(block, cframe)", {selectedBlock, targetCFrame})
 		task.wait(0.5)
 		busy = false
 		if not selectedPart then
 			return
 		end
 		refreshInfo()
-		print("[BuildModeDiag3] depois de mover: posição=" .. fmtVector(selectedPart.Position) .. " alvo=" .. fmtVector(moveTargetPosition))
-		if nearVector(selectedPart.Position, moveTargetPosition, 0.1) then
-			moveSuccessFormat = format.name
-			status.Text = "SUCESSO aparente mover: " .. format.name .. "\nManda foto do F9 e da peça. Não clique em Mover de novo."
-			print("[BuildModeDiag3] SUCESSO aparente mover com " .. format.name)
-		elseif nearVector(selectedPart.Position, before, 0.01) then
-			status.Text = "Formato " .. tostring(moveAttempt) .. " não mexeu. Clique em Mover de novo para o próximo formato."
-			print("[BuildModeDiag3] sem mudança de posição neste formato")
+		print("[BuildModeDiag4] depois de " .. label .. ": posição=" .. fmtVector(selectedPart.Position) .. " alvo=" .. fmtVector(targetPosition))
+		if nearVector(selectedPart.Position, targetPosition, 0.1) then
+			status.Text = label .. " FUNCIONOU: parou no alvo. Manda foto do F9."
+			print("[BuildModeDiag4] " .. label .. " FUNCIONOU")
+		elseif nearVector(selectedPart.Position, beforePosition, 0.01) then
+			status.Text = label .. " não mexeu. Manda foto do F9."
+			print("[BuildModeDiag4] " .. label .. " sem mudança de posição")
 		else
-			status.Text = "A peça mexeu, mas não parou no alvo de +1. Não clique em Mover de novo; manda foto do F9."
-			print("[BuildModeDiag3] mexeu fora do alvo, parando para não duplicar")
-			moveSuccessFormat = "mexeu fora do alvo: " .. format.name
+			status.Text = label .. " mexeu fora do alvo: " .. fmtVector(selectedPart.Position) .. ". Manda foto do F9."
+			print("[BuildModeDiag4] " .. label .. " mexeu fora do alvo")
 		end
 	end)
 end
-local function tryResize()
-	if busy then
+local function resizeFormats(targetSize, targetCFrame)
+	return {
+		{name = "(block, cframe, size)", args = {selectedBlock, targetCFrame, targetSize}},
+		{name = "(block, size)", args = {selectedBlock, targetSize}},
+		{name = "(block, size, cframe)", args = {selectedBlock, targetSize, targetCFrame}},
+		{name = "(block, cframe)", args = {selectedBlock, targetCFrame}},
+	}
+end
+local function tryResize(deltaX, label)
+	if not ready(commitResize, "CommitResize") then
 		return
 	end
-	if not selectedPart then
-		status.Text = "Selecione uma peça descartável primeiro."
-		return
-	end
-	if not commitResize then
-		status.Text = "Não achei CommitResize em ReplicatedStorage.Functions."
-		print("[BuildModeDiag3] CommitResize não encontrado")
-		return
-	end
-	if resizeSuccessFormat then
-		status.Text = "Redimensionar já deu certo com " .. resizeSuccessFormat .. ". Use Voltar ou selecione outra peça."
-		print("[BuildModeDiag3] redimensionar já confirmado, não vou repetir")
-		return
-	end
-	if not resizeTargetSize then
-		resizeTargetSize = originalSize + Vector3.new(1, 0, 0)
-		resizeTargetPosition = originalPosition + Vector3.new(0.5, 0, 0)
-		resizeTargetCFrame = CFrame.new(resizeTargetPosition) * originalCFrame.Rotation
-		print("[BuildModeDiag3] alvo fixo de redimensionar tamanho=" .. fmtVector(resizeTargetSize) .. " centro=" .. fmtVector(resizeTargetPosition))
-	end
-	local formats = resizeFormats(resizeTargetSize, resizeTargetPosition, resizeTargetCFrame)
-	if resizeAttempt >= #formats then
-		status.Text = "Acabaram os formatos de redimensionar. Manda foto do F9."
-		print("[BuildModeDiag3] acabaram os formatos de redimensionar")
-		return
-	end
+	local beforePosition = selectedPart.Position
+	local beforeSize = selectedPart.Size
+	local targetSize = beforeSize + Vector3.new(deltaX, 0, 0)
+	local centerOffset = selectedPart.CFrame.Rotation * Vector3.new(deltaX / 2, 0, 0)
+	local targetPosition = beforePosition + centerOffset
+	local targetCFrame = CFrame.new(targetPosition) * selectedPart.CFrame.Rotation
+	local formats = resizeFormats(targetSize, targetCFrame)
 	resizeAttempt = resizeAttempt + 1
+	if resizeAttempt > #formats then
+		resizeAttempt = 1
+	end
 	local format = formats[resizeAttempt]
 	busy = true
-	status.Text = "Tentando redimensionar, formato " .. tostring(resizeAttempt) .. "/" .. tostring(#formats) .. ": " .. format.name
+	status.Text = label .. " formato " .. tostring(resizeAttempt) .. "/" .. tostring(#formats) .. " " .. format.name .. "\nalvo tamanho " .. fmtVector(targetSize) .. " centro " .. fmtVector(targetPosition)
+	print("[BuildModeDiag4] " .. label .. " tentativa formato " .. tostring(resizeAttempt) .. "/" .. tostring(#formats) .. " " .. format.name)
+	print("[BuildModeDiag4] antes posição=" .. fmtVector(beforePosition) .. " tamanho=" .. fmtVector(beforeSize) .. " alvo tamanho=" .. fmtVector(targetSize) .. " alvo centro=" .. fmtVector(targetPosition))
 	task.spawn(function()
-		local beforeSize = selectedPart.Size
-		invokeOnce(commitResize, "CommitResize", format, resizeAttempt, #formats)
+		invokePrint(commitResize, "CommitResize" .. format.name, format.args)
 		task.wait(0.5)
 		busy = false
 		if not selectedPart then
 			return
 		end
 		refreshInfo()
-		print("[BuildModeDiag3] depois de redimensionar: tamanho=" .. fmtVector(selectedPart.Size) .. " posição=" .. fmtVector(selectedPart.Position) .. " alvo tamanho=" .. fmtVector(resizeTargetSize) .. " alvo centro=" .. fmtVector(resizeTargetPosition))
-		if nearVector(selectedPart.Size, resizeTargetSize, 0.1) and nearVector(selectedPart.Position, resizeTargetPosition, 0.1) then
-			resizeSuccessFormat = format.name
-			status.Text = "SUCESSO aparente redimensionar: " .. format.name .. "\nManda foto do F9 e da peça."
-			print("[BuildModeDiag3] SUCESSO aparente redimensionar com " .. format.name)
+		print("[BuildModeDiag4] depois de " .. label .. ": posição=" .. fmtVector(selectedPart.Position) .. " tamanho=" .. fmtVector(selectedPart.Size) .. " alvo tamanho=" .. fmtVector(targetSize) .. " alvo centro=" .. fmtVector(targetPosition))
+		if nearVector(selectedPart.Size, targetSize, 0.1) and nearVector(selectedPart.Position, targetPosition, 0.1) then
+			status.Text = label .. " FUNCIONOU com " .. format.name .. ". Manda foto do F9."
+			print("[BuildModeDiag4] " .. label .. " FUNCIONOU com " .. format.name)
 		elseif nearVector(selectedPart.Size, beforeSize, 0.01) then
-			status.Text = "Formato " .. tostring(resizeAttempt) .. " não mudou o tamanho. Clique em Redimensionar de novo para o próximo."
-			print("[BuildModeDiag3] sem mudança de tamanho neste formato")
+			status.Text = label .. " formato " .. tostring(resizeAttempt) .. " não mudou o tamanho. Clique de novo para o próximo formato."
+			print("[BuildModeDiag4] " .. label .. " sem mudança de tamanho neste formato")
 		else
-			status.Text = "O tamanho mudou fora do alvo. Não clique de novo; manda foto do F9."
-			print("[BuildModeDiag3] tamanho mudou fora do alvo, parando para não duplicar")
-			resizeSuccessFormat = "mudou fora do alvo: " .. format.name
+			status.Text = label .. " mudou fora do alvo: tamanho " .. fmtVector(selectedPart.Size) .. ". Manda foto do F9."
+			print("[BuildModeDiag4] " .. label .. " mudou fora do alvo")
 		end
 	end)
 end
 local function tryBack()
-	if busy then
-		return
-	end
-	if not selectedPart then
-		status.Text = "Selecione uma peça descartável primeiro."
-		return
-	end
-	local positionOff = not nearVector(selectedPart.Position, originalPosition, 0.1)
-	local sizeOff = not nearVector(selectedPart.Size, originalSize, 0.1)
-	if not positionOff and not sizeOff then
-		moveTargetPosition = nil
-		resizeTargetSize = nil
-		moveAttempt = 0
-		resizeAttempt = 0
-		moveSuccessFormat = nil
-		resizeSuccessFormat = nil
-		status.Text = "Já está na posição e tamanho originais."
-		print("[BuildModeDiag3] voltar: já está no original")
+	if not ready(commitMove, "CommitMove") then
 		return
 	end
 	busy = true
+	status.Text = "Voltando para posição " .. fmtVector(originalPosition) .. " tamanho " .. fmtVector(originalSize)
+	print("[BuildModeDiag4] voltar antes posição=" .. fmtVector(selectedPart.Position) .. " tamanho=" .. fmtVector(selectedPart.Size) .. " original posição=" .. fmtVector(originalPosition) .. " tamanho=" .. fmtVector(originalSize))
 	task.spawn(function()
-		if sizeOff and commitResize then
-			local formats = resizeFormats(originalSize, originalPosition, originalCFrame)
-			local format = nil
-			if resizeSuccessFormat then
-				for _, candidate in ipairs(formats) do
-					if candidate.name == resizeSuccessFormat then
-						format = candidate
-						break
-					end
-				end
-			end
-			if not format then
-				backResizeAttempt = backResizeAttempt + 1
-				if backResizeAttempt > #formats then
-					backResizeAttempt = 1
-				end
-				format = formats[backResizeAttempt]
-			end
-			status.Text = "Voltando tamanho com " .. format.name
-			print("[BuildModeDiag3] voltar tamanho para " .. fmtVector(originalSize) .. " centro " .. fmtVector(originalPosition))
-			invokeOnce(commitResize, "CommitResize", format, backResizeAttempt, #formats)
+		if commitResize and not nearVector(selectedPart.Size, originalSize, 0.01) then
+			invokePrint(commitResize, "CommitResize(block, cframe, size) voltar", {selectedBlock, originalCFrame, originalSize})
 			task.wait(0.5)
-		elseif positionOff and commitMove then
-			local formats = moveFormats(originalPosition, originalCFrame)
-			local format = nil
-			if moveSuccessFormat then
-				for _, candidate in ipairs(formats) do
-					if candidate.name == moveSuccessFormat then
-						format = candidate
-						break
-					end
-				end
-			end
-			if not format then
-				backMoveAttempt = backMoveAttempt + 1
-				if backMoveAttempt > #formats then
-					backMoveAttempt = 1
-				end
-				format = formats[backMoveAttempt]
-			end
-			status.Text = "Voltando posição com " .. format.name
-			print("[BuildModeDiag3] voltar posição para " .. fmtVector(originalPosition))
-			invokeOnce(commitMove, "CommitMove", format, backMoveAttempt, #formats)
+		end
+		if selectedPart and not nearVector(selectedPart.Position, originalPosition, 0.01) then
+			invokePrint(commitMove, "CommitMove(block, cframe) voltar", {selectedBlock, originalCFrame})
 			task.wait(0.5)
 		end
 		busy = false
@@ -494,24 +348,13 @@ local function tryBack()
 			return
 		end
 		refreshInfo()
-		print("[BuildModeDiag3] depois de voltar: posição=" .. fmtVector(selectedPart.Position) .. " tamanho=" .. fmtVector(selectedPart.Size))
+		print("[BuildModeDiag4] depois de voltar: posição=" .. fmtVector(selectedPart.Position) .. " tamanho=" .. fmtVector(selectedPart.Size))
 		if nearVector(selectedPart.Position, originalPosition, 0.1) and nearVector(selectedPart.Size, originalSize, 0.1) then
-			moveTargetPosition = nil
-			moveTargetCFrame = nil
-			resizeTargetSize = nil
-			resizeTargetPosition = nil
-			resizeTargetCFrame = nil
-			moveAttempt = 0
-			resizeAttempt = 0
-			backMoveAttempt = 0
-			backResizeAttempt = 0
-			moveSuccessFormat = nil
-			resizeSuccessFormat = nil
-			status.Text = "Voltou ao original. Pode testar de novo ou selecionar outra peça."
-			print("[BuildModeDiag3] voltou ao original")
+			status.Text = "Voltou ao original."
+			print("[BuildModeDiag4] voltou ao original")
 		else
-			status.Text = "Ainda não voltou tudo. Clique em Voltar de novo e olhe o F9."
-			print("[BuildModeDiag3] ainda fora do original depois de voltar")
+			status.Text = "Ainda fora do original. Manda foto do F9."
+			print("[BuildModeDiag4] ainda fora do original depois de voltar")
 		end
 	end)
 end
@@ -519,10 +362,23 @@ connect(connections, selectButton.MouseButton1Click, function()
 	arming = true
 	selectButton.Text = "Agora clique numa peça..."
 	status.Text = "Clique numa peça descartável do mapa."
-	print("[BuildModeDiag3] aguardando clique numa peça descartável")
+	print("[BuildModeDiag4] aguardando clique numa peça descartável")
 end)
-connect(connections, moveButton.MouseButton1Click, tryMove)
-connect(connections, resizeButton.MouseButton1Click, tryResize)
+connect(connections, moveGridButton.MouseButton1Click, function()
+	tryMove(4.5, "Mover +4.5 X (grade)")
+end)
+connect(connections, moveOffButton.MouseButton1Click, function()
+	tryMove(1, "Mover +1 X (fora)")
+end)
+connect(connections, moveHalfButton.MouseButton1Click, function()
+	tryMove(2.25, "Mover +2.25 X")
+end)
+connect(connections, resizeGridButton.MouseButton1Click, function()
+	tryResize(4.5, "Resize +4.5 X")
+end)
+connect(connections, resizeOffButton.MouseButton1Click, function()
+	tryResize(1, "Resize +1 X")
+end)
 connect(connections, backButton.MouseButton1Click, tryBack)
 connect(connections, UserInputService.InputBegan, function(input, gameProcessed)
 	if not arming or gameProcessed then
@@ -550,7 +406,7 @@ connect(connections, UserInputService.InputBegan, function(input, gameProcessed)
 		selectPart(result.Instance)
 	else
 		status.Text = "Não pegou nenhuma peça. Tente de novo."
-		print("[BuildModeDiag3] clique não pegou peça")
+		print("[BuildModeDiag4] clique não pegou peça")
 	end
 end)
 local dragging = false
@@ -578,7 +434,7 @@ connect(connections, UserInputService.InputEnded, function(input)
 		dragging = false
 	end
 end)
-env.DevHubBuildModeDiag3Cleanup = function()
+env.DevHubBuildModeDiag4Cleanup = function()
 	stopWatching()
 	for _, connection in ipairs(connections) do
 		pcall(function()
@@ -593,5 +449,5 @@ env.DevHubBuildModeDiag3Cleanup = function()
 		highlight:Destroy()
 	end
 end
-print("[BuildModeDiag3] iniciado CommitMove=" .. tostring(commitMove and commitMove:GetFullName() or "não achei") .. " CommitResize=" .. tostring(commitResize and commitResize:GetFullName() or "não achei"))
-print("[BuildModeDiag3] selecione uma peça descartável, clique Mover +1 X uma vez por formato e olhe o F9")
+print("[BuildModeDiag4] iniciado CommitMove=" .. tostring(commitMove and commitMove:GetFullName() or "não achei") .. " CommitResize=" .. tostring(commitResize and commitResize:GetFullName() or "não achei"))
+print("[BuildModeDiag4] selecione uma peça descartável e clique Mover +4.5 X (grade) primeiro")
