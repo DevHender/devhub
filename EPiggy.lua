@@ -237,7 +237,6 @@ if isMobileMode then
 	end)
 end
 
-
 local UIListLayout = Instance.new("UIListLayout")
 UIListLayout.Parent = ButtonsParent
 UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
@@ -368,7 +367,6 @@ if isMobileMode then
 	end)
 end
 
-
 local ItemESPBtn = Instance.new("TextButton")
 ItemESPBtn.Size = UDim2.new(0, 65, 0, 25)
 ItemESPBtn.Position = UDim2.new(1, -150, 0, 7)
@@ -451,7 +449,6 @@ trackConn(UserInputService.InputEnded:Connect(function(input)
 		itemIsDraggingResize = false
 	end
 end))
-
 
 local itemColors = {
 	["red"] = Color3.fromRGB(255, 0, 0), ["green"] = Color3.fromRGB(0, 255, 0),
@@ -820,7 +817,6 @@ local function loadItems()
 	local itemsFound = 0
 	local itemCounts = {}
 	local scannedSinceYield = 0
-	local itemsSinceYield = 0
 
 	for _, obj in ipairs(Workspace:GetDescendants()) do
 		if obj.Name == "ItemPickupScript" and obj.Parent then
@@ -842,7 +838,6 @@ local function loadItems()
 				end
 
 				applyESP(visualPart, internalName)
-				itemsSinceYield = itemsSinceYield + 1
 
 				local ItemBtn = Instance.new("TextButton")
 				ItemBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
@@ -909,9 +904,8 @@ local function loadItems()
 			end
 		end
 		scannedSinceYield = scannedSinceYield + 1
-		if scannedSinceYield >= 1200 or itemsSinceYield >= 5 then
+		if scannedSinceYield >= 800 then
 			scannedSinceYield = 0
-			itemsSinceYield = 0
 			task.wait(0.03)
 			if generation ~= loadItemsGeneration or not ScreenGui.Parent then return end
 		end
@@ -1006,16 +1000,10 @@ local function toggleButton(id)
 						end
 					end)
 				end))
-				local scannedSinceYield = 0
 				for _, obj in ipairs(folder:GetDescendants()) do
+					if not states.BotESP then return end
 					if obj:IsA("Model") then
 						checkAndApply(obj)
-					end
-					scannedSinceYield = scannedSinceYield + 1
-					if scannedSinceYield >= 80 then
-						scannedSinceYield = 0
-						task.wait(0.03)
-						if not states.BotESP then return end
 					end
 				end
 			end
@@ -1211,19 +1199,3 @@ end
 createButton("BotESP", "Bot ESP", 1)
 createButton("ItemAutoTP", "Item Auto TP", 2)
 createButton("BotTP", "Bot TP", 3)
-
-task.spawn(function()
-	local botoes = {}
-	for _, obj in ipairs(ScreenGui:GetDescendants()) do
-		if obj:IsA("TextButton") and obj.Active then
-			table.insert(botoes, obj)
-			obj.Active = false
-		end
-	end
-	task.wait(2.5)
-	for _, btn in ipairs(botoes) do
-		if btn.Parent then
-			btn.Active = true
-		end
-	end
-end)

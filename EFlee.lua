@@ -174,9 +174,8 @@ local isSpectatingBeast = false
 local trackedComputers = {}
 local trackedPods = {}
 local toggleUIElements = {}
-local carregando = true
-local botoesCarregamento = {}
 local playersConfigurados = {}
+local iniciarESPRef = nil
 
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name = "MiniHub_Hender"
@@ -362,7 +361,7 @@ local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection
 local function updateToggleVisuals()
 	for id, ui in pairs(toggleUIElements) do
 		local isMaster = (id == "ESP")
-		local isLocked = carregando or ((not isMaster) and (not masterESP))
+		local isLocked = (not isMaster) and (not masterESP)
 		local savedState = isMaster and masterESP or subStates[id]
 
 		local targetKnobPos = savedState and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
@@ -408,8 +407,6 @@ local function createSwitchRow(id, labelText, order)
 	Row.BorderSizePixel = 0
 	Row.Text = ""
 	Row.AutoButtonColor = false
-	Row.Active = false
-	table.insert(botoesCarregamento, Row)
 	Row.LayoutOrder = order
 	Row.Parent = MainFrame
 
@@ -465,9 +462,9 @@ local function createSwitchRow(id, labelText, order)
 	}
 
 	hook(Row.MouseButton1Click, function()
-		if carregando then return end
 		if id == "ESP" then
 			masterESP = not masterESP
+			if masterESP and iniciarESPRef then iniciarESPRef() end
 		else
 			if not masterESP then return end
 			subStates[id] = not subStates[id]
@@ -592,7 +589,6 @@ local function stopSpectating()
 end
 
 local function toggleSpectateBeast()
-	if carregando then return end
 	if isSpectatingBeast then
 		stopSpectating()
 	else
@@ -627,10 +623,6 @@ if isMobileMode then
 	btnToggleSpectate.Parent = spectateContainer
 	styleFloatingButton(btnToggleSpectate, "Spectate")
 	btnToggleSpectate.TextSize = 15
-	btnToggleSpectate.Active = false
-	btnToggleSpectate.BackgroundColor3 = Color3.fromRGB(25, 22, 30)
-	btnToggleSpectate.TextColor3 = Color3.fromRGB(100, 95, 110)
-	table.insert(botoesCarregamento, btnToggleSpectate)
 
 	attachSharedDrag(spectateContainer, {btnToggleSpectate}, {toggleSpectateBeast})
 end
@@ -833,60 +825,49 @@ local function setupObjectESP(obj)
 	end
 end
 
-local function liberarBotoes()
-	carregando = false
-	for _, btn in ipairs(botoesCarregamento) do
-		btn.Active = true
+local espInicializado = false
+local iniciarESP = nil
+
+iniciarESP = function()
+	if espInicializado or not sessionAlive then return end
+	espInicializado = true
+	hook(Players.PlayerAdded, setupPlayerESP)
+	hook(Workspace.DescendantAdded, function(obj)
+		if (obj.Name == "ComputerTable" or obj.Name == "FreezePod") and obj:IsA("Model") then
+			task.spawn(function()
+				task.wait(0.5)
+				if sessionAlive then
+					setupObjectESP(obj)
+				end
+			end)
+		end
+	end)
+	for _, player in ipairs(Players:GetPlayers()) do
+		setupPlayerESP(player)
 	end
-	pcall(updateToggleVisuals)
-	pcall(updateSpectateBtnVisual)
+	task.spawn(function()
+		local descendants = Workspace:GetDescendants()
+		local checked = 0
+		for _, obj in ipairs(descendants) do
+			if not sessionAlive then return end
+			if (obj.Name == "ComputerTable" or obj.Name == "FreezePod") and obj:IsA("Model") then
+				task.spawn(setupObjectESP, obj)
+			end
+			checked = checked + 1
+			if checked >= 400 then
+				checked = 0
+				task.wait(0.03)
+			end
+		end
+	end)
 end
 
+iniciarESPRef = iniciarESP
+
 task.spawn(function()
-	local etapas = {
-		function()
-			hook(Players.PlayerAdded, setupPlayerESP)
-			hook(Workspace.DescendantAdded, function(obj)
-				if (obj.Name == "ComputerTable" or obj.Name == "FreezePod") and obj:IsA("Model") then
-					task.spawn(function()
-						task.wait(0.5)
-						if sessionAlive then
-							setupObjectESP(obj)
-						end
-					end)
-				end
-			end)
-		end,
-		function()
-			for _, player in ipairs(Players:GetPlayers()) do
-				setupPlayerESP(player)
-			end
-		end,
-		function()
-			task.spawn(function()
-				local descendants = Workspace:GetDescendants()
-				local checked = 0
-				for _, obj in ipairs(descendants) do
-					if not sessionAlive then return end
-					if (obj.Name == "ComputerTable" or obj.Name == "FreezePod") and obj:IsA("Model") then
-						task.spawn(setupObjectESP, obj)
-					end
-					checked = checked + 1
-					if checked >= 400 then
-						checked = 0
-						task.wait(0.03)
-					end
-				end
-			end)
-		end,
-	}
-	for _, etapa in ipairs(etapas) do
-		if not sessionAlive then return end
-		pcall(etapa)
-		task.wait(0.7)
-	end
-	if sessionAlive then
-		liberarBotoes()
+	task.wait(2.5)
+	if sessionAlive and masterESP then
+		iniciarESP()
 	end
 end)
 

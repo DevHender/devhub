@@ -16,7 +16,6 @@ end
 
 local GlobalConnections = {}
 local sessaoAtiva = true
-local carregando = true
 
 local function trackConn(conn)
     if conn then
@@ -147,7 +146,6 @@ local function atualizarStatsVisibilidade()
 end
 
 local function updateGoldSwitchVisuals()
-    if carregando then return end
     if not goldBlockAtivo then
         TweenService:Create(switchBtnGold, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(25, 15, 35)}):Play()
         TweenService:Create(switchKnobGold, TweenInfo.new(0.2), {Position = UDim2.new(0, 2, 0.5, 0), BackgroundColor3 = Color3.fromRGB(100, 100, 100)}):Play()
@@ -161,19 +159,8 @@ end
 
 updateGoldSwitchVisuals()
 atualizarStatsVisibilidade()
-switchBtn.Active, switchBtnGold.Active, startBtn.Active = false, false, false
-switchBtn.BackgroundColor3 = Color3.fromRGB(65, 60, 75)
-switchKnob.BackgroundColor3 = Color3.fromRGB(155, 150, 165)
-switchLabel.TextColor3 = Color3.fromRGB(100, 95, 110)
-switchBtnGold.BackgroundColor3 = Color3.fromRGB(65, 60, 75)
-switchKnobGold.BackgroundColor3 = Color3.fromRGB(155, 150, 165)
-switchLabelGold.TextColor3 = Color3.fromRGB(100, 95, 110)
-startBtn.BackgroundColor3 = Color3.fromRGB(25, 22, 30)
-startBtn.TextColor3 = Color3.fromRGB(100, 95, 110)
-startBtn.Text = "CARREGANDO..."
 
 trackConn(switchBtn.MouseButton1Click:Connect(function()
-    if carregando then return end
     goldBlockAtivo = not goldBlockAtivo
     TweenService:Create(switchBtn, TweenInfo.new(0.2), {BackgroundColor3 = goldBlockAtivo and Color3.fromRGB(150, 50, 255) or Color3.fromRGB(35, 20, 50)}):Play()
     TweenService:Create(switchKnob, TweenInfo.new(0.2), {Position = goldBlockAtivo and UDim2.new(1, -22, 0.5, 0) or UDim2.new(0, 2, 0.5, 0)}):Play()
@@ -183,7 +170,7 @@ trackConn(switchBtn.MouseButton1Click:Connect(function()
 end))
 
 trackConn(switchBtnGold.MouseButton1Click:Connect(function()
-    if carregando or not goldBlockAtivo then return end
+    if not goldBlockAtivo then return end
     modoGoldAtivo = not modoGoldAtivo
     updateGoldSwitchVisuals()
 end))
@@ -320,7 +307,6 @@ local function desligarAutoFarm()
 end
 
 trackConn(startBtn.MouseButton1Click:Connect(function()
-    if carregando then return end
     autoFarmAtivo = not autoFarmAtivo
     if not autoFarmAtivo then return desligarAutoFarm() end
 
@@ -485,39 +471,5 @@ if getgenv then
 end
 _G.EBoatCleanup = cleanupAll
 
-local function liberarBotoes()
-    carregando = false
-    switchBtn.Active, switchBtnGold.Active, startBtn.Active = true, true, true
-    switchBtn.BackgroundColor3 = goldBlockAtivo and Color3.fromRGB(150, 50, 255) or Color3.fromRGB(35, 20, 50)
-    switchKnob.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-    switchLabel.TextColor3 = Color3.fromRGB(220, 180, 255)
-    pcall(updateGoldSwitchVisuals)
-    if not autoFarmAtivo then
-        startBtn.Text = "AUTO FARM: OFF"
-        startBtn.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
-        startBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
-    end
-end
 
-task.spawn(function()
-    local etapas = {
-        function()
-            tornarArrastavel(frame)
-        end,
-        function()
-            atualizarStatsVisibilidade()
-            atualizarTextosStats()
-        end,
-        function()
-            getGoldSeguro()
-        end
-    }
-    for _, etapa in ipairs(etapas) do
-        if not sessaoAtiva then return end
-        pcall(etapa)
-        task.wait(0.7)
-    end
-    if sessaoAtiva then
-        liberarBotoes()
-    end
-end)
+tornarArrastavel(frame)
