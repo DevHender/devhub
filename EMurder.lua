@@ -211,7 +211,7 @@ end
 
 local function updateCoin(obj)
 	if master and subs.Coins then
-		addESP(obj, Color3.fromRGB(255, 200, 0), "Coin")
+		addESP(obj, Color3.fromRGB(255, 200, 0), nil)
 	else
 		removeESP(obj)
 	end
