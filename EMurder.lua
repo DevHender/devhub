@@ -31,6 +31,7 @@ local tExpanded = {Tracers = true, Roles = true}
 local spectating = false
 local guns = {}
 local coins = {}
+local removeTracerLine = nil
 local configured = {}
 local roles = {}
 local roleSeenAt = {}
@@ -293,6 +294,9 @@ local function refresh()
 			updateCoin(obj)
 		else
 			removeCoinDot(obj)
+			if removeTracerLine then
+				removeTracerLine(obj)
+			end
 			coins[obj] = nil
 		end
 	end
@@ -345,11 +349,14 @@ end
 
 
 local function isCoin(obj)
-	if not obj:IsA("BasePart") and not obj:IsA("Model") then
+	if not obj:IsA("BasePart") then
 		return false
 	end
 	local name = string.lower(obj.Name)
 	if name ~= "coin" and not string.find(name, "coin", 1, true) then
+		return false
+	end
+	if name == "coins" then
 		return false
 	end
 	if string.find(name, "coinbag", 1, true) or string.find(name, "coin_bag", 1, true) then
@@ -367,9 +374,6 @@ local function isCoin(obj)
 		if ancestor:IsA("Backpack") or ancestor:IsA("Tool") then
 			return false
 		end
-		if string.find(ancestorName, "coin", 1, true) then
-			return false
-		end
 		ancestor = ancestor.Parent
 	end
 	return ancestor == Workspace
@@ -384,6 +388,9 @@ local function trackCoin(obj)
 	hook(obj.AncestryChanged, function(_, parent)
 		if not parent then
 			removeCoinDot(obj)
+			if removeTracerLine then
+				removeTracerLine(obj)
+			end
 			coins[obj] = nil
 		end
 	end)
@@ -806,6 +813,21 @@ local function destroyTracerLines()
 		end
 		tracerLines[key] = nil
 	end
+end
+
+removeTracerLine = function(key)
+	local line = tracerLines[key]
+	if not line then
+		return
+	end
+	if line.Drawing then
+		pcall(function()
+			line.Drawing:Remove()
+		end)
+	else
+		line.Frame:Destroy()
+	end
+	tracerLines[key] = nil
 end
 
 local function targetPosition(obj)
