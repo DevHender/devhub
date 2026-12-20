@@ -2,7 +2,7 @@ local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer or Players.PlayerAdded:Wait()
 local Workspace = game:GetService("Workspace")
 local UserInputService = game:GetService("UserInputService")
-local TweenService = game:GetService("TweenService")
+local RunService = game:GetService("RunService")
 local CoreGui = game:GetService("CoreGui")
 
 local playerGui = LocalPlayer:WaitForChild("PlayerGui")
@@ -165,52 +165,75 @@ end
 local masterESP = true
 local subStates = {
 	Players = true,
+	Beast = true,
+	Survivors = true,
 	Computadores = true,
 	Capsulas = true
 }
-
-local PC_TOTAL_SECONDS = 70
+local expandedESP = {ESP = true, Players = true}
+local masterTracers = false
+local tracerStates = {
+	Players = true,
+	Beast = true,
+	Survivors = true,
+	Computadores = true,
+	Capsulas = true
+}
+local expandedTracers = {Tracers = true, Players = true}
 local isSpectatingBeast = false
 local trackedComputers = {}
 local trackedPods = {}
-local toggleUIElements = {}
 local playersConfigurados = {}
 local iniciarESPRef = nil
 
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name = "MiniHub_Hender"
 ScreenGui.ResetOnSpawn = false
+ScreenGui.AutoLocalize = false
 ScreenGui.Parent = devHubGuiParent
 
-local MainFrame = Instance.new("Frame")
-MainFrame.Name = "MainFrame"
-MainFrame.Parent = ScreenGui
-MainFrame.BackgroundColor3 = Color3.fromRGB(15, 5, 25)
-MainFrame.BackgroundTransparency = 0.3
-MainFrame.BorderSizePixel = 0
-MainFrame.AnchorPoint = Vector2.new(1, 1)
-MainFrame.Position = UDim2.new(1, math.floor(-15 * currentScale), 1, math.floor(-15 * currentScale))
-MainFrame.Size = UDim2.new(0, 230, 0, 236)
-MainFrame.Active = true
-MainFrame.Draggable = true
-applyScale(MainFrame, false)
+local BASE = Color3.fromRGB(100, 40, 180)
+local BG = Color3.fromRGB(35, 20, 50)
+local DARK = Color3.fromRGB(15, 5, 25)
+local LIGHT = Color3.fromRGB(200, 150, 255)
+local VIVID = Color3.fromRGB(150, 50, 255)
 
-local UIStroke = Instance.new("UIStroke")
-UIStroke.Color = Color3.fromRGB(100, 40, 180)
-UIStroke.Thickness = 1
-UIStroke.Transparency = 0.5
-UIStroke.Parent = MainFrame
+local function makePanel(name, xOffset)
+	local panel = Instance.new("Frame")
+	panel.Name = name
+	panel.Parent = ScreenGui
+	panel.BackgroundColor3 = DARK
+	panel.BackgroundTransparency = 0.3
+	panel.BorderSizePixel = 0
+	panel.AnchorPoint = Vector2.new(1, 1)
+	panel.Position = UDim2.new(1, math.floor(xOffset * currentScale), 1, math.floor(-15 * currentScale))
+	panel.Size = UDim2.new(0, 230, 0, 292)
+	panel.Active = true
+	panel.Draggable = true
+	applyScale(panel, false)
+	local panelStroke = Instance.new("UIStroke")
+	panelStroke.Color = BASE
+	panelStroke.Thickness = 1
+	panelStroke.Transparency = 0.5
+	panelStroke.Parent = panel
+	local panelCorner = Instance.new("UICorner")
+	panelCorner.CornerRadius = UDim.new(0, 15)
+	panelCorner.Parent = panel
+	local panelLayout = Instance.new("UIListLayout")
+	panelLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	panelLayout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+	panelLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+	panelLayout.Padding = UDim.new(0, 8)
+	panelLayout.Parent = panel
+	local panelPadding = Instance.new("UIPadding")
+	panelPadding.PaddingLeft = UDim.new(0, 17)
+	panelPadding.PaddingRight = UDim.new(0, 17)
+	panelPadding.Parent = panel
+	return panel
+end
 
-local UICorner = Instance.new("UICorner")
-UICorner.CornerRadius = UDim.new(0, 15)
-UICorner.Parent = MainFrame
-
-local UIListLayout = Instance.new("UIListLayout")
-UIListLayout.Parent = MainFrame
-UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
-UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
-UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Center
-UIListLayout.Padding = UDim.new(0, 12)
+local MainFrame = makePanel("MainFrame", -15)
+local TracerFrame = makePanel("TracerFrame", -255)
 
 local function createESP(target, color)
 	if not target then return end
@@ -223,6 +246,7 @@ local function createESP(target, color)
 		highlight.OutlineColor = Color3.new(1, 1, 1)
 		highlight.FillTransparency = 0.5
 		highlight.OutlineTransparency = 0
+		highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
 		highlight.Parent = target
 	end
 
@@ -258,32 +282,23 @@ local function getPercentColor(pct)
 	return Color3.fromHSV(ratio * 0.3333, 0.85, 1)
 end
 
-local function formatRemainingTime(pct)
-	local remaining = math.max(0, math.floor(((100 - pct) / 100) * PC_TOTAL_SECONDS + 0.5))
-	local mins = math.floor(remaining / 60)
-	local secs = remaining % 60
-	if mins > 0 then
-		if secs > 0 then
-			return string.format("aprox. %dm %ds", mins, secs)
-		else
-			return string.format("aprox. %dm", mins)
-		end
-	else
-		return string.format("aprox. %ds", secs)
-	end
-end
-
 local function updateSinglePlayerESP(player)
 	if player == LocalPlayer then return end
 	local character = player.Character
 	if not character then return end
 
-	if masterESP and subStates.Players then
-		if isPlayerBeast(player, character) then
+	if not masterESP then
+		removeESP(character)
+	elseif isPlayerBeast(player, character) then
+		if subStates.Beast then
 			createESP(character, Color3.fromRGB(255, 0, 0))
-		else
+		elseif subStates.Players and subStates.Survivors then
 			createESP(character, Color3.fromRGB(0, 255, 0))
+		else
+			removeESP(character)
 		end
+	elseif subStates.Players and subStates.Survivors then
+		createESP(character, Color3.fromRGB(0, 255, 0))
 	else
 		removeESP(character)
 	end
@@ -309,13 +324,11 @@ local function updateSingleComputerESP(obj)
 
 	if showESP then
 		createESP(obj, Color3.fromRGB(0, 120, 255))
-		if data and data.billboard and data.label and data.timeLabel then
+		if data and data.billboard and data.label then
 			local pct = math.clamp(data.progress or 0, 0, 100)
 			local color = getPercentColor(pct)
 			data.label.Text = tostring(pct) .. "%"
 			data.label.TextColor3 = color
-			data.timeLabel.Text = formatRemainingTime(pct)
-			data.timeLabel.TextColor3 = color
 			data.billboard.Enabled = true
 		end
 	else
@@ -356,131 +369,150 @@ local function refreshAllESP()
 	end
 end
 
-local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+local hideTracerLines
 
-local function updateToggleVisuals()
-	for id, ui in pairs(toggleUIElements) do
-		local isMaster = (id == "ESP")
-		local isLocked = (not isMaster) and (not masterESP)
-		local savedState = isMaster and masterESP or subStates[id]
-
-		local targetKnobPos = savedState and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
-
-		if isLocked then
-			TweenService:Create(ui.Row, tweenInfo, {BackgroundColor3 = Color3.fromRGB(25, 22, 30)}):Play()
-			TweenService:Create(ui.Label, tweenInfo, {TextColor3 = Color3.fromRGB(100, 95, 110)}):Play()
-			TweenService:Create(ui.SwitchBg, tweenInfo, {
-				BackgroundColor3 = savedState and Color3.fromRGB(65, 60, 75) or Color3.fromRGB(35, 32, 40)
-			}):Play()
-			TweenService:Create(ui.SwitchStroke, tweenInfo, {Color = Color3.fromRGB(75, 70, 85)}):Play()
-			TweenService:Create(ui.Knob, tweenInfo, {
-				Position = targetKnobPos,
-				BackgroundColor3 = savedState and Color3.fromRGB(155, 150, 165) or Color3.fromRGB(100, 95, 110)
-			}):Play()
-		elseif savedState then
-			TweenService:Create(ui.Row, tweenInfo, {BackgroundColor3 = Color3.fromRGB(35, 20, 50)}):Play()
-			TweenService:Create(ui.Label, tweenInfo, {TextColor3 = Color3.fromRGB(255, 255, 255)}):Play()
-			TweenService:Create(ui.SwitchBg, tweenInfo, {BackgroundColor3 = Color3.fromRGB(150, 50, 255)}):Play()
-			TweenService:Create(ui.SwitchStroke, tweenInfo, {Color = Color3.fromRGB(180, 110, 255)}):Play()
-			TweenService:Create(ui.Knob, tweenInfo, {
-				Position = targetKnobPos,
-				BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-			}):Play()
-		else
-			TweenService:Create(ui.Row, tweenInfo, {BackgroundColor3 = Color3.fromRGB(35, 20, 50)}):Play()
-			TweenService:Create(ui.Label, tweenInfo, {TextColor3 = Color3.fromRGB(200, 150, 255)}):Play()
-			TweenService:Create(ui.SwitchBg, tweenInfo, {BackgroundColor3 = Color3.fromRGB(20, 10, 35)}):Play()
-			TweenService:Create(ui.SwitchStroke, tweenInfo, {Color = Color3.fromRGB(100, 40, 180)}):Play()
-			TweenService:Create(ui.Knob, tweenInfo, {
-				Position = targetKnobPos,
-				BackgroundColor3 = Color3.fromRGB(200, 150, 255)
-			}):Play()
+local function makeTree(panel, rootId, state)
+	local rows = {}
+	local function rowVisible(id)
+		if id == rootId then
+			return true
 		end
+		if not state.expanded[rootId] then
+			return false
+		end
+		if id == "Beast" or id == "Survivors" then
+			return state.expanded.Players
+		end
+		return true
+	end
+	local function paint()
+		local visible = 0
+		for id, row in pairs(rows) do
+			local show = rowVisible(id)
+			row.Row.Visible = show
+			if show then
+				visible = visible + 1
+			end
+			local locked = id ~= rootId and not state.master
+			if row.Arrow then
+				row.Arrow.Rotation = state.expanded[id] and 90 or 0
+				row.Arrow.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or LIGHT
+			end
+			local on = id == rootId and state.master or state.subs[id]
+			row.Label.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
+			row.Switch.BackgroundColor3 = locked and Color3.fromRGB(35, 32, 40) or (on and VIVID or Color3.fromRGB(20, 10, 35))
+			row.Knob.Position = on and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
+			row.Knob.BackgroundColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
+		end
+		panel.Size = UDim2.new(0, 230, 0, visible * 46 + 16)
+	end
+	local function makeRow(id, labelText, order, indent, hasArrow)
+		local row = Instance.new("TextButton")
+		row.Name = id .. "_Row"
+		row.Size = UDim2.new(0, 196 - indent * 26, 0, 38)
+		row.BackgroundColor3 = BG
+		row.BorderSizePixel = 0
+		row.Text = ""
+		row.AutoLocalize = false
+		row.AutoButtonColor = false
+		row.LayoutOrder = order
+		row.Parent = panel
+		local rowCorner = Instance.new("UICorner")
+		rowCorner.CornerRadius = UDim.new(0, 8)
+		rowCorner.Parent = row
+		local label = Instance.new("TextLabel")
+		label.Size = UDim2.new(1, -72, 1, 0)
+		label.Position = UDim2.new(0, hasArrow and 30 or 12, 0, 0)
+		label.BackgroundTransparency = 1
+		label.Text = labelText
+		label.AutoLocalize = false
+		label.Font = Enum.Font.GothamBold
+		label.TextSize = 14
+		label.TextXAlignment = Enum.TextXAlignment.Left
+		label.Parent = row
+		local entry = {Row = row, Label = label}
+		if hasArrow then
+			local arrow = Instance.new("TextButton")
+			arrow.Name = id .. "_Arrow"
+			arrow.Size = UDim2.new(0, 26, 0, 26)
+			arrow.Position = UDim2.new(0, 2, 0.5, -13)
+			arrow.BackgroundTransparency = 1
+			arrow.BorderSizePixel = 0
+			arrow.Text = ">"
+			arrow.AutoLocalize = false
+			arrow.Font = Enum.Font.GothamBold
+			arrow.TextSize = 16
+			arrow.AutoButtonColor = false
+			arrow.Parent = row
+			entry.Arrow = arrow
+			hook(arrow.MouseButton1Click, function()
+				state.expanded[id] = not state.expanded[id]
+				paint()
+			end)
+		end
+		local switch = Instance.new("Frame")
+		switch.Size = UDim2.new(0, 46, 0, 24)
+		switch.Position = UDim2.new(1, -56, 0.5, -12)
+		switch.BorderSizePixel = 0
+		switch.Parent = row
+		local switchCorner = Instance.new("UICorner")
+		switchCorner.CornerRadius = UDim.new(1, 0)
+		switchCorner.Parent = switch
+		local switchStroke = Instance.new("UIStroke")
+		switchStroke.Color = BASE
+		switchStroke.Thickness = 1
+		switchStroke.Transparency = 0.3
+		switchStroke.Parent = switch
+		local knob = Instance.new("Frame")
+		knob.Size = UDim2.new(0, 18, 0, 18)
+		knob.BorderSizePixel = 0
+		knob.Parent = switch
+		local knobCorner = Instance.new("UICorner")
+		knobCorner.CornerRadius = UDim.new(1, 0)
+		knobCorner.Parent = knob
+		entry.Switch = switch
+		entry.Knob = knob
+		rows[id] = entry
+		hook(row.MouseButton1Click, function()
+			if id == rootId then
+				state.master = not state.master
+				state.onMaster(state.master)
+			elseif state.master then
+				state.subs[id] = not state.subs[id]
+			else
+				return
+			end
+			paint()
+			refreshAllESP()
+		end)
+	end
+	makeRow(rootId, rootId, 1, 0, true)
+	makeRow("Players", "Players", 2, 1, true)
+	makeRow("Beast", "Beast", 3, 2, false)
+	makeRow("Survivors", "Survivors", 4, 2, false)
+	makeRow("Computadores", "Computadores", 5, 1, false)
+	makeRow("Capsulas", "Cápsulas", 6, 1, false)
+	paint()
+	return paint
+end
+
+local espState = {master = masterESP, subs = subStates, expanded = expandedESP}
+espState.onMaster = function(on)
+	masterESP = on
+	if on and iniciarESPRef then iniciarESPRef() end
+end
+makeTree(MainFrame, "ESP", espState)
+
+local tracerState = {master = masterTracers, subs = tracerStates, expanded = expandedTracers}
+tracerState.onMaster = function(on)
+	masterTracers = on
+	if on then
+		if iniciarESPRef then iniciarESPRef() end
+	elseif hideTracerLines then
+		hideTracerLines()
 	end
 end
-
-local function createSwitchRow(id, labelText, order)
-	local Row = Instance.new("TextButton")
-	Row.Name = id .. "_Row"
-	Row.Size = UDim2.new(0, 196, 0, 42)
-	Row.BackgroundColor3 = Color3.fromRGB(35, 20, 50)
-	Row.BorderSizePixel = 0
-	Row.Text = ""
-	Row.AutoButtonColor = false
-	Row.LayoutOrder = order
-	Row.Parent = MainFrame
-
-	local RowCorner = Instance.new("UICorner")
-	RowCorner.CornerRadius = UDim.new(0, 8)
-	RowCorner.Parent = Row
-
-	local Label = Instance.new("TextLabel")
-	Label.Size = UDim2.new(1, -70, 1, 0)
-	Label.Position = UDim2.new(0, 12, 0, 0)
-	Label.BackgroundTransparency = 1
-	Label.Text = labelText
-	Label.TextColor3 = Color3.fromRGB(255, 255, 255)
-	Label.Font = Enum.Font.GothamBold
-	Label.TextSize = 14
-	Label.TextXAlignment = Enum.TextXAlignment.Left
-	Label.Parent = Row
-
-	local SwitchBg = Instance.new("Frame")
-	SwitchBg.Size = UDim2.new(0, 46, 0, 24)
-	SwitchBg.Position = UDim2.new(1, -56, 0.5, -12)
-	SwitchBg.BackgroundColor3 = Color3.fromRGB(150, 50, 255)
-	SwitchBg.BorderSizePixel = 0
-	SwitchBg.Parent = Row
-
-	local SwitchCorner = Instance.new("UICorner")
-	SwitchCorner.CornerRadius = UDim.new(1, 0)
-	SwitchCorner.Parent = SwitchBg
-
-	local SwitchStroke = Instance.new("UIStroke")
-	SwitchStroke.Color = Color3.fromRGB(180, 110, 255)
-	SwitchStroke.Thickness = 1
-	SwitchStroke.Transparency = 0.3
-	SwitchStroke.Parent = SwitchBg
-
-	local Knob = Instance.new("Frame")
-	Knob.Size = UDim2.new(0, 18, 0, 18)
-	Knob.Position = UDim2.new(1, -21, 0.5, -9)
-	Knob.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-	Knob.BorderSizePixel = 0
-	Knob.Parent = SwitchBg
-
-	local KnobCorner = Instance.new("UICorner")
-	KnobCorner.CornerRadius = UDim.new(1, 0)
-	KnobCorner.Parent = Knob
-
-	toggleUIElements[id] = {
-		Row = Row,
-		Label = Label,
-		SwitchBg = SwitchBg,
-		SwitchStroke = SwitchStroke,
-		Knob = Knob
-	}
-
-	hook(Row.MouseButton1Click, function()
-		if id == "ESP" then
-			masterESP = not masterESP
-			if masterESP and iniciarESPRef then iniciarESPRef() end
-		else
-			if not masterESP then return end
-			subStates[id] = not subStates[id]
-		end
-
-		updateToggleVisuals()
-		refreshAllESP()
-	end)
-end
-
-createSwitchRow("ESP", "ESP", 1)
-createSwitchRow("Players", "Players", 2)
-createSwitchRow("Computadores", "Computadores", 3)
-createSwitchRow("Capsulas", "Cápsulas", 4)
-
-updateToggleVisuals()
+makeTree(TracerFrame, "Tracers", tracerState)
 
 local function getBeastCharacter()
 	for _, player in ipairs(Players:GetPlayers()) do
@@ -511,6 +543,7 @@ local function styleFloatingButton(btn, text)
 	btn.Font = Enum.Font.GothamBold
 	btn.TextSize = 18
 	btn.Text = text
+	btn.AutoLocalize = false
 	btn.AutoButtonColor = false
 
 	local corner = Instance.new("UICorner", btn)
@@ -612,7 +645,7 @@ if isMobileMode then
 	spectateContainer.Name = "SpectateContainer"
 	spectateContainer.Size = UDim2.new(0, 80, 0, 58)
 	spectateContainer.AnchorPoint = Vector2.new(0.5, 0.5)
-	spectateContainer.Position = UDim2.new(1, math.floor(-231 * currentScale), 1, math.floor(-56 * currentScale))
+	spectateContainer.Position = UDim2.new(1, math.floor(-526 * currentScale), 1, math.floor(-56 * currentScale))
 	spectateContainer.BackgroundTransparency = 1
 	spectateContainer.Parent = ScreenGui
 	applyScale(spectateContainer, true)
@@ -780,13 +813,15 @@ local function setupObjectESP(obj)
 		local bb = Instance.new("BillboardGui")
 		bb.Name = "FacilityPCPercent"
 		bb.Adornee = screen
-		bb.Size = UDim2.new(0, 110, 0, 42)
+		bb.Size = UDim2.new(0, 110, 0, 22)
 		bb.StudsOffset = Vector3.new(0, 2.8, 0)
 		bb.AlwaysOnTop = true
+		bb.AutoLocalize = false
 		bb.Parent = screen
 
 		local lbl = Instance.new("TextLabel")
-		lbl.Size = UDim2.new(1, 0, 0, 22)
+		lbl.Size = UDim2.new(1, 0, 1, 0)
+		lbl.AutoLocalize = false
 		lbl.Position = UDim2.new(0, 0, 0, 0)
 		lbl.BackgroundTransparency = 1
 		lbl.Font = Enum.Font.GothamBold
@@ -795,21 +830,10 @@ local function setupObjectESP(obj)
 		lbl.TextStrokeTransparency = 0
 		lbl.Parent = bb
 
-		local timeLbl = Instance.new("TextLabel")
-		timeLbl.Size = UDim2.new(1, 0, 0, 18)
-		timeLbl.Position = UDim2.new(0, 0, 0, 20)
-		timeLbl.BackgroundTransparency = 1
-		timeLbl.Font = Enum.Font.GothamBold
-		timeLbl.TextSize = 12
-		timeLbl.TextStrokeColor3 = Color3.fromRGB(15, 5, 25)
-		timeLbl.TextStrokeTransparency = 0
-		timeLbl.Parent = bb
-
 		trackedComputers[obj] = {
 			progress = isComputerDone(screen) and 100 or 0,
 			billboard = bb,
-			label = lbl,
-			timeLabel = timeLbl
+			label = lbl
 		}
 
 		updateSingleComputerESP(obj)
@@ -866,8 +890,169 @@ iniciarESPRef = iniciarESP
 
 task.spawn(function()
 	task.wait(2.5)
-	if sessionAlive and masterESP then
+	if sessionAlive and (masterESP or masterTracers) then
 		iniciarESP()
+	end
+end)
+
+local tracerLines = {}
+local useDrawing = false
+if Drawing and Drawing.new then
+	local ok, test = pcall(Drawing.new, "Line")
+	if ok and test then
+		useDrawing = true
+		pcall(function()
+			test:Remove()
+		end)
+	end
+end
+
+local function getTracerLine(key)
+	local line = tracerLines[key]
+	if line then
+		return line
+	end
+	if useDrawing then
+		local drawing = Drawing.new("Line")
+		drawing.Thickness = 1
+		drawing.Transparency = 1
+		drawing.Visible = false
+		line = {Drawing = drawing}
+	else
+		local frameLine = Instance.new("Frame")
+		frameLine.Name = "TracerLine"
+		frameLine.AnchorPoint = Vector2.new(0.5, 0.5)
+		frameLine.BorderSizePixel = 0
+		frameLine.Visible = false
+		frameLine.ZIndex = 5
+		frameLine.Parent = ScreenGui
+		line = {Frame = frameLine}
+	end
+	tracerLines[key] = line
+	return line
+end
+
+local function setTracerLine(line, from, to, color)
+	if line.Drawing then
+		line.Drawing.From = from
+		line.Drawing.To = to
+		line.Drawing.Color = color
+		line.Drawing.Visible = true
+	else
+		local delta = to - from
+		local length = delta.Magnitude
+		line.Frame.Size = UDim2.new(0, length, 0, 1)
+		line.Frame.Position = UDim2.new(0, (from.X + to.X) / 2, 0, (from.Y + to.Y) / 2)
+		line.Frame.Rotation = math.deg(math.atan2(delta.Y, delta.X))
+		line.Frame.BackgroundColor3 = color
+		line.Frame.Visible = true
+	end
+end
+
+local function hideLine(line)
+	if line.Drawing then
+		line.Drawing.Visible = false
+	else
+		line.Frame.Visible = false
+	end
+end
+
+hideTracerLines = function()
+	for _, line in pairs(tracerLines) do
+		hideLine(line)
+	end
+end
+
+local function destroyTracerLines()
+	for key, line in pairs(tracerLines) do
+		if line.Drawing then
+			pcall(function()
+				line.Drawing:Remove()
+			end)
+		else
+			line.Frame:Destroy()
+		end
+		tracerLines[key] = nil
+	end
+end
+
+local function targetPosition(obj)
+	if not obj or not obj.Parent then
+		return nil
+	end
+	if obj:IsA("BasePart") then
+		return obj.Position
+	end
+	if obj:IsA("Model") then
+		local root = obj:FindFirstChild("HumanoidRootPart") or obj.PrimaryPart
+		if root then
+			return root.Position
+		end
+		return obj:GetPivot().Position
+	end
+	return nil
+end
+
+hook(RunService.RenderStepped, function()
+	if not sessionAlive or not masterTracers then
+		return
+	end
+	local camera = Workspace.CurrentCamera
+	if not camera then
+		hideTracerLines()
+		return
+	end
+	local viewport = camera.ViewportSize
+	local origin = Vector2.new(viewport.X / 2, viewport.Y)
+	local used = {}
+	local function draw(key, position, color)
+		if not position then
+			return
+		end
+		local point, onScreen = camera:WorldToViewportPoint(position)
+		if not onScreen or point.Z <= 0 then
+			return
+		end
+		used[key] = true
+		setTracerLine(getTracerLine(key), origin, Vector2.new(point.X, point.Y), color)
+	end
+	for _, player in ipairs(Players:GetPlayers()) do
+		if player ~= LocalPlayer and player.Character then
+			local humanoid = player.Character:FindFirstChildOfClass("Humanoid")
+			if humanoid and humanoid.Health > 0 then
+				local color = nil
+				if isPlayerBeast(player, player.Character) then
+					if tracerStates.Beast then
+						color = Color3.fromRGB(255, 0, 0)
+					elseif tracerStates.Players and tracerStates.Survivors then
+						color = Color3.fromRGB(0, 255, 0)
+					end
+				elseif tracerStates.Players and tracerStates.Survivors then
+					color = Color3.fromRGB(0, 255, 0)
+				end
+				if color then
+					draw(player, targetPosition(player.Character), color)
+				end
+			end
+		end
+	end
+	if tracerStates.Computadores then
+		for obj, data in pairs(trackedComputers) do
+			local screen = obj and obj.Parent and obj:FindFirstChild("Screen")
+			if screen and not isComputerDone(screen) and not (data and data.progress and data.progress >= 100) then
+				draw(obj, targetPosition(obj), Color3.fromRGB(0, 120, 255))
+			end
+		end
+	end
+	if tracerStates.Capsulas then
+		for obj in pairs(trackedPods) do
+			draw(obj, targetPosition(obj), Color3.fromRGB(255, 255, 255))
+		end
+	end
+	for key, line in pairs(tracerLines) do
+		if not used[key] then
+			hideLine(line)
+		end
 	end
 end)
 
@@ -921,6 +1106,8 @@ local function cleanupAll()
 			end
 		end
 	end
+
+	destroyTracerLines()
 
 	if ScreenGui then
 		ScreenGui:Destroy()
