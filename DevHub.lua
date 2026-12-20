@@ -841,6 +841,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 		caixa.ClearTextOnFocus = false
 		caixa.Font = Enum.Font.Gotham
 		caixa.TextSize = 14
+		caixa.TextStrokeTransparency = 1
 		caixa.TextXAlignment = Enum.TextXAlignment.Left
 		caixa.AutoLocalize = false
 		if multilinha then
