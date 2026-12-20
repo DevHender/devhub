@@ -67,13 +67,14 @@ corner.Parent = frame
 
 local layout = Instance.new("UIListLayout")
 layout.SortOrder = Enum.SortOrder.LayoutOrder
-layout.HorizontalAlignment = Enum.HorizontalAlignment.Left
+layout.HorizontalAlignment = Enum.HorizontalAlignment.Right
 layout.VerticalAlignment = Enum.VerticalAlignment.Center
 layout.Padding = UDim.new(0, 8)
 layout.Parent = frame
 
 local framePadding = Instance.new("UIPadding")
 framePadding.PaddingLeft = UDim.new(0, 17)
+framePadding.PaddingRight = UDim.new(0, 17)
 framePadding.Parent = frame
 
 local function toolRole(child)
@@ -559,7 +560,7 @@ end
 local function makeRow(id, order, indent, hasSwitch, hasArrow)
 	local row = Instance.new("TextButton")
 	row.Name = id .. "_Row"
-	row.Size = UDim2.new(0, 196, 0, 38)
+	row.Size = UDim2.new(0, 196 - indent * 26, 0, 38)
 	row.BackgroundColor3 = BG
 	row.BorderSizePixel = 0
 	row.Text = ""
@@ -570,8 +571,8 @@ local function makeRow(id, order, indent, hasSwitch, hasArrow)
 	rowCorner.CornerRadius = UDim.new(0, 8)
 	rowCorner.Parent = row
 	local label = Instance.new("TextLabel")
-	label.Size = UDim2.new(1, hasSwitch and -92 or -40, 1, 0)
-	label.Position = UDim2.new(0, indent * 18 + (hasArrow and 30 or 12), 0, 0)
+	label.Size = UDim2.new(1, hasSwitch and -72 or -40, 1, 0)
+	label.Position = UDim2.new(0, hasArrow and 30 or 12, 0, 0)
 	label.BackgroundTransparency = 1
 	label.Text = id
 	label.Font = Enum.Font.GothamBold
@@ -583,7 +584,7 @@ local function makeRow(id, order, indent, hasSwitch, hasArrow)
 		local arrow = Instance.new("TextButton")
 		arrow.Name = id .. "_Arrow"
 		arrow.Size = UDim2.new(0, 26, 0, 26)
-		arrow.Position = UDim2.new(0, indent * 18 + 2, 0.5, -13)
+		arrow.Position = UDim2.new(0, 2, 0.5, -13)
 		arrow.BackgroundTransparency = 1
 		arrow.BorderSizePixel = 0
 		arrow.Text = ">"
