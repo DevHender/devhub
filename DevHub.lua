@@ -858,6 +858,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 		local stroke = Instance.new("UIStroke", caixa)
 		stroke.Color = Color3.fromRGB(100, 40, 180)
 		stroke.Thickness = 1
+		stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 		return caixa
 	end
 
