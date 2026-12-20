@@ -23,15 +23,13 @@ local function hook(signal, fn)
 end
 
 local master = false
-local subs = {Players = true, Murder = true, Sheriff = true, Gun = true, Coins = true}
+local subs = {Players = true, Murder = true, Sheriff = true, Gun = true}
 local expanded = {ESP = true, Roles = true}
 local tMaster = false
-local tSubs = {Players = true, Murder = true, Sheriff = true, Gun = true, Coins = true}
+local tSubs = {Players = true, Murder = true, Sheriff = true, Gun = true}
 local tExpanded = {Tracers = true, Roles = true}
 local spectating = false
 local guns = {}
-local coins = {}
-local removeTracerLine = nil
 local configured = {}
 local roles = {}
 local roleSeenAt = {}
@@ -190,45 +188,6 @@ local function removeESP(target)
 	end
 end
 
-local function addCoinDot(target)
-	local highlight = target:FindFirstChild("MM2_ESP")
-	if highlight then
-		highlight:Destroy()
-	end
-	if target:FindFirstChild("CoinDot_ESP") then
-		return
-	end
-	local dot = Instance.new("BillboardGui")
-	dot.Name = "CoinDot_ESP"
-	dot.Adornee = target
-	dot.Size = UDim2.new(0, 10, 0, 10)
-	dot.AlwaysOnTop = true
-	dot.AutoLocalize = false
-	dot.Parent = target
-	local circle = Instance.new("Frame")
-	circle.Size = UDim2.new(1, 0, 1, 0)
-	circle.BackgroundColor3 = Color3.fromRGB(255, 200, 0)
-	circle.BorderSizePixel = 0
-	circle.Parent = dot
-	local circleCorner = Instance.new("UICorner")
-	circleCorner.CornerRadius = UDim.new(1, 0)
-	circleCorner.Parent = circle
-end
-
-local function removeCoinDot(target)
-	if not target then
-		return
-	end
-	local dot = target:FindFirstChild("CoinDot_ESP")
-	if dot then
-		dot:Destroy()
-	end
-	local highlight = target:FindFirstChild("MM2_ESP")
-	if highlight then
-		highlight:Destroy()
-	end
-end
-
 local function updatePlayer(player)
 	if player == LocalPlayer or not player.Character then
 		return
@@ -258,14 +217,6 @@ local function updateGun(obj)
 	end
 end
 
-local function updateCoin(obj)
-	if master and subs.Coins then
-		addCoinDot(obj)
-	else
-		removeCoinDot(obj)
-	end
-end
-
 local function refresh()
 	for _, player in ipairs(Players:GetPlayers()) do
 		if player ~= LocalPlayer then
@@ -287,17 +238,6 @@ local function refresh()
 			updateGun(obj)
 		else
 			guns[obj] = nil
-		end
-	end
-	for obj in pairs(coins) do
-		if obj.Parent then
-			updateCoin(obj)
-		else
-			removeCoinDot(obj)
-			if removeTracerLine then
-				removeTracerLine(obj)
-			end
-			coins[obj] = nil
 		end
 	end
 end
@@ -348,53 +288,6 @@ local function trackGun(obj)
 end
 
 
-local function isCoin(obj)
-	if not obj:IsA("BasePart") then
-		return false
-	end
-	local name = string.lower(obj.Name)
-	if name ~= "coin" and not string.find(name, "coin", 1, true) then
-		return false
-	end
-	if name == "coins" then
-		return false
-	end
-	if string.find(name, "coinbag", 1, true) or string.find(name, "coin_bag", 1, true) then
-		return false
-	end
-	local ancestor = obj.Parent
-	while ancestor and ancestor ~= Workspace do
-		local ancestorName = string.lower(ancestor.Name)
-		if string.find(ancestorName, "lobby", 1, true) or string.find(ancestorName, "shop", 1, true) or string.find(ancestorName, "display", 1, true) or string.find(ancestorName, "showcase", 1, true) or string.find(ancestorName, "pedestal", 1, true) or string.find(ancestorName, "trade", 1, true) then
-			return false
-		end
-		if ancestor:IsA("Model") and ancestor:FindFirstChildOfClass("Humanoid") then
-			return false
-		end
-		if ancestor:IsA("Backpack") or ancestor:IsA("Tool") then
-			return false
-		end
-		ancestor = ancestor.Parent
-	end
-	return ancestor == Workspace
-end
-
-local function trackCoin(obj)
-	if coins[obj] or not isCoin(obj) then
-		return
-	end
-	coins[obj] = true
-	updateCoin(obj)
-	hook(obj.AncestryChanged, function(_, parent)
-		if not parent then
-			removeCoinDot(obj)
-			if removeTracerLine then
-				removeTracerLine(obj)
-			end
-			coins[obj] = nil
-		end
-	end)
-end
 
 local scanningGuns = false
 local function scanGuns()
@@ -415,7 +308,6 @@ local function scanGuns()
 				break
 			end
 			trackGun(obj)
-			trackCoin(obj)
 			checked = checked + 1
 			if checked >= 400 then
 				checked = 0
@@ -558,10 +450,7 @@ local function startESP()
 	end)
 end
 
-hook(Workspace.DescendantAdded, function(obj)
-	trackGun(obj)
-	trackCoin(obj)
-end)
+hook(Workspace.DescendantAdded, trackGun)
 hook(Players.PlayerAdded, setupPlayer)
 hook(Players.PlayerRemoving, function(player)
 	clearRole(player)
@@ -707,7 +596,6 @@ local function makeTree(panel, rootId, state)
 	makeRow("Murder", 4, 2, true, false)
 	makeRow("Sheriff", 5, 2, true, false)
 	makeRow("Gun", 6, 1, true, false)
-	makeRow("Coins", 7, 1, true, false)
 	paint()
 	return paint
 end
@@ -815,21 +703,6 @@ local function destroyTracerLines()
 	end
 end
 
-removeTracerLine = function(key)
-	local line = tracerLines[key]
-	if not line then
-		return
-	end
-	if line.Drawing then
-		pcall(function()
-			line.Drawing:Remove()
-		end)
-	else
-		line.Frame:Destroy()
-	end
-	tracerLines[key] = nil
-end
-
 local function targetPosition(obj)
 	if not obj or not obj.Parent then
 		return nil
@@ -897,11 +770,6 @@ hook(RunService.RenderStepped, function()
 	if tSubs.Gun then
 		for obj in pairs(guns) do
 			draw(obj, targetPosition(obj), Color3.fromRGB(255, 230, 0))
-		end
-	end
-	if tSubs.Coins then
-		for obj in pairs(coins) do
-			draw(obj, targetPosition(obj), Color3.fromRGB(255, 200, 0))
 		end
 	end
 	for key, line in pairs(tracerLines) do
@@ -1024,9 +892,6 @@ env.EMurderCleanup = function()
 	end
 	for obj in pairs(guns) do
 		removeESP(obj)
-	end
-	for obj in pairs(coins) do
-		removeCoinDot(obj)
 	end
 	destroyTracerLines()
 	gui:Destroy()
