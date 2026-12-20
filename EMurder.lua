@@ -540,24 +540,41 @@ local function stopSpectate()
 	removeESP(character)
 end
 
+local function murderHumanoid()
+	for _, player in ipairs(Players:GetPlayers()) do
+		if player ~= LocalPlayer and player.Character and isMurder(player) then
+			return player.Character:FindFirstChildOfClass("Humanoid")
+		end
+	end
+	return nil
+end
+
 local function toggleSpectate()
 	if spectating then
 		stopSpectate()
 		return
 	end
-	for _, player in ipairs(Players:GetPlayers()) do
-		if player ~= LocalPlayer and player.Character and isMurder(player) then
-			local humanoid = player.Character:FindFirstChildOfClass("Humanoid")
-			if humanoid and Workspace.CurrentCamera then
-				spectating = true
-				paintSpectate()
-				Workspace.CurrentCamera.CameraSubject = humanoid
-				if LocalPlayer.Character then
-					addESP(LocalPlayer.Character, Color3.fromRGB(255, 255, 0), false)
+	local humanoid = murderHumanoid()
+	if humanoid and Workspace.CurrentCamera then
+		spectating = true
+		paintSpectate()
+		Workspace.CurrentCamera.CameraSubject = humanoid
+		if LocalPlayer.Character then
+			addESP(LocalPlayer.Character, Color3.fromRGB(255, 255, 0), false)
+		end
+		task.spawn(function()
+			while spectating and alive do
+				task.wait(0.2)
+				if not spectating then
+					break
+				end
+				local target = murderHumanoid()
+				local camera = Workspace.CurrentCamera
+				if target and camera and camera.CameraSubject ~= target then
+					camera.CameraSubject = target
 				end
 			end
-			return
-		end
+		end)
 	end
 end
 
