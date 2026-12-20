@@ -42,6 +42,7 @@ local VIVID = Color3.fromRGB(150, 50, 255)
 local gui = Instance.new("ScreenGui")
 gui.Name = "MiniHub_Hender"
 gui.ResetOnSpawn = false
+gui.AutoLocalize = false
 
 local frame = Instance.new("Frame")
 frame.Name = "MainFrame"
@@ -153,11 +154,13 @@ local function addESP(target, color, tagText)
 		tag.Size = UDim2.new(0, 80, 0, 25)
 		tag.StudsOffset = Vector3.new(0, 2, 0)
 		tag.AlwaysOnTop = true
+		tag.AutoLocalize = false
 		tag.Parent = target
 		local text = Instance.new("TextLabel")
 		text.Size = UDim2.new(1, 0, 1, 0)
 		text.BackgroundTransparency = 1
 		text.Text = tagText
+		text.AutoLocalize = false
 		text.TextColor3 = color
 		text.TextStrokeTransparency = 0
 		text.Font = Enum.Font.GothamBold
@@ -564,6 +567,7 @@ local function makeRow(id, order, indent, hasSwitch, hasArrow)
 	row.BackgroundColor3 = BG
 	row.BorderSizePixel = 0
 	row.Text = ""
+	row.AutoLocalize = false
 	row.AutoButtonColor = false
 	row.LayoutOrder = order
 	row.Parent = frame
@@ -575,6 +579,7 @@ local function makeRow(id, order, indent, hasSwitch, hasArrow)
 	label.Position = UDim2.new(0, hasArrow and 30 or 12, 0, 0)
 	label.BackgroundTransparency = 1
 	label.Text = id
+	label.AutoLocalize = false
 	label.Font = Enum.Font.GothamBold
 	label.TextSize = 14
 	label.TextXAlignment = Enum.TextXAlignment.Left
@@ -588,6 +593,7 @@ local function makeRow(id, order, indent, hasSwitch, hasArrow)
 		arrow.BackgroundTransparency = 1
 		arrow.BorderSizePixel = 0
 		arrow.Text = ">"
+		arrow.AutoLocalize = false
 		arrow.Font = Enum.Font.GothamBold
 		arrow.TextSize = 16
 		arrow.AutoButtonColor = false
@@ -725,6 +731,7 @@ if isMobile then
 	spectateBtn.Font = Enum.Font.GothamBold
 	spectateBtn.TextSize = 15
 	spectateBtn.Text = "Spectate"
+	spectateBtn.AutoLocalize = false
 	spectateBtn.AutoButtonColor = false
 	spectateBtn.Active = true
 	spectateBtn.Draggable = true
