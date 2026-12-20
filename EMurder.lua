@@ -183,6 +183,45 @@ local function removeESP(target)
 	end
 end
 
+local function addCoinDot(target)
+	local highlight = target:FindFirstChild("MM2_ESP")
+	if highlight then
+		highlight:Destroy()
+	end
+	if target:FindFirstChild("CoinDot_ESP") then
+		return
+	end
+	local dot = Instance.new("BillboardGui")
+	dot.Name = "CoinDot_ESP"
+	dot.Adornee = target
+	dot.Size = UDim2.new(0, 10, 0, 10)
+	dot.AlwaysOnTop = true
+	dot.AutoLocalize = false
+	dot.Parent = target
+	local circle = Instance.new("Frame")
+	circle.Size = UDim2.new(1, 0, 1, 0)
+	circle.BackgroundColor3 = Color3.fromRGB(255, 200, 0)
+	circle.BorderSizePixel = 0
+	circle.Parent = dot
+	local circleCorner = Instance.new("UICorner")
+	circleCorner.CornerRadius = UDim.new(1, 0)
+	circleCorner.Parent = circle
+end
+
+local function removeCoinDot(target)
+	if not target then
+		return
+	end
+	local dot = target:FindFirstChild("CoinDot_ESP")
+	if dot then
+		dot:Destroy()
+	end
+	local highlight = target:FindFirstChild("MM2_ESP")
+	if highlight then
+		highlight:Destroy()
+	end
+end
+
 local function updatePlayer(player)
 	if player == LocalPlayer or not player.Character then
 		return
@@ -214,9 +253,9 @@ end
 
 local function updateCoin(obj)
 	if master and subs.Coins then
-		addESP(obj, Color3.fromRGB(255, 200, 0), nil)
+		addCoinDot(obj)
 	else
-		removeESP(obj)
+		removeCoinDot(obj)
 	end
 end
 
@@ -247,6 +286,7 @@ local function refresh()
 		if obj.Parent then
 			updateCoin(obj)
 		else
+			removeCoinDot(obj)
 			coins[obj] = nil
 		end
 	end
@@ -337,6 +377,7 @@ local function trackCoin(obj)
 	updateCoin(obj)
 	hook(obj.AncestryChanged, function(_, parent)
 		if not parent then
+			removeCoinDot(obj)
 			coins[obj] = nil
 		end
 	end)
@@ -775,7 +816,7 @@ env.EMurderCleanup = function()
 		removeESP(obj)
 	end
 	for obj in pairs(coins) do
-		removeESP(obj)
+		removeCoinDot(obj)
 	end
 	gui:Destroy()
 end
