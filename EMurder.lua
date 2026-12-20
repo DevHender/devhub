@@ -22,9 +22,11 @@ local function hook(signal, fn)
 end
 
 local master = false
-local subs = {Players = true, Arma = true}
+local subs = {Players = true, Murder = true, Sheriff = true, Gun = true, Coins = true}
+local expanded = {ESP = true, Roles = true}
 local spectating = false
 local guns = {}
+local coins = {}
 local configured = {}
 local roles = {}
 local roleSeenAt = {}
@@ -48,7 +50,7 @@ frame.BackgroundTransparency = 0.3
 frame.BorderSizePixel = 0
 frame.AnchorPoint = Vector2.new(1, 1)
 frame.Position = UDim2.new(1, -15, 1, -15)
-frame.Size = UDim2.new(0, 230, 0, 182)
+frame.Size = UDim2.new(0, 230, 0, 292)
 frame.Active = true
 frame.Draggable = true
 frame.Parent = gui
@@ -65,10 +67,14 @@ corner.Parent = frame
 
 local layout = Instance.new("UIListLayout")
 layout.SortOrder = Enum.SortOrder.LayoutOrder
-layout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+layout.HorizontalAlignment = Enum.HorizontalAlignment.Left
 layout.VerticalAlignment = Enum.VerticalAlignment.Center
-layout.Padding = UDim.new(0, 12)
+layout.Padding = UDim.new(0, 8)
 layout.Parent = frame
+
+local framePadding = Instance.new("UIPadding")
+framePadding.PaddingLeft = UDim.new(0, 17)
+framePadding.Parent = frame
 
 local function toolRole(child)
 	if not child:IsA("Tool") then
@@ -126,7 +132,7 @@ local function isSheriff(player)
 	return roles[player] == "Sheriff"
 end
 
-local function addESP(target, color, isGun)
+local function addESP(target, color, tagText)
 	local highlight = target:FindFirstChild("MM2_ESP")
 	if not highlight then
 		highlight = Instance.new("Highlight")
@@ -139,7 +145,7 @@ local function addESP(target, color, isGun)
 		highlight.Parent = target
 	end
 	highlight.FillColor = color
-	if isGun and not target:FindFirstChild("GunTag_ESP") then
+	if tagText and not target:FindFirstChild("GunTag_ESP") then
 		local tag = Instance.new("BillboardGui")
 		tag.Name = "GunTag_ESP"
 		tag.Adornee = target
@@ -150,7 +156,7 @@ local function addESP(target, color, isGun)
 		local text = Instance.new("TextLabel")
 		text.Size = UDim2.new(1, 0, 1, 0)
 		text.BackgroundTransparency = 1
-		text.Text = "Arma"
+		text.Text = tagText
 		text.TextColor3 = color
 		text.TextStrokeTransparency = 0
 		text.Font = Enum.Font.GothamBold
@@ -179,22 +185,32 @@ local function updatePlayer(player)
 	end
 	local character = player.Character
 	local humanoid = character:FindFirstChildOfClass("Humanoid")
-	if not humanoid or humanoid.Health <= 0 or not master or not subs.Players then
+	if not humanoid or humanoid.Health <= 0 or not master then
 		removeESP(character)
 		return
 	end
-	if isMurder(player) then
-		addESP(character, Color3.fromRGB(255, 0, 0), false)
-	elseif isSheriff(player) then
-		addESP(character, Color3.fromRGB(0, 120, 255), false)
+	if isMurder(player) and subs.Murder then
+		addESP(character, Color3.fromRGB(255, 0, 0), nil)
+	elseif isSheriff(player) and subs.Sheriff then
+		addESP(character, Color3.fromRGB(0, 120, 255), nil)
+	elseif subs.Players then
+		addESP(character, Color3.fromRGB(0, 255, 0), nil)
 	else
-		addESP(character, Color3.fromRGB(0, 255, 0), false)
+		removeESP(character)
 	end
 end
 
 local function updateGun(obj)
-	if master and subs.Arma then
-		addESP(obj, Color3.fromRGB(255, 230, 0), true)
+	if master and subs.Gun then
+		addESP(obj, Color3.fromRGB(255, 230, 0), "Gun")
+	else
+		removeESP(obj)
+	end
+end
+
+local function updateCoin(obj)
+	if master and subs.Coins then
+		addESP(obj, Color3.fromRGB(255, 200, 0), "Coin")
 	else
 		removeESP(obj)
 	end
@@ -221,6 +237,13 @@ local function refresh()
 			updateGun(obj)
 		else
 			guns[obj] = nil
+		end
+	end
+	for obj in pairs(coins) do
+		if obj.Parent then
+			updateCoin(obj)
+		else
+			coins[obj] = nil
 		end
 	end
 end
@@ -270,6 +293,51 @@ local function trackGun(obj)
 	end)
 end
 
+
+local function isCoin(obj)
+	if not obj:IsA("BasePart") and not obj:IsA("Model") then
+		return false
+	end
+	local name = string.lower(obj.Name)
+	if name ~= "coin" and not string.find(name, "coin", 1, true) then
+		return false
+	end
+	if string.find(name, "coinbag", 1, true) or string.find(name, "coin_bag", 1, true) then
+		return false
+	end
+	local ancestor = obj.Parent
+	while ancestor and ancestor ~= Workspace do
+		local ancestorName = string.lower(ancestor.Name)
+		if string.find(ancestorName, "lobby", 1, true) or string.find(ancestorName, "shop", 1, true) or string.find(ancestorName, "display", 1, true) or string.find(ancestorName, "showcase", 1, true) or string.find(ancestorName, "pedestal", 1, true) or string.find(ancestorName, "trade", 1, true) then
+			return false
+		end
+		if ancestor:IsA("Model") and ancestor:FindFirstChildOfClass("Humanoid") then
+			return false
+		end
+		if ancestor:IsA("Backpack") or ancestor:IsA("Tool") then
+			return false
+		end
+		if string.find(ancestorName, "coin", 1, true) then
+			return false
+		end
+		ancestor = ancestor.Parent
+	end
+	return ancestor == Workspace
+end
+
+local function trackCoin(obj)
+	if coins[obj] or not isCoin(obj) then
+		return
+	end
+	coins[obj] = true
+	updateCoin(obj)
+	hook(obj.AncestryChanged, function(_, parent)
+		if not parent then
+			coins[obj] = nil
+		end
+	end)
+end
+
 local scanningGuns = false
 local function scanGuns()
 	if scanningGuns then
@@ -289,6 +357,7 @@ local function scanGuns()
 				break
 			end
 			trackGun(obj)
+			trackCoin(obj)
 			checked = checked + 1
 			if checked >= 400 then
 				checked = 0
@@ -431,7 +500,10 @@ local function startESP()
 	end)
 end
 
-hook(Workspace.DescendantAdded, trackGun)
+hook(Workspace.DescendantAdded, function(obj)
+	trackGun(obj)
+	trackCoin(obj)
+end)
 hook(Players.PlayerAdded, setupPlayer)
 hook(Players.PlayerRemoving, function(player)
 	clearRole(player)
@@ -445,21 +517,49 @@ for _, player in ipairs(Players:GetPlayers()) do
 end
 
 local rows = {}
-local function paintRows()
-	for id, row in pairs(rows) do
-		local on = id == "ESP" and master or subs[id]
-		local locked = id ~= "ESP" and not master
-		row.Label.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
-		row.Switch.BackgroundColor3 = locked and Color3.fromRGB(35, 32, 40) or (on and VIVID or Color3.fromRGB(20, 10, 35))
-		row.Knob.Position = on and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
-		row.Knob.BackgroundColor3 = on and Color3.new(1, 1, 1) or LIGHT
+local function rowVisible(id)
+	if id == "ESP" then
+		return true
 	end
+	if not expanded.ESP then
+		return false
+	end
+	if id == "Murder" or id == "Sheriff" then
+		return expanded.Roles
+	end
+	return true
 end
 
-local function makeRow(id, order)
+local function paintRows()
+	local visible = 0
+	for id, row in pairs(rows) do
+		local show = rowVisible(id)
+		row.Row.Visible = show
+		if show then
+			visible = visible + 1
+		end
+		local locked = id ~= "ESP" and not master
+		if row.Arrow then
+			row.Arrow.Rotation = expanded[id] and 90 or 0
+			row.Arrow.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or LIGHT
+		end
+		if id == "Roles" then
+			row.Label.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or LIGHT
+		else
+			local on = id == "ESP" and master or subs[id]
+			row.Label.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
+			row.Switch.BackgroundColor3 = locked and Color3.fromRGB(35, 32, 40) or (on and VIVID or Color3.fromRGB(20, 10, 35))
+			row.Knob.Position = on and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
+			row.Knob.BackgroundColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
+		end
+	end
+	frame.Size = UDim2.new(0, 230, 0, visible * 46 + 16)
+end
+
+local function makeRow(id, order, indent, hasSwitch, hasArrow)
 	local row = Instance.new("TextButton")
 	row.Name = id .. "_Row"
-	row.Size = UDim2.new(0, 196, 0, 42)
+	row.Size = UDim2.new(0, 196, 0, 38)
 	row.BackgroundColor3 = BG
 	row.BorderSizePixel = 0
 	row.Text = ""
@@ -470,36 +570,64 @@ local function makeRow(id, order)
 	rowCorner.CornerRadius = UDim.new(0, 8)
 	rowCorner.Parent = row
 	local label = Instance.new("TextLabel")
-	label.Size = UDim2.new(1, -70, 1, 0)
-	label.Position = UDim2.new(0, 12, 0, 0)
+	label.Size = UDim2.new(1, hasSwitch and -92 or -40, 1, 0)
+	label.Position = UDim2.new(0, indent * 18 + (hasArrow and 30 or 12), 0, 0)
 	label.BackgroundTransparency = 1
 	label.Text = id
 	label.Font = Enum.Font.GothamBold
 	label.TextSize = 14
 	label.TextXAlignment = Enum.TextXAlignment.Left
 	label.Parent = row
-	local switch = Instance.new("Frame")
-	switch.Size = UDim2.new(0, 46, 0, 24)
-	switch.Position = UDim2.new(1, -56, 0.5, -12)
-	switch.BorderSizePixel = 0
-	switch.Parent = row
-	local switchCorner = Instance.new("UICorner")
-	switchCorner.CornerRadius = UDim.new(1, 0)
-	switchCorner.Parent = switch
-	local switchStroke = Instance.new("UIStroke")
-	switchStroke.Color = BASE
-	switchStroke.Thickness = 1
-	switchStroke.Transparency = 0.3
-	switchStroke.Parent = switch
-	local knob = Instance.new("Frame")
-	knob.Size = UDim2.new(0, 18, 0, 18)
-	knob.BorderSizePixel = 0
-	knob.Parent = switch
-	local knobCorner = Instance.new("UICorner")
-	knobCorner.CornerRadius = UDim.new(1, 0)
-	knobCorner.Parent = knob
-	rows[id] = {Label = label, Switch = switch, Knob = knob}
+	local entry = {Row = row, Label = label}
+	if hasArrow then
+		local arrow = Instance.new("TextButton")
+		arrow.Name = id .. "_Arrow"
+		arrow.Size = UDim2.new(0, 26, 0, 26)
+		arrow.Position = UDim2.new(0, indent * 18 + 2, 0.5, -13)
+		arrow.BackgroundTransparency = 1
+		arrow.BorderSizePixel = 0
+		arrow.Text = ">"
+		arrow.Font = Enum.Font.GothamBold
+		arrow.TextSize = 16
+		arrow.AutoButtonColor = false
+		arrow.Parent = row
+		entry.Arrow = arrow
+		hook(arrow.MouseButton1Click, function()
+			expanded[id] = not expanded[id]
+			paintRows()
+		end)
+	end
+	if hasSwitch then
+		local switch = Instance.new("Frame")
+		switch.Size = UDim2.new(0, 46, 0, 24)
+		switch.Position = UDim2.new(1, -56, 0.5, -12)
+		switch.BorderSizePixel = 0
+		switch.Parent = row
+		local switchCorner = Instance.new("UICorner")
+		switchCorner.CornerRadius = UDim.new(1, 0)
+		switchCorner.Parent = switch
+		local switchStroke = Instance.new("UIStroke")
+		switchStroke.Color = BASE
+		switchStroke.Thickness = 1
+		switchStroke.Transparency = 0.3
+		switchStroke.Parent = switch
+		local knob = Instance.new("Frame")
+		knob.Size = UDim2.new(0, 18, 0, 18)
+		knob.BorderSizePixel = 0
+		knob.Parent = switch
+		local knobCorner = Instance.new("UICorner")
+		knobCorner.CornerRadius = UDim.new(1, 0)
+		knobCorner.Parent = knob
+		entry.Switch = switch
+		entry.Knob = knob
+	end
+	rows[id] = entry
 	hook(row.MouseButton1Click, function()
+		if id == "Roles" then
+			expanded.Roles = not expanded.Roles
+			paintRows()
+			return
+		end
 		if id == "ESP" then
 			master = not master
 			if master then
@@ -516,9 +644,13 @@ local function makeRow(id, order)
 	end)
 end
 
-makeRow("ESP", 1)
-makeRow("Players", 2)
-makeRow("Arma", 3)
+makeRow("ESP", 1, 0, true, true)
+makeRow("Players", 2, 1, true, false)
+makeRow("Roles", 3, 1, false, true)
+makeRow("Murder", 4, 2, true, false)
+makeRow("Sheriff", 5, 2, true, false)
+makeRow("Gun", 6, 1, true, false)
+makeRow("Coins", 7, 1, true, false)
 paintRows()
 
 local spectateBtn = nil
@@ -560,7 +692,7 @@ local function toggleSpectate()
 		paintSpectate()
 		Workspace.CurrentCamera.CameraSubject = humanoid
 		if LocalPlayer.Character then
-			addESP(LocalPlayer.Character, Color3.fromRGB(255, 255, 0), false)
+			addESP(LocalPlayer.Character, Color3.fromRGB(255, 255, 0), nil)
 		end
 		task.spawn(function()
 			while spectating and alive do
@@ -632,6 +764,9 @@ env.EMurderCleanup = function()
 		removeESP(player.Character)
 	end
 	for obj in pairs(guns) do
+		removeESP(obj)
+	end
+	for obj in pairs(coins) do
 		removeESP(obj)
 	end
 	gui:Destroy()
