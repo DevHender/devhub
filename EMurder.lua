@@ -1,6 +1,7 @@
 local Players = game:GetService("Players")
 local Workspace = game:GetService("Workspace")
 local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
 local LocalPlayer = Players.LocalPlayer
 local playerGui = LocalPlayer:WaitForChild("PlayerGui")
 
@@ -24,6 +25,9 @@ end
 local master = false
 local subs = {Players = true, Murder = true, Sheriff = true, Gun = true, Coins = true}
 local expanded = {ESP = true, Roles = true}
+local tMaster = false
+local tSubs = {Players = true, Murder = true, Sheriff = true, Gun = true, Coins = true}
+local tExpanded = {Tracers = true, Roles = true}
 local spectating = false
 local guns = {}
 local coins = {}
@@ -44,39 +48,41 @@ gui.Name = "MiniHub_Hender"
 gui.ResetOnSpawn = false
 gui.AutoLocalize = false
 
-local frame = Instance.new("Frame")
-frame.Name = "MainFrame"
-frame.BackgroundColor3 = DARK
-frame.BackgroundTransparency = 0.3
-frame.BorderSizePixel = 0
-frame.AnchorPoint = Vector2.new(1, 1)
-frame.Position = UDim2.new(1, -15, 1, -15)
-frame.Size = UDim2.new(0, 230, 0, 292)
-frame.Active = true
-frame.Draggable = true
-frame.Parent = gui
+local function makePanel(name, xOffset)
+	local panel = Instance.new("Frame")
+	panel.Name = name
+	panel.BackgroundColor3 = DARK
+	panel.BackgroundTransparency = 0.3
+	panel.BorderSizePixel = 0
+	panel.AnchorPoint = Vector2.new(1, 1)
+	panel.Position = UDim2.new(1, xOffset, 1, -15)
+	panel.Size = UDim2.new(0, 230, 0, 292)
+	panel.Active = true
+	panel.Draggable = true
+	panel.Parent = gui
+	local panelStroke = Instance.new("UIStroke")
+	panelStroke.Color = BASE
+	panelStroke.Thickness = 1
+	panelStroke.Transparency = 0.5
+	panelStroke.Parent = panel
+	local panelCorner = Instance.new("UICorner")
+	panelCorner.CornerRadius = UDim.new(0, 15)
+	panelCorner.Parent = panel
+	local panelLayout = Instance.new("UIListLayout")
+	panelLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	panelLayout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+	panelLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+	panelLayout.Padding = UDim.new(0, 8)
+	panelLayout.Parent = panel
+	local panelPadding = Instance.new("UIPadding")
+	panelPadding.PaddingLeft = UDim.new(0, 17)
+	panelPadding.PaddingRight = UDim.new(0, 17)
+	panelPadding.Parent = panel
+	return panel
+end
 
-local stroke = Instance.new("UIStroke")
-stroke.Color = BASE
-stroke.Thickness = 1
-stroke.Transparency = 0.5
-stroke.Parent = frame
-
-local corner = Instance.new("UICorner")
-corner.CornerRadius = UDim.new(0, 15)
-corner.Parent = frame
-
-local layout = Instance.new("UIListLayout")
-layout.SortOrder = Enum.SortOrder.LayoutOrder
-layout.HorizontalAlignment = Enum.HorizontalAlignment.Right
-layout.VerticalAlignment = Enum.VerticalAlignment.Center
-layout.Padding = UDim.new(0, 8)
-layout.Parent = frame
-
-local framePadding = Instance.new("UIPadding")
-framePadding.PaddingLeft = UDim.new(0, 17)
-framePadding.PaddingRight = UDim.new(0, 17)
-framePadding.Parent = frame
+local frame = makePanel("MainFrame", -15)
+local tracerFrame = makePanel("TracerFrame", -255)
 
 local function toolRole(child)
 	if not child:IsA("Tool") then
@@ -533,7 +539,7 @@ local function startESP()
 	task.spawn(function()
 		local ticks = 0
 		while alive and task.wait(1) do
-			if master then
+			if master or tMaster then
 				refresh()
 				ticks = ticks + 1
 				if ticks >= 5 then
@@ -561,145 +567,327 @@ for _, player in ipairs(Players:GetPlayers()) do
 	setupPlayer(player)
 end
 
-local rows = {}
-local function rowVisible(id)
-	if id == "ESP" then
+local hideTracerLines
+local function makeTree(panel, rootId, state)
+	local rows = {}
+	local function rowVisible(id)
+		if id == rootId then
+			return true
+		end
+		if not state.expanded[rootId] then
+			return false
+		end
+		if id == "Murder" or id == "Sheriff" then
+			return state.expanded.Roles
+		end
 		return true
 	end
-	if not expanded.ESP then
-		return false
-	end
-	if id == "Murder" or id == "Sheriff" then
-		return expanded.Roles
-	end
-	return true
-end
-
-local function paintRows()
-	local visible = 0
-	for id, row in pairs(rows) do
-		local show = rowVisible(id)
-		row.Row.Visible = show
-		if show then
-			visible = visible + 1
+	local function paint()
+		local visible = 0
+		for id, row in pairs(rows) do
+			local show = rowVisible(id)
+			row.Row.Visible = show
+			if show then
+				visible = visible + 1
+			end
+			local locked = id ~= rootId and not state.master
+			if row.Arrow then
+				row.Arrow.Rotation = state.expanded[id] and 90 or 0
+				row.Arrow.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or LIGHT
+			end
+			if id == "Roles" then
+				row.Label.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or LIGHT
+			else
+				local on = id == rootId and state.master or state.subs[id]
+				row.Label.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
+				row.Switch.BackgroundColor3 = locked and Color3.fromRGB(35, 32, 40) or (on and VIVID or Color3.fromRGB(20, 10, 35))
+				row.Knob.Position = on and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
+				row.Knob.BackgroundColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
+			end
 		end
-		local locked = id ~= "ESP" and not master
-		if row.Arrow then
-			row.Arrow.Rotation = expanded[id] and 90 or 0
-			row.Arrow.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or LIGHT
-		end
-		if id == "Roles" then
-			row.Label.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or LIGHT
-		else
-			local on = id == "ESP" and master or subs[id]
-			row.Label.TextColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
-			row.Switch.BackgroundColor3 = locked and Color3.fromRGB(35, 32, 40) or (on and VIVID or Color3.fromRGB(20, 10, 35))
-			row.Knob.Position = on and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
-			row.Knob.BackgroundColor3 = locked and Color3.fromRGB(100, 95, 110) or (on and Color3.new(1, 1, 1) or LIGHT)
-		end
+		panel.Size = UDim2.new(0, 230, 0, visible * 46 + 16)
 	end
-	frame.Size = UDim2.new(0, 230, 0, visible * 46 + 16)
-end
-
-local function makeRow(id, order, indent, hasSwitch, hasArrow)
-	local row = Instance.new("TextButton")
-	row.Name = id .. "_Row"
-	row.Size = UDim2.new(0, 196 - indent * 26, 0, 38)
-	row.BackgroundColor3 = BG
-	row.BorderSizePixel = 0
-	row.Text = ""
-	row.AutoLocalize = false
-	row.AutoButtonColor = false
-	row.LayoutOrder = order
-	row.Parent = frame
-	local rowCorner = Instance.new("UICorner")
-	rowCorner.CornerRadius = UDim.new(0, 8)
-	rowCorner.Parent = row
-	local label = Instance.new("TextLabel")
-	label.Size = UDim2.new(1, hasSwitch and -72 or -40, 1, 0)
-	label.Position = UDim2.new(0, hasArrow and 30 or 12, 0, 0)
-	label.BackgroundTransparency = 1
-	label.Text = id
-	label.AutoLocalize = false
-	label.Font = Enum.Font.GothamBold
-	label.TextSize = 14
-	label.TextXAlignment = Enum.TextXAlignment.Left
-	label.Parent = row
-	local entry = {Row = row, Label = label}
-	if hasArrow then
-		local arrow = Instance.new("TextButton")
-		arrow.Name = id .. "_Arrow"
-		arrow.Size = UDim2.new(0, 26, 0, 26)
-		arrow.Position = UDim2.new(0, 2, 0.5, -13)
-		arrow.BackgroundTransparency = 1
-		arrow.BorderSizePixel = 0
-		arrow.Text = ">"
-		arrow.AutoLocalize = false
-		arrow.Font = Enum.Font.GothamBold
-		arrow.TextSize = 16
-		arrow.AutoButtonColor = false
-		arrow.Parent = row
-		entry.Arrow = arrow
-		hook(arrow.MouseButton1Click, function()
-			expanded[id] = not expanded[id]
-			paintRows()
+	local function makeRow(id, order, indent, hasSwitch, hasArrow)
+		local row = Instance.new("TextButton")
+		row.Name = id .. "_Row"
+		row.Size = UDim2.new(0, 196 - indent * 26, 0, 38)
+		row.BackgroundColor3 = BG
+		row.BorderSizePixel = 0
+		row.Text = ""
+		row.AutoLocalize = false
+		row.AutoButtonColor = false
+		row.LayoutOrder = order
+		row.Parent = panel
+		local rowCorner = Instance.new("UICorner")
+		rowCorner.CornerRadius = UDim.new(0, 8)
+		rowCorner.Parent = row
+		local label = Instance.new("TextLabel")
+		label.Size = UDim2.new(1, hasSwitch and -72 or -40, 1, 0)
+		label.Position = UDim2.new(0, hasArrow and 30 or 12, 0, 0)
+		label.BackgroundTransparency = 1
+		label.Text = id
+		label.AutoLocalize = false
+		label.Font = Enum.Font.GothamBold
+		label.TextSize = 14
+		label.TextXAlignment = Enum.TextXAlignment.Left
+		label.Parent = row
+		local entry = {Row = row, Label = label}
+		if hasArrow then
+			local arrow = Instance.new("TextButton")
+			arrow.Name = id .. "_Arrow"
+			arrow.Size = UDim2.new(0, 26, 0, 26)
+			arrow.Position = UDim2.new(0, 2, 0.5, -13)
+			arrow.BackgroundTransparency = 1
+			arrow.BorderSizePixel = 0
+			arrow.Text = ">"
+			arrow.AutoLocalize = false
+			arrow.Font = Enum.Font.GothamBold
+			arrow.TextSize = 16
+			arrow.AutoButtonColor = false
+			arrow.Parent = row
+			entry.Arrow = arrow
+			hook(arrow.MouseButton1Click, function()
+				state.expanded[id] = not state.expanded[id]
+				paint()
+			end)
+		end
+		if hasSwitch then
+			local switch = Instance.new("Frame")
+			switch.Size = UDim2.new(0, 46, 0, 24)
+			switch.Position = UDim2.new(1, -56, 0.5, -12)
+			switch.BorderSizePixel = 0
+			switch.Parent = row
+			local switchCorner = Instance.new("UICorner")
+			switchCorner.CornerRadius = UDim.new(1, 0)
+			switchCorner.Parent = switch
+			local switchStroke = Instance.new("UIStroke")
+			switchStroke.Color = BASE
+			switchStroke.Thickness = 1
+			switchStroke.Transparency = 0.3
+			switchStroke.Parent = switch
+			local knob = Instance.new("Frame")
+			knob.Size = UDim2.new(0, 18, 0, 18)
+			knob.BorderSizePixel = 0
+			knob.Parent = switch
+			local knobCorner = Instance.new("UICorner")
+			knobCorner.CornerRadius = UDim.new(1, 0)
+			knobCorner.Parent = knob
+			entry.Switch = switch
+			entry.Knob = knob
+		end
+		rows[id] = entry
+		hook(row.MouseButton1Click, function()
+			if id == "Roles" then
+				state.expanded.Roles = not state.expanded.Roles
+				paint()
+				return
+			end
+			if id == rootId then
+				state.master = not state.master
+				state.onMaster(state.master)
+			elseif state.master then
+				state.subs[id] = not state.subs[id]
+			else
+				return
+			end
+			paint()
+			refresh()
 		end)
 	end
-	if hasSwitch then
-		local switch = Instance.new("Frame")
-		switch.Size = UDim2.new(0, 46, 0, 24)
-		switch.Position = UDim2.new(1, -56, 0.5, -12)
-		switch.BorderSizePixel = 0
-		switch.Parent = row
-		local switchCorner = Instance.new("UICorner")
-		switchCorner.CornerRadius = UDim.new(1, 0)
-		switchCorner.Parent = switch
-		local switchStroke = Instance.new("UIStroke")
-		switchStroke.Color = BASE
-		switchStroke.Thickness = 1
-		switchStroke.Transparency = 0.3
-		switchStroke.Parent = switch
-		local knob = Instance.new("Frame")
-		knob.Size = UDim2.new(0, 18, 0, 18)
-		knob.BorderSizePixel = 0
-		knob.Parent = switch
-		local knobCorner = Instance.new("UICorner")
-		knobCorner.CornerRadius = UDim.new(1, 0)
-		knobCorner.Parent = knob
-		entry.Switch = switch
-		entry.Knob = knob
-	end
-	rows[id] = entry
-	hook(row.MouseButton1Click, function()
-		if id == "Roles" then
-			expanded.Roles = not expanded.Roles
-			paintRows()
-			return
-		end
-		if id == "ESP" then
-			master = not master
-			if master then
-				startESP()
-				scanGuns()
-			end
-		elseif master then
-			subs[id] = not subs[id]
-		else
-			return
-		end
-		paintRows()
-		refresh()
-	end)
+	makeRow(rootId, 1, 0, true, true)
+	makeRow("Players", 2, 1, true, false)
+	makeRow("Roles", 3, 1, false, true)
+	makeRow("Murder", 4, 2, true, false)
+	makeRow("Sheriff", 5, 2, true, false)
+	makeRow("Gun", 6, 1, true, false)
+	makeRow("Coins", 7, 1, true, false)
+	paint()
+	return paint
 end
 
-makeRow("ESP", 1, 0, true, true)
-makeRow("Players", 2, 1, true, false)
-makeRow("Roles", 3, 1, false, true)
-makeRow("Murder", 4, 2, true, false)
-makeRow("Sheriff", 5, 2, true, false)
-makeRow("Gun", 6, 1, true, false)
-makeRow("Coins", 7, 1, true, false)
-paintRows()
+local espState = {master = false, subs = subs, expanded = expanded}
+espState.onMaster = function(on)
+	master = on
+	if on then
+		startESP()
+		scanGuns()
+	end
+end
+makeTree(frame, "ESP", espState)
+
+local tracerState = {master = false, subs = tSubs, expanded = tExpanded}
+tracerState.onMaster = function(on)
+	tMaster = on
+	if on then
+		startESP()
+		scanGuns()
+	else
+		hideTracerLines()
+	end
+end
+makeTree(tracerFrame, "Tracers", tracerState)
+
+local tracerLines = {}
+local useDrawing = false
+if Drawing and Drawing.new then
+	local ok, test = pcall(Drawing.new, "Line")
+	if ok and test then
+		useDrawing = true
+		pcall(function()
+			test:Remove()
+		end)
+	end
+end
+
+local function getTracerLine(key)
+	local line = tracerLines[key]
+	if line then
+		return line
+	end
+	if useDrawing then
+		local drawing = Drawing.new("Line")
+		drawing.Thickness = 1
+		drawing.Transparency = 1
+		drawing.Visible = false
+		line = {Drawing = drawing}
+	else
+		local frameLine = Instance.new("Frame")
+		frameLine.Name = "TracerLine"
+		frameLine.AnchorPoint = Vector2.new(0.5, 0.5)
+		frameLine.BorderSizePixel = 0
+		frameLine.Visible = false
+		frameLine.ZIndex = 5
+		frameLine.Parent = gui
+		line = {Frame = frameLine}
+	end
+	tracerLines[key] = line
+	return line
+end
+
+local function setTracerLine(line, from, to, color)
+	if line.Drawing then
+		line.Drawing.From = from
+		line.Drawing.To = to
+		line.Drawing.Color = color
+		line.Drawing.Visible = true
+	else
+		local delta = to - from
+		local length = delta.Magnitude
+		line.Frame.Size = UDim2.new(0, length, 0, 1)
+		line.Frame.Position = UDim2.new(0, (from.X + to.X) / 2, 0, (from.Y + to.Y) / 2)
+		line.Frame.Rotation = math.deg(math.atan2(delta.Y, delta.X))
+		line.Frame.BackgroundColor3 = color
+		line.Frame.Visible = true
+	end
+end
+
+local function hideLine(line)
+	if line.Drawing then
+		line.Drawing.Visible = false
+	else
+		line.Frame.Visible = false
+	end
+end
+
+hideTracerLines = function()
+	for _, line in pairs(tracerLines) do
+		hideLine(line)
+	end
+end
+
+local function destroyTracerLines()
+	for key, line in pairs(tracerLines) do
+		if line.Drawing then
+			pcall(function()
+				line.Drawing:Remove()
+			end)
+		else
+			line.Frame:Destroy()
+		end
+		tracerLines[key] = nil
+	end
+end
+
+local function targetPosition(obj)
+	if not obj or not obj.Parent then
+		return nil
+	end
+	if obj:IsA("BasePart") then
+		return obj.Position
+	end
+	if obj:IsA("Model") then
+		local root = obj:FindFirstChild("HumanoidRootPart") or obj.PrimaryPart
+		if root then
+			return root.Position
+		end
+		return obj:GetPivot().Position
+	end
+	if obj:IsA("Tool") then
+		local handle = obj:FindFirstChild("Handle")
+		if handle then
+			return handle.Position
+		end
+	end
+	return nil
+end
+
+hook(RunService.RenderStepped, function()
+	if not alive or not tMaster then
+		return
+	end
+	local camera = Workspace.CurrentCamera
+	if not camera then
+		hideTracerLines()
+		return
+	end
+	local viewport = camera.ViewportSize
+	local origin = Vector2.new(viewport.X / 2, viewport.Y)
+	local used = {}
+	local function draw(key, position, color)
+		if not position then
+			return
+		end
+		local point, onScreen = camera:WorldToViewportPoint(position)
+		if not onScreen or point.Z <= 0 then
+			return
+		end
+		used[key] = true
+		setTracerLine(getTracerLine(key), origin, Vector2.new(point.X, point.Y), color)
+	end
+	for _, player in ipairs(Players:GetPlayers()) do
+		if player ~= LocalPlayer and player.Character then
+			local humanoid = player.Character:FindFirstChildOfClass("Humanoid")
+			if humanoid and humanoid.Health > 0 then
+				local color = nil
+				if isMurder(player) and tSubs.Murder then
+					color = Color3.fromRGB(255, 0, 0)
+				elseif isSheriff(player) and tSubs.Sheriff then
+					color = Color3.fromRGB(0, 120, 255)
+				elseif tSubs.Players then
+					color = Color3.fromRGB(0, 255, 0)
+				end
+				if color then
+					draw(player, targetPosition(player.Character), color)
+				end
+			end
+		end
+	end
+	if tSubs.Gun then
+		for obj in pairs(guns) do
+			draw(obj, targetPosition(obj), Color3.fromRGB(255, 230, 0))
+		end
+	end
+	if tSubs.Coins then
+		for obj in pairs(coins) do
+			draw(obj, targetPosition(obj), Color3.fromRGB(255, 200, 0))
+		end
+	end
+	for key, line in pairs(tracerLines) do
+		if not used[key] then
+			hideLine(line)
+		end
+	end
+end)
 
 local spectateBtn = nil
 local function paintSpectate()
@@ -818,5 +1006,6 @@ env.EMurderCleanup = function()
 	for obj in pairs(coins) do
 		removeCoinDot(obj)
 	end
+	destroyTracerLines()
 	gui:Destroy()
 end
