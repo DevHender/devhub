@@ -166,7 +166,6 @@ local masterESP = true
 local subStates = {
 	Players = true,
 	Beast = true,
-	Survivors = true,
 	Computadores = true,
 	Capsulas = true
 }
@@ -175,7 +174,6 @@ local masterTracers = false
 local tracerStates = {
 	Players = true,
 	Beast = true,
-	Survivors = true,
 	Computadores = true,
 	Capsulas = true
 }
@@ -292,12 +290,12 @@ local function updateSinglePlayerESP(player)
 	elseif isPlayerBeast(player, character) then
 		if subStates.Beast then
 			createESP(character, Color3.fromRGB(255, 0, 0))
-		elseif subStates.Players and subStates.Survivors then
+		elseif subStates.Players then
 			createESP(character, Color3.fromRGB(0, 255, 0))
 		else
 			removeESP(character)
 		end
-	elseif subStates.Players and subStates.Survivors then
+	elseif subStates.Players then
 		createESP(character, Color3.fromRGB(0, 255, 0))
 	else
 		removeESP(character)
@@ -380,7 +378,7 @@ local function makeTree(panel, rootId, state)
 		if not state.expanded[rootId] then
 			return false
 		end
-		if id == "Beast" or id == "Survivors" then
+		if id == "Beast" then
 			return state.expanded.Players
 		end
 		return true
@@ -489,9 +487,8 @@ local function makeTree(panel, rootId, state)
 	makeRow(rootId, rootId, 1, 0, true)
 	makeRow("Players", "Players", 2, 1, true)
 	makeRow("Beast", "Beast", 3, 2, false)
-	makeRow("Survivors", "Survivors", 4, 2, false)
-	makeRow("Computadores", "Computadores", 5, 1, false)
-	makeRow("Capsulas", "Cápsulas", 6, 1, false)
+	makeRow("Computadores", "Computadores", 4, 1, false)
+	makeRow("Capsulas", "Cápsulas", 5, 1, false)
 	paint()
 	return paint
 end
@@ -1024,10 +1021,10 @@ hook(RunService.RenderStepped, function()
 				if isPlayerBeast(player, player.Character) then
 					if tracerStates.Beast then
 						color = Color3.fromRGB(255, 0, 0)
-					elseif tracerStates.Players and tracerStates.Survivors then
+					elseif tracerStates.Players then
 						color = Color3.fromRGB(0, 255, 0)
 					end
-				elseif tracerStates.Players and tracerStates.Survivors then
+				elseif tracerStates.Players then
 					color = Color3.fromRGB(0, 255, 0)
 				end
 				if color then
