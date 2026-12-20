@@ -234,10 +234,16 @@ local function isDroppedGun(obj)
 	if not dropped and name ~= "gun" and name ~= "revolver" and name ~= "pistol" and name ~= "arma" then
 		return false
 	end
+	if not dropped and obj.Parent ~= Workspace then
+		return false
+	end
 	local ancestor = obj.Parent
 	while ancestor and ancestor ~= Workspace do
 		local ancestorName = string.lower(ancestor.Name)
 		if string.find(ancestorName, "gundrop", 1, true) or string.find(ancestorName, "droppedgun", 1, true) then
+			return false
+		end
+		if string.find(ancestorName, "lobby", 1, true) or string.find(ancestorName, "shop", 1, true) or string.find(ancestorName, "display", 1, true) or string.find(ancestorName, "showcase", 1, true) or string.find(ancestorName, "pedestal", 1, true) or string.find(ancestorName, "trade", 1, true) then
 			return false
 		end
 		if ancestor:IsA("Model") and ancestor:FindFirstChildOfClass("Humanoid") then
