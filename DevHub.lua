@@ -864,7 +864,7 @@ btnSugestao.MouseButton1Click:Connect(function()
 	local caixaJogo = criarCaixa(66, 34, "Ex: Piggy", false)
 
 	criarRotulo("Descreva as funções *", 108)
-	local caixaTexto = criarCaixa(128, 84, "Ex: ESP de itens e do bot", true)
+	local caixaTexto = criarCaixa(128, 84, "Ex: ESP de itens", true)
 
 	criarRotulo("Nick do Discord (opcional)", 220)
 	local caixaDiscord = criarCaixa(240, 34, "Ex: devhender", false)
